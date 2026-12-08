@@ -27,6 +27,8 @@ export interface Language {
   /** Wiktionary language code, e.g. "ang", "la-med", "gem-pro". */
   id: string;
   name: string;
+  /** English name, kept when `name` is translated (set at load time, never in the JSON). */
+  nameEn?: string;
   stream: StreamId;
   /** The language it descends from, if that is in the data (forms the language family tree). */
   parent?: string;

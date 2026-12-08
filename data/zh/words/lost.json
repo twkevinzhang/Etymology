@@ -1,0 +1,764 @@
+{
+  "eoh": {
+    "gloss": "馬，尤指戰馬",
+    "story": "古英語直接從印歐語承繼了一個表示「馬」的字：eoh。它的親戚有拉丁文 equus（equestrian 一字由此而來）、希臘語 hippos（見於 hippopotamus）和梵語 aśva。到了盎格魯-撒克遜詩歌寫成文字的年代，eoh 大多只用在詩裡，日常用的 hors 早已跑到前頭。",
+    "stages": {
+      "ine-pro|*h₁éḱwos": {
+        "meaning": "馬"
+      }
+    }
+  },
+  "wer": {
+    "gloss": "男人；成年男子",
+    "story": "在古英語裡，wer 是男人，wīf 是女人，mann 則泛指任何人。後來 man 的意思縮窄成「男性」，wer 就被擠了出去，但它至今仍藏在 werewolf（「人狼」）裡，藏在 wergild（殺人須賠的「人命價」）裡，也藏在 world 裡：wer + eld，「人的時代」。它的拉丁文親戚 vir 則給了英語 virile（陽剛的）。",
+    "stages": {
+      "ine-pro|*wiHrós": {
+        "meaning": "男人"
+      }
+    }
+  },
+  "here-army": {
+    "gloss": "軍隊，尤指四處劫掠的軍隊",
+    "story": "Anglo-Saxon Chronicle 記述 865 年登陸的 Viking「異教大軍」時，稱之為 micel hæþen here。這個字還活在 harbour（herebeorg，「軍隊的避難處」）、harry（像軍隊那樣蹂躪騷擾）和 Hereford（「軍隊渡口」）裡；不過征服之後，法語的 army 大舉開進，取而代之。",
+    "stages": {
+      "gem-pro|*harjaz": {
+        "meaning": "軍隊"
+      }
+    }
+  },
+  "eam": {
+    "gloss": "舅舅，專指母親的兄弟",
+    "story": "古英語把親屬關係分得很清楚：fædera 是父親的兄弟，ēam 是母親的兄弟。1300 年後，法國出身的 uncle 把兩者一併掃除，不過 eme 在北方口語裡一直撐到十六世紀；荷蘭語至今仍說 oom。妙的是，uncle（源自拉丁文 avunculus）也算是遠親，兩者都可追溯到印歐語裡表示祖父的字。"
+  },
+  "ae-law": {
+    "gloss": "法律，尤指神律；習俗；婚姻",
+    "story": "英語有史以來最短的字之一：單單一個母音，意思就是法律。它的德語親戚 Ehe 如今指婚姻。取代它的是 law，而 law 本身是 Vikings 帶來的字，源自古諾斯語 lagu，「訂下來的東西」。"
+  },
+  "wig-war": {
+    "gloss": "戰爭、戰鬥、廝殺",
+    "story": "Beowulf 裡滿是 wīg：戰鬥、廝殺、征戰。取代它的 war 隨諾曼人以 werre 的形式到來，其實同樣出身日耳曼語，是法蘭克人早在幾百年前借給法語的。"
+  },
+  "leod": {
+    "gloss": "民族、國民；（複數）人們",
+    "story": "德語至今仍用 Leute 指人們，英語當年說的是 lēode。中古英語詩人，例如 Sir Gawain and the Green Knight 的作者，仍在用 lede，但最後勝出的是源自拉丁文 populus 的盎格魯-諾曼語 peple。"
+  },
+  "dryhten": {
+    "gloss": "主君、統治者；基督教用法中指上主",
+    "story": "dryhten 是一支 dryht 的首領，dryht 就是宣誓效忠的戰士團；基督教詩人又把這個稱呼移用到上帝身上。它一直活到中古英語早期，才由 lord 接手；lord 來自 hlāfweard，也就是看守麵包的「麵包守護者」。"
+  },
+  "eathe": {
+    "gloss": "容易地",
+    "story": "古英語原本有自己表示「容易地」的字 ēaþe，還有一個反義詞 unēaþe（「勉強、費力地」）。1200 年後，法語的 aise 帶來了 easy 和 easily，這對老字便漸漸淡出，不過 uneath 在 Shakespeare 的 Henry VI 裡仍偶爾露面。"
+  },
+  "wordhord": {
+    "gloss": "詞語的寶庫；一個人積藏的詞彙與學識",
+    "story": "Beowulf 回答丹麥海岸守衛時，詩人說他「wordhord onleac」，打開了他的詞語寶庫。盎格魯-撒克遜人把言語想像成鎖在箱子裡的珍寶；拉丁文來的 vocabulary 要到十六世紀才出現。",
+    "stages": {
+      "ang|word + hord": {
+        "meaning": "詞語 + 珍寶"
+      }
+    }
+  },
+  "earendel": {
+    "gloss": "一道光、發光者，或許指晨星",
+    "story": "Exeter Book 裡有首古英語詩唱道：「Ēala Ēarendel, engla beorhtast」（「萬福，Earendel，最明亮的天使」）。這句詩讓年輕的 J. R. R. Tolkien 深深著迷，後來化作他筆下航行星空的 Eärendil；2022 年，天文學家又把迄今觀測到最遙遠的單顆恆星命名為 Earendel。"
+  },
+  "middangeard": {
+    "gloss": "中土：天堂與地獄之間的人類世界",
+    "story": "日耳曼諸民族把人類世界想像成位於萬物正中央、四周圍起的院落，古諾斯語叫 Miðgarðr，古英語叫 middangeard。中古英語把它改造成 middel-erde（「中土」），約 1400 年時漸漸消失，直到身為盎格魯-撒克遜語教授的 Tolkien 又讓它重見天日。",
+    "stages": {
+      "gem-pro|*midjagardaz": {
+        "meaning": "中央的圍地"
+      },
+      "enm|middelerd": {
+        "meaning": "中土"
+      }
+    }
+  },
+  "uhtcearu": {
+    "gloss": "破曉前的哀愁；天亮前那幾個時辰的憂心",
+    "story": "Ūht 是黎明前最暗的時刻，cearu 是憂慮。這個複合詞只見於一首詩，即 Exeter Book 裡的 The Wife's Lament：一名與丈夫分離、遭到放逐的女子，懷著 uhtceare 輾轉難眠。每種語言都需要一個字來形容清晨四點的煩憂，英語曾經就有一個。",
+    "stages": {
+      "ang|ūht + cearu": {
+        "meaning": "黎明前的時刻 + 憂慮"
+      }
+    }
+  },
+  "wuldor": {
+    "gloss": "榮耀、光輝，尤指上帝的榮光",
+    "story": "最早一首作者留下姓名的英語詩，是七世紀末的 Cædmon's Hymn，詩中讚頌 weorc wuldorfæder（「榮耀之父的功業」）。征服之後，經法語傳來、源自拉丁文 gloria 的 glory 取代了它。"
+  },
+  "ellen": {
+    "gloss": "勇氣、英勇、熱忱",
+    "story": "這是 Beowulf 裡每位英雄都必須證明自己具備的特質。ellen 指勇氣與堅毅的心志；征服之後它漸漸消失，英語便向法語借了 courage，其字根是 cuer（「心」）。"
+  },
+  "sige": {
+    "gloss": "勝利",
+    "story": "sige 就是勝利，盎格魯-撒克遜貴族喜歡把它嵌進名字裡，例如東撒克遜國王 Sigeberht，意思是「勝利之光」。德語保留了它，寫作 Sieg；英語則換成了拉丁-法語來的 victory。"
+  },
+  "leorningcniht": {
+    "gloss": "門徒，字面意思是「學習的少年」",
+    "story": "在約西元 1000 年的古英語福音書裡，基督的門徒是祂的 leorningcnihtas，也就是「學習的少年們」。cniht 原指男孩或僕人，後來才一路高升成 knight（騎士）。到了中古英語，源自拉丁文 discipulus 的 disciple 取代了它。",
+    "stages": {
+      "ang|leornung + cniht": {
+        "meaning": "學習 + 男孩、僕人"
+      }
+    }
+  },
+  "wyrd": {
+    "gloss": "命運、天數；注定發生的事",
+    "story": "wyrd 源自 weorþan（「成為」），指的是發生的事，也就是命運本身。Macbeth 裡的三女巫是 Weird Sisters，即命運三姊妹；讀者卻把 weird 當成對她們的形容，到了十九世紀，這個字就變成「詭異」的意思。低地蘇格蘭語在俗語「dree your weird」（承受你的命運）裡保住了原本的名詞。",
+    "stages": {
+      "ine-pro|*wert-": {
+        "meaning": "轉動"
+      },
+      "ang|wyrd": {
+        "meaning": "命運"
+      },
+      "enm|werd": {
+        "meaning": "命運、天數"
+      },
+      "en|weird": {
+        "meaning": "掌握命運的（Weird Sisters，命運三姊妹）"
+      },
+      "en|weird#2": {
+        "meaning": "詭異的、奇怪的"
+      }
+    }
+  },
+  "scop": {
+    "gloss": "詩人；盎格魯-撒克遜廳堂裡的吟唱者",
+    "story": "scop 在蜜酒廳裡伴著豎琴吟唱英雄詩歌，就像 Beowulf 裡那位為 Hrothgar 王的宮廷演唱 Finnsburh 故事的歌手。這個字來源不明，或許和 shape（創造）有關，也或許和 scoff（嘲弄）有關。後來由經拉丁文和法語傳來、源自希臘語 poiētēs 的 poet 取代。"
+  },
+  "theod": {
+    "gloss": "民族、國民",
+    "story": "Þēod 是「人民」，þēodisc 是「屬於人民的」，指尋常百姓說的語言，以別於拉丁文。它的親戚後來變成德語的 Deutsch 和英語的 Dutch。一個 þēod 的統治者叫 þēoden，Tolkien 把這個稱號當作名字給了 Rohan 的國王。",
+    "stages": {
+      "gem-pro|*þeudō": {
+        "meaning": "人民"
+      }
+    }
+  },
+  "sibb": {
+    "gloss": "親屬關係；一家人之間的和睦情誼",
+    "story": "對盎格魯-撒克遜人來說，sibb 既指親緣，也指隨之而來的和睦。godsibb 是「教親」，即受洗時的教父母；由於教父母常湊在一起閒聊，godsibb 就磨損成了 gossip（八卦）。sibling 原是古英語裡泛稱親屬的字，約 1900 年由人類學家重新啟用，改指兄弟姊妹。"
+  },
+  "ofermod": {
+    "gloss": "驕傲、過度自信（字面是「過度的心氣」）",
+    "story": "The Battle of Maldon 一詩寫的是 991 年在 Essex 與 Viking 劫掠者的一場戰事：英格蘭主將 Byrhtnoth「for his ofermōde」（出於他的 ofermōd），讓敵人通過堤道以便公平一戰，結果戰死。mōd 指心智或精神（後來變成 mood）；ofermōd 就是逾越了分寸的心氣。",
+    "stages": {
+      "ang|ofer + mōd": {
+        "meaning": "過度 + 心、精神"
+      }
+    }
+  },
+  "haelend": {
+    "gloss": "救世主，字面是「治癒者」",
+    "story": "古英語時代的基督徒稱耶穌為 se Hǣlend（「治癒者」），源自 hǣlan（治癒），與 whole、health、holy 同屬一家。征服之後，法國出身的 Saviour 接替了祂的稱號。",
+    "stages": {
+      "ang|hǣlan": {
+        "meaning": "治癒"
+      },
+      "ang|Hǣlend": {
+        "meaning": "治癒者、救世主"
+      }
+    }
+  },
+  "rood": {
+    "gloss": "基督的十字架；耶穌受難像",
+    "story": "The Dream of the Rood 是最出色的古英語詩之一，讓十字架親口敘述耶穌受難的經過；詩中部分詩行以盧恩字母刻在八世紀的 Ruthwell Cross 上。rood 後來讓位給 cross（經古諾斯語 kross，來自古愛爾蘭語和拉丁文 crux），但仍保存在老教堂的 rood screen（聖壇屏）裡。",
+    "stages": {
+      "gem-pro|*rōdō": {
+        "meaning": "桿子"
+      },
+      "ang|rōd": {
+        "meaning": "桿子、十字架"
+      }
+    }
+  },
+  "lich": {
+    "gloss": "屍體（原指任何身體，不論死活）",
+    "story": "Līc 起初指身體，活的死的都算。它保存在 lychgate（停放棺木的教堂墓地有頂大門）裡，更出人意料的是還藏在 like 裡：alike 原本的意思是「有同樣的身體或形狀」。荷蘭語 lijk 和德語 Leiche 至今仍指屍體。",
+    "stages": {
+      "gem-pro|*līką": {
+        "meaning": "身體、形體"
+      },
+      "ang|līc": {
+        "meaning": "身體"
+      },
+      "enm|lich": {
+        "meaning": "身體、屍體"
+      }
+    }
+  },
+  "attercop": {
+    "gloss": "蜘蛛；惡毒的人",
+    "story": "Ātor 是毒；後半部可能指頭，也可能指杯子，沒人說得準。這個字在北方方言裡苟延殘喘，Tolkien 則把它交給 Bilbo，讓他對著 Mirkwood 的巨蛛叫陣：「Attercop! Attercop!」",
+    "stages": {
+      "ang|ātorcoppe": {
+        "meaning": "毒 + ？（頭或杯）"
+      }
+    }
+  },
+  "erne": {
+    "gloss": "鵰，尤指白尾海鵰",
+    "story": "在古英語戰爭詩裡，earn 盤旋在戰場上空，等著享用陣亡者。法國出身的 eagle（源自拉丁文 aquila）在十四世紀接了班，但 erne 仍流連於鳥類圖鑑和填字遊戲中；它的希臘語親戚 ornis（「鳥」）則給了我們 ornithology（鳥類學）。",
+    "stages": {
+      "ine-pro|*h₃érō": {
+        "meaning": "鵰"
+      }
+    }
+  },
+  "cempa": {
+    "gloss": "戰士、勇士",
+    "story": "古英語很早就把拉丁文 campus（「田野」）借來作 camp（「戰鬥」），而 cempa 就是打仗的人。kempe 活在中古英語的歌謠裡，如今仍見於姓氏 Kemp。取代它的 champion 經由法語傳來，源頭正是同一個拉丁字。",
+    "stages": {
+      "la|campus": {
+        "meaning": "（戰）場"
+      },
+      "ang|camp": {
+        "meaning": "戰鬥"
+      },
+      "ang|cempa": {
+        "meaning": "戰士"
+      }
+    }
+  },
+  "thou": {
+    "gloss": "你（單數；親暱的稱呼）",
+    "story": "英語曾經和法語的 tu、vous 一樣有兩種選擇：thou 用於親近的人、小孩和地位較低者，ye／you 用於尊長以及兩人以上。到了 1600 年，you 已是穩妥又客氣的預設說法，用 thou 稱呼人可能形同侮辱：1603 年 Sir Walter Raleigh 受審時，檢察官 Edward Coke 就譏諷道：「I thou thee, thou traitor!」（我就是要 thou 你，你這叛徒！）只有 Quakers、詩人和禱告詞還緊抓著不放。",
+    "stages": {
+      "ine-pro|*túh₂": {
+        "meaning": "你（單數）"
+      }
+    }
+  },
+  "thee": {
+    "gloss": "你（單數；thou 的受格）",
+    "story": "thou 的受格，如「Shall I compare thee to a summer's day?」（我該把你比作夏日嗎？）。Quakers 出於原則保留 thee 和 thou，不肯用複數的 you 去奉承任何人；在後來的 Quaker 口語裡，thee 甚至當起主詞：「thee is welcome」。"
+  },
+  "ye": {
+    "gloss": "你們（原為主格）",
+    "story": "ye 是主格，you 是受格（「ye shall know the truth」，你們必曉得真理）；十六世紀時，you 把兩份差事都包了。它和「Ye Olde Shoppe」的 Ye 毫無關係，那不過是 the：原本用古字母 thorn（þ）書寫，早期印刷業者拿 y 來模仿它。"
+  },
+  "hither": {
+    "gloss": "到這裡；此處",
+    "story": "英語曾有一套整齊的三分法：here（在這裡）、hither（到這裡）、hence（從這裡），there、thither、thence 和 where、whither、whence 也依此類推。十七、十八世紀間，here、there、where 連表示移動的用法也一併接收，只剩下「come hither」（過來）和「hither and thither」（到處）。"
+  },
+  "thither": {
+    "gloss": "到那裡；彼處",
+    "story": "hither 的搭檔，意思是「到那裡」。兩者都在中古英語晚期把 d 換成了 th，fæder 和 mōdor 變成 father 和 mother 也是同一個音變。今天多半只在「hither and thither」裡碰得到它。"
+  },
+  "whither": {
+    "gloss": "到什麼地方；往哪裡",
+    "story": "where 是「在什麼地方」，whither 是「到什麼地方」；King James Bible 裡彼得就問：「Lord, whither goest thou?」（主啊，你往哪裡去？）下標題的人至今仍會把它撣撣灰，拿來提出大哉問：「Whither the economy?」（經濟何去何從？）"
+  },
+  "whilom": {
+    "gloss": "從前；很久很久以前",
+    "story": "古英語 hwīlum（「有時」）是 hwīl（即 while）的一個詞形。到了 Chaucer 的時代，它已是「很久很久以前」的意思，Knight's Tale 開篇就是它：「Whilom, as olde stories tellen us…」（從前，古老的故事告訴我們……）",
+    "stages": {
+      "ang|hwīlum": {
+        "meaning": "有時"
+      },
+      "enm|whilom": {
+        "meaning": "曾經、從前"
+      }
+    }
+  },
+  "forsooth": {
+    "gloss": "確實、的確（今多帶嘲諷）",
+    "story": "for + sōþ，「為了真理」。早在 Shakespeare 的時代，這個字聽起來就可能裝腔作勢或語帶挖苦，如今多半只在搞笑模仿古人腔調時出現。",
+    "stages": {
+      "ang|forsōþ": {
+        "meaning": "為了真理"
+      }
+    }
+  },
+  "methinks": {
+    "gloss": "在我看來",
+    "story": "它的意思不是「我想」，而是「在我看來似乎」。古英語有兩個動詞 þencan（想）和 þyncan（似乎），到中古英語合而為一；methinks 是後者最後的化石。「The lady doth protest too much, methinks」（依我看，那位夫人的誓言發得太過了），這是 Hamlet 裡 Gertrude 王后的話。",
+    "stages": {
+      "ang|mē þyncþ": {
+        "meaning": "在我看來似乎"
+      }
+    }
+  },
+  "wherefore": {
+    "gloss": "為了什麼緣故；為何",
+    "story": "Juliet 嘆道「O Romeo, Romeo! wherefore art thou Romeo?」時，問的不是他在哪裡，而是他為什麼偏偏是 Romeo，是個 Montague 家的人。wherefore 就是「為了什麼」，至今仍保存在「the whys and wherefores」（來龍去脈）裡。",
+    "stages": {
+      "enm|wherfore": {
+        "meaning": "為了什麼"
+      }
+    }
+  },
+  "anon": {
+    "gloss": "很快、不久（原意「立刻」）",
+    "story": "on ān（「在一之中」）原指立即。可是看看 Henry IV, Part 1 裡酒館小廝嘴上不停喊「Anon, anon, sir!」（來了來了，爺！）人卻遲遲不到，就知道「立刻」怎麼滑成了「待會兒」；後來 presently 也走上同一條路。",
+    "stages": {
+      "ang|on ān": {
+        "meaning": "在一（瞬）之間，立刻"
+      },
+      "enm|anon": {
+        "meaning": "立即"
+      },
+      "en|anon": {
+        "meaning": "很快"
+      }
+    }
+  },
+  "betwixt": {
+    "gloss": "在……之間",
+    "story": "betwixt 和 between 是兄弟，都建立在古英語表示「二」的字上。字尾的 -t 是中古英語時期悄悄添上的，amidst、amongst 也一樣。它保存在「betwixt and between」（兩頭不著、不上不下）裡。"
+  },
+  "prithee": {
+    "gloss": "請（字面是「我求你」）",
+    "story": "由「I pray thee」（我求你）擠壓而成，最早見於 1570 年代的文字，在伊莉莎白時代的戲劇裡隨處可見。thee 式微，prithee 也跟著退場，改由 please（「if it please you」的縮略）接手它的工作。"
+  },
+  "zounds": {
+    "gloss": "表示驚訝或憤怒的咒語：「憑上帝的傷口！」",
+    "story": "一種改頭換面的咒罵語：「by God's wounds」（憑上帝的傷口）擠成了 zounds，正如 ’sblood 掩飾了「God's blood」（上帝的血）。1606 年的一項國會法令對舞台上的褻瀆言詞處以罰款，1623 年 First Folio 彙編 Shakespeare 劇作時，許多 zounds 就這樣悄悄被刪掉了。"
+  },
+  "yclept": {
+    "gloss": "名叫、稱為",
+    "story": "開頭的 y- 是古英語字首 ge- 僅存的痕跡；ge- 用來標示過去分詞，在德語裡依然活著（gesagt，「說過」）。從 Shakespeare 以來，作家一直把 yclept 當作刻意仿古的點綴。",
+    "stages": {
+      "ang|ġeclypod": {
+        "meaning": "被稱為"
+      }
+    }
+  },
+  "quoth": {
+    "gloss": "說道（只用於「quoth I」、「quoth he」）",
+    "story": "古英語 cweþan（說）的過去式。這個動詞的其他詞形全都死了，只有它活下來，而且只能擺在主詞前面：「Quoth the Raven, “Nevermore”」（烏鴉說道：「永不復還」，Edgar Allan Poe，1845 年）。它有個親戚活在 bequeath（遺贈）裡，意思是把財物「說給」某人。",
+    "stages": {
+      "gem-pro|*kweþaną": {
+        "meaning": "說"
+      },
+      "ang|cwæþ": {
+        "meaning": "說了"
+      }
+    }
+  },
+  "gramercy": {
+    "gloss": "多謝",
+    "story": "古法語 grant merci（「大大的感謝」）在十四世紀英語化而成。它如今只剩舞台腔的驚嘆用法，法語則照樣說 merci；這個字可追溯到拉丁文 mercēs（工資），道謝彷彿是一種付款。",
+    "stages": {
+      "la|mercēs": {
+        "meaning": "報酬、工資"
+      },
+      "fro|grant merci": {
+        "meaning": "大大的感謝"
+      }
+    }
+  },
+  "sooth": {
+    "gloss": "真實、真相",
+    "story": "Sōþ 意為真實或真相，因此 soothsayer（占卜者）就是「說實話的人」。它的動詞 soothe 起初是「證明為真」，接著變成「附和、奉承」，最後才是「安撫」。梵語 satya（「真理」）是它的遠親。",
+    "stages": {
+      "ine-pro|*h₁sónts": {
+        "meaning": "存在的、真實的"
+      },
+      "gem-pro|*sanþaz": {
+        "meaning": "真的"
+      }
+    }
+  },
+  "lief": {
+    "gloss": "樂意地、甘願地（如「I'd as lief」）",
+    "story": "Lēof 意為親愛的、心愛的，與 love、believe 和德語 lieb 同一字根。Julius Caesar 裡的 Cassius 說：「I had as lief not be as live to be in awe of such a thing as I myself」，意思是要他對一個和自己沒兩樣的人誠惶誠恐地活著，他寧可不存在。",
+    "stages": {
+      "gem-pro|*leubaz": {
+        "meaning": "親愛的"
+      },
+      "ang|lēof": {
+        "meaning": "親愛的、心愛的"
+      }
+    }
+  },
+  "kith": {
+    "gloss": "朋友、鄰里與家鄉（今只用於「kith and kin」）",
+    "story": "Cȳþþ 源自 cūþ（「已知的」），uncouth 裡也是它，該字原意是「陌生的」。kith 是你認識的人和地方，是你的故土；kin 則是你的親人。如今這個字只活在押頭韻的「kith and kin」（親朋好友）裡。",
+    "stages": {
+      "ine-pro|*ǵneh₃-": {
+        "meaning": "知道"
+      },
+      "ang|cȳþþ": {
+        "meaning": "知識；故土"
+      }
+    }
+  },
+  "ruth": {
+    "gloss": "憐憫、同情",
+    "story": "ruth 就是 rue 的那種感受：為他人感到憐惜、難過。Milton 在 Lycidas（1637 年）中寫道：「Look homeward, Angel, now, and melt with ruth」（天使啊，回望故土，因哀憐而心碎吧）。這個名詞枯萎了，它的否定形 ruthless（無情的）卻欣欣向榮。",
+    "stages": {
+      "ang|hrēowan": {
+        "meaning": "懊悔、哀傷"
+      }
+    }
+  },
+  "reck": {
+    "gloss": "在意、理會",
+    "story": "reck 是留心、聽進去。Ophelia 勸哥哥別像那種「recks not his own rede」的牧師，只會勸人、自己卻不照做。reck 淡出了，reckless（魯莽的）卻從沒消失。"
+  },
+  "mickle": {
+    "gloss": "很多的、大的",
+    "story": "古英語 micel（「大」）一分為二：南方的 muchel 磨損成 much，北方的 mickle（或 muckle）則保存在低地蘇格蘭語裡。諺語「many a little makes a mickle」（積少成多）後來被訛傳成「many a mickle makes a muckle」；mickle 和 muckle 本是同一個字，這麼一改就完全說不通了。"
+  },
+  "eftsoons": {
+    "gloss": "不久之後；再次",
+    "story": "eft（再、之後）+ soon。到 1798 年它早已過時，Coleridge 卻在 The Rime of the Ancient Mariner 裡把它翻出來，營造陰森的古意：「Eftsoons his hand dropt he」（他隨即鬆開了手）。",
+    "stages": {
+      "ang|eftsōna": {
+        "meaning": "再次、不久之後"
+      }
+    }
+  },
+  "kine": {
+    "gloss": "母牛（cow 的舊複數形）",
+    "story": "古英語靠變換母音來構成 cū 的複數：cū、cȳ，就像 mouse 和 mice。中古英語又在上面疊了 oxen 那種 -en 複數字尾，造出 kine，成了雙重複數。King James Bible 裡，法老就夢見「seven well favoured kine」（七隻美好肥壯的母牛）。",
+    "stages": {
+      "ine-pro|*gʷṓws": {
+        "meaning": "母牛"
+      },
+      "ang|cȳ": {
+        "meaning": "母牛（複數）"
+      }
+    }
+  },
+  "nill": {
+    "gloss": "不願意；拒絕（will 的反面）",
+    "story": "古英語可以把「不」直接黏到動詞上：ne + willan 就成了 nyllan（「不想要」）。「will I, nill I」（不管我願不願意）這句話磨損成 willy-nilly，如今 nill 只活在這裡。",
+    "stages": {
+      "ang|nyllan": {
+        "meaning": "ne + willan，「不想要」"
+      }
+    }
+  },
+  "twain": {
+    "gloss": "二",
+    "story": "古英語的「二」有陽性的 twēgen，以及陰性和中性的 twā；前者變成 twain，後者變成 two。密西西比河上的汽船水手測深時，若測得兩噚、水深安全，就高喊「mark twain!」；Samuel Clemens 便拿它當了筆名。",
+    "stages": {
+      "ine-pro|*dwóh₁": {
+        "meaning": "二"
+      },
+      "ang|twēgen": {
+        "meaning": "二（陽性）"
+      }
+    }
+  },
+  "fain": {
+    "gloss": "樂意地、欣然（如「I would fain go」）",
+    "story": "Fægen 意為高興，fain 後來指欣然、熱切地；Shakespeare 筆下的人物什麼事都 would fain（很想）做做看。動詞 fawn 出自同一字根，起初只是「歡喜」，後來才淪為卑躬屈膝地巴結。",
+    "stages": {
+      "gem-pro|*faganaz": {
+        "meaning": "高興的"
+      },
+      "ang|fægen": {
+        "meaning": "高興的"
+      }
+    }
+  },
+  "wight": {
+    "gloss": "生物、存在物；人",
+    "story": "Wiht 指任何生物或事物。nā wiht（「無一物」）變成 naught，ā wiht（「任何東西」）變成 aught，而「not a whit」（絲毫不）也是同一個字。wight 本身如今在奇幻小說裡陰魂不散，始作俑者是 Tolkien 筆下的 barrow-wight（古塚屍妖）。",
+    "stages": {
+      "gem-pro|*wihtiz": {
+        "meaning": "事物、生物"
+      }
+    }
+  },
+  "eke": {
+    "gloss": "也、而且",
+    "story": "Ēac（「也」）是德語 auch 的親戚。另有一個相關的 eke，意為「附加物」，你之所以有 nickname（綽號）就是它的緣故：ekename（「額外的名字」）被人誤聽成了 nekename。",
+    "stages": {
+      "gem-pro|*auk": {
+        "meaning": "也"
+      }
+    }
+  },
+  "sennight": {
+    "gloss": "一星期（「七夜」）",
+    "story": "盎格魯-撒克遜人以夜而非日來計時，所以一週是 seofon niht，兩週是 fēowertīene niht。後者變成 fortnight，在英國至今仍是日常用語；前者磨損成 sennight 後消失無蹤，不過 Macbeth 的女巫還詛咒一名水手要熬過「weary sev'nnights nine times nine」（九九八十一個疲憊的星期）。",
+    "stages": {
+      "ang|seofon nihta": {
+        "meaning": "七夜"
+      }
+    }
+  },
+  "knave": {
+    "gloss": "不老實的人、無賴；（紙牌）傑克",
+    "story": "Cnafa 原本只是男孩，德語 Knabe 至今仍是此意。男孩常當僕人，僕人又被認定都是壞胚子，到 1300 年 knave 已經是無賴了。紙牌上的 knave 後來改稱 jack，那也是個稱呼卑微小伙子的字。",
+    "stages": {
+      "gem-pro|*knabô": {
+        "meaning": "男孩"
+      },
+      "ang|cnafa": {
+        "meaning": "男孩"
+      },
+      "enm|knave": {
+        "meaning": "僕人"
+      },
+      "en|knave": {
+        "meaning": "無賴"
+      }
+    }
+  },
+  "churl": {
+    "gloss": "粗野無禮的人；原指自由農民",
+    "story": "在盎格魯-撒克遜法律裡，ceorl 是最低階的自由人，既非奴隸也非貴族。征服之後，它先降為「農民」，再淪為「鄉巴佬」，給我們留下了 churlish（粗魯的）。它在歐陸的親戚混得好得多：Karl，也就是後來成為 Charles 的那個名字。",
+    "stages": {
+      "gem-pro|*karlaz": {
+        "meaning": "男人、自由人"
+      },
+      "ang|ceorl": {
+        "meaning": "最低階的自由人"
+      },
+      "enm|cherl": {
+        "meaning": "農民"
+      },
+      "en|churl": {
+        "meaning": "粗人"
+      }
+    }
+  },
+  "leman": {
+    "gloss": "心上人、情人",
+    "story": "字面意思是「親愛的人」：lēof + man，那時 man 指任何人。中世紀的靈修詩可以稱基督或聖母瑪利亞為 leman；後來它滑向「私通的情人」，最後從語言裡消失。",
+    "stages": {
+      "ang|lēof + mann": {
+        "meaning": "親愛的 + 人"
+      }
+    }
+  },
+  "swain": {
+    "gloss": "鄉村少年；年輕的戀人或追求者",
+    "story": "古諾斯語 sveinn 指男孩或僕人。田園詩人把 swain 變成害相思病的牧羊人，但原義還藏在 boatswain（水手長，字面是「船上僕役」）和 coxswain（舵手）裡。",
+    "stages": {
+      "gem-pro|*swainaz": {
+        "meaning": "男孩、僕人"
+      },
+      "non|sveinn": {
+        "meaning": "男孩、僕人"
+      }
+    }
+  },
+  "thole": {
+    "gloss": "忍受、承受",
+    "story": "Þolian 意為忍耐，與拉丁文 tolerare（容忍）有遙遠的共同字根。1500 年後它退出標準英語，卻從未離開蘇格蘭和英格蘭北部，在那裡你仍可以 thole（苦熬）一段漫長的等待。",
+    "stages": {
+      "ine-pro|*tel-": {
+        "meaning": "承擔、忍受"
+      }
+    }
+  },
+  "verily": {
+    "gloss": "確實、誠然",
+    "story": "在英語裡由 verray 構成，verray 來自古法語的「真的」，也就是 very 的祖先；信經裡的「very God of very God」（出自真神的真神），very 仍是「真」的意思。King James Bible 的「Verily, verily, I say unto thee」（我實實在在地告訴你），譯的是希臘語的 amēn, amēn。",
+    "stages": {
+      "la|vērus": {
+        "meaning": "真的"
+      },
+      "fro|verai": {
+        "meaning": "真的"
+      }
+    }
+  },
+  "doth": {
+    "gloss": "做（do 的舊第三人稱形式）",
+    "story": "南部英語在 he／she／it 的動詞後加 -th（he doth、she hath、it maketh），北部則用 -s，可能受了諾斯語影響。到 Shakespeare 的時代，-s 在口語中已佔上風；1611 年的 King James Bible 卻保留了較古老的 -eth，使它幾乎一問世就顯得莊嚴而古雅。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "安放、放置、做"
+      }
+    }
+  },
+  "yea": {
+    "gloss": "是的",
+    "story": "早期現代英語有四個應答詞：yea 和 nay 回答一般問句，yes 和 no 則回答否定問句（「Do you not know?」—「Yes, I do」）。1529 年，Thomas More 就訓斥 William Tyndale 把它們搞混了。到 1600 年，yes 和 no 已經勝出；yea 則保存在表決用語「the yeas and nays」（贊成與反對）裡。"
+  },
+  "ere": {
+    "gloss": "在……之前",
+    "story": "Ǣr 意為「之前」或「較早」，它也正是 early（ǣrlīce）的祖先。ere 保存在詩歌裡，也保存在回文「Able was I ere I saw Elba」中。",
+    "stages": {
+      "gem-pro|*airiz": {
+        "meaning": "較早"
+      }
+    }
+  },
+  "coxcomb": {
+    "gloss": "自負浮誇的人；原指弄臣的帽子",
+    "story": "宮廷弄臣戴的帽子形似公雞的紅色雞冠，於是「cock's comb」成了小丑帽（King Lear 裡的弄臣就要把自己那頂送給 Kent），後來又指傻瓜本人。到 1600 年，它指的是像公雞般昂首闊步的虛榮紈褲子弟。",
+    "stages": {
+      "enm|cokkes comb": {
+        "meaning": "公雞的雞冠"
+      },
+      "en|coxcomb": {
+        "meaning": "弄臣的帽子"
+      },
+      "en|coxcomb#2": {
+        "meaning": "傻瓜；愛慕虛榮的紈褲子弟"
+      }
+    }
+  },
+  "wantrust": {
+    "gloss": "不信任、猜疑",
+    "story": "wan- 表示缺乏，如 wanhope（絕望）和 wanton（字面是「缺乏管教的」）。Chaucer 的 Manciple's Tale 高呼：「O wantrust, ful of fals suspecioun!」（啊，猜忌，滿懷虛妄的疑心！）但最後勝出的是 distrust 和 mistrust，這一家子只有 wanton 倖存。",
+    "stages": {
+      "non|traust": {
+        "meaning": "信任"
+      },
+      "enm|wan- + trust": {
+        "meaning": "缺乏 + 信任"
+      }
+    }
+  },
+  "overmorrow": {
+    "gloss": "後天",
+    "story": "英語曾經有個俐落的字表示「後天」，就像德語 übermorgen 和荷蘭語 overmorgen。它在十七世紀絕跡，此後英語再也沒找到能一字道盡的說法。",
+    "stages": {
+      "ang|morgen": {
+        "meaning": "早晨、翌日"
+      }
+    }
+  },
+  "ugsome": {
+    "gloss": "可怕的、令人作嘔的、駭人的",
+    "story": "由借自諾斯語的 ug（「懼怕」）加上 -some（如 fearsome）構成。它的手足 ugly（源自古諾斯語 uggligr，「可怕的」）活了下來，語意從「嚇人」軟化成僅僅是不好看；ugsome 則只在低地蘇格蘭語裡苟延殘喘。",
+    "stages": {
+      "non|ugga": {
+        "meaning": "害怕"
+      },
+      "enm|uggen": {
+        "meaning": "懼怕"
+      }
+    }
+  },
+  "swink": {
+    "gloss": "辛苦勞作、做苦工",
+    "story": "swink 是揮汗如雨的苦活。Chaucer 筆下那位貪圖享樂的僧侶，看不出有什麼理由要「swynken with his handes」（動手幹粗活）；累垮的人就叫 forswonke。Milton 在 1634 年還能寫出「swink't hedger」（累壞了的修籬人），但法國出身的 toil 和 labour 早已接管一切。"
+  },
+  "curglaff": {
+    "gloss": "初次躍入冷水時的那一下冰震",
+    "story": "低地蘇格蘭語詞彙，十九世紀初由低地蘇格蘭語辭典大家 John Jamieson 收錄，指洗浴時剛扎進冷水那一瞬間受到的衝擊。每個冬泳的人都懂這種感覺；標準英語卻始終沒有一個字能形容它。"
+  },
+  "snollygoster": {
+    "gloss": "精明而毫無原則的人，尤指政客",
+    "story": "來源不明的美國俚語，最早見於 1840 年代，用來罵那些沒有原則、一心謀官的人。1952 年，Harry Truman 總統在助選途中興高采烈地讓它復活；每當政壇需要新鮮的罵人話，它就又冒出頭來。"
+  },
+  "mumpsimus": {
+    "gloss": "頑固抱守錯誤或過時的習慣；有這種毛病的人",
+    "story": "Henry VIII 的秘書 Richard Pace 在 1517 年講過一個故事：有位老神父望彌撒時，三十年來一直把「quod in ore mumpsimus」含含糊糊地念下去，正確的字其實是 sumpsimus；被人糾正後，他說絕不拿自己的老 mumpsimus 去換任何人的新 sumpsimus。1545 年，Henry VIII 本人也責備國會：「some be too stiff in their old mumpsimus, others be too busy and curious in their new sumpsimus」（有些人死守舊的 mumpsimus，另一些人則對新的 sumpsimus 太過熱中、好事）。",
+    "stages": {
+      "la-ecc|quod in ore sumpsimus": {
+        "meaning": "我們領受於口中之物"
+      }
+    }
+  },
+  "crapulous": {
+    "gloss": "因飲食過度而不適的",
+    "story": "希臘語 kraipalē 是宿醉的頭痛；拉丁文借為 crāpula，指醉酒。英語在十六世紀引進 crapulous，形容縱慾過度後那種腫脹難受的慘狀。別看長相，它跟 crap 毫無關係，後者來自一個表示穀殼的中世紀字。",
+    "stages": {
+      "grc|κραιπάλη (kraipálē)": {
+        "meaning": "宿醉頭痛"
+      },
+      "la|crāpula": {
+        "meaning": "醉酒"
+      }
+    }
+  },
+  "apricity": {
+    "gloss": "冬日陽光的暖意",
+    "story": "Henry Cockeram 於 1623 年出版的 English Dictionarie 收有此字，釋義是「the warmnesse of the Sunne in Winter」（冬天太陽的溫暖），源自拉丁文 aprīcus（向陽的）。它似乎從未在口語中流行過，但喜愛失落詞彙的人把它撿了回來，用來形容二月裡第一張曬得暖洋洋的長椅。",
+    "stages": {
+      "la|aprīcus": {
+        "meaning": "被太陽曬暖的"
+      },
+      "la|aprīcitās": {
+        "meaning": "陽光和煦"
+      }
+    }
+  },
+  "hugger-mugger": {
+    "gloss": "祕密行事；混亂、亂七八糟",
+    "story": "一個來源不明的疊韻雜拌詞。Hamlet 裡的 Claudius 承認，他們把遇害的 Polonius「in hugger-mugger」草草埋了，匆忙又偷偷摸摸。後來它才有了「一團混亂」的意思。"
+  },
+  "slugabed": {
+    "gloss": "賴床的懶人",
+    "story": "slug 先指懶人，很久以後才指那種黏答答的生物；蛞蝓的名字正是得自「懶散遲緩」的意象。Romeo and Juliet 裡，奶媽想叫醒 Juliet：「Why, lamb! why, lady! fie, you slug-a-bed!」（哎，小羊兒！哎，小姐！羞羞，你這懶蟲！）卻發現她看似已經死了。",
+    "stages": {
+      "enm|slugge": {
+        "meaning": "懶鬼"
+      }
+    }
+  },
+  "cockalorum": {
+    "gloss": "自以為了不起的矮小男人",
+    "story": "最早見於 1715 年：在 cock 上添了個異想天開的仿拉丁文尾巴，指像矮腳雞般趾高氣揚的男人。法蘭德斯語 kockeloeren（「啼叫」）可能也推了它一把。"
+  },
+  "ninnyhammer": {
+    "gloss": "傻瓜、呆子",
+    "story": "ninny（或許來自「an innocent」，即呆子）加上 hammer，至於為什麼加槌子，無人知曉。它在十七、十八世紀十分興旺，如今多半只出現在「精彩的失傳罵人話」清單裡。"
+  },
+  "fustilarian": {
+    "gloss": "惡棍、下流胚子",
+    "story": "大概是 Shakespeare 自創的字，或許出自 fustilugs（肥胖邋遢的人）。Henry IV, Part 2 裡，Falstaff 對 Quickly 老闆娘咆哮：「Away, you scullion! you rampallion! you fustilarian! I'll tickle your catastrophe!」（滾開，你這洗碗婢！潑婦！下流胚！看我不搔你的屁股！）",
+    "stages": {
+      "en|fustilugs": {
+        "meaning": "肥胖邋遢的人"
+      }
+    }
+  },
+  "coney": {
+    "gloss": "兔子，尤指成兔",
+    "story": "幾百年間，這種動物就叫 coney，rabbit 只指幼兔。coney 以前和 honey 押韻，跟某個粗俗俚語近得令人尷尬，這或許是 rabbit 到十九世紀取而代之的原因之一。King James Bible 裡的「conies」其實是蹄兔；紐約的 Coney Island 大概是因島上的兔子而得名。",
+    "stages": {
+      "la|cunīculus": {
+        "meaning": "兔子"
+      }
+    }
+  },
+  "pismire": {
+    "gloss": "螞蟻",
+    "story": "以氣味命名的螞蟻：蟻丘會散發甲酸那股嗆鼻、像尿一樣的味道。mire 本身就是表示螞蟻的古字（比較丹麥語 myre）。pismire 在英語裡忙進忙出了五百年，最後文雅的說法還是選定了樸素的 ant。",
+    "stages": {
+      "non|maurr": {
+        "meaning": "螞蟻"
+      },
+      "enm|pissemyre": {
+        "meaning": "尿 + mire（螞蟻）"
+      }
+    }
+  },
+  "emmet": {
+    "gloss": "螞蟻（方言）；在 Cornwall 指觀光客",
+    "story": "古英語 ǣmete 變成了兩個字：在某些方言裡磨損成 ant，在另一些方言裡則維持 emmet。emmet 在英格蘭西南部存活下來；在 Cornwall，它還是對每年夏天蜂擁到海灘的觀光客的戲稱。",
+    "stages": {
+      "ang|ǣmete": {
+        "meaning": "螞蟻"
+      }
+    }
+  },
+  "dumbledore": {
+    "gloss": "熊蜂（英格蘭方言）",
+    "story": "英格蘭南部方言裡稱呼熊蜂的字，自十八世紀末就有記載。J. K. Rowling 把它借去給 Hogwarts 的校長當名字，因為她想像他在城堡裡一邊閒晃一邊哼著小調。"
+  },
+  "ultracrepidarian": {
+    "gloss": "對自己不懂的事大發議論的人",
+    "story": "Pliny 記述，畫家 Apelles 接受一位鞋匠指正畫中的涼鞋；可是當這人得寸進尺批評起腿部時，他回敬說：鞋匠的評斷不該高過涼鞋。1819 年，William Hazlitt 把這句斥責變成一個字，痛批評論家 William Gifford 是「ultra-crepidarian」。",
+    "stages": {
+      "la|nē suprā crepidam sūtor iūdicāret": {
+        "meaning": "鞋匠評斷不可高過涼鞋"
+      }
+    }
+  },
+  "elflock": {
+    "gloss": "糾結的髮團，怪罪於調皮的精靈",
+    "story": "睡覺的人頭髮打結，都算在精靈頭上。Romeo and Juliet 裡，Mercutio 口中的仙后 Queen Mab「bakes the elf-locks in foul sluttish hairs」（把邋遢髒髮結成精靈髮團）；King Lear 裡的 Edgar 假扮瘋子時，也發誓要「elf all my hair in knots」（把滿頭亂髮打成死結）。",
+    "stages": {
+      "ang|ælf": {
+        "meaning": "精靈"
+      }
+    }
+  }
+}

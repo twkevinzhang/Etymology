@@ -1,0 +1,274 @@
+{
+  "flamingo": {
+    "gloss": "頸部細長的高大粉紅色涉禽；紅鶴",
+    "story": "火焰色的鳥：普羅旺斯語 flamenc，由 flama（火焰）加上一個表示「像…」的日耳曼詞尾構成。紅鶴的粉紅色，來自牠們所吃藻類和小蝦中的色素。",
+    "stages": {
+      "la|flamma": { "meaning": "火焰" },
+      "pro|flamenc": { "meaning": "火焰色的" }
+    }
+  },
+  "marmalade": {
+    "gloss": "以柑橘類水果、尤其是柳橙製成的果醬",
+    "story": "葡萄牙語 marmelada 原是質地硬實的榲桲糕，來自 marmelo（榲桲），最終上溯到希臘語 melimēlon（蜜蘋果）。有人說它源自「Marie malade」（生病的瑪麗），是給臥病的 Mary Queen of Scots 調製的良方，這是杜撰：Mary 1542 年出生，早在幾十年前英語就有 marmalade 了。柳橙取代榲桲是後來的事。",
+    "stages": {
+      "grc|μελίμηλον (melimēlon)": { "meaning": "蜜蘋果" },
+      "la|melimēlum": { "meaning": "甜蘋果" },
+      "pt|marmelo": { "meaning": "榲桲" },
+      "pt|marmelada": { "meaning": "榲桲糕" },
+      "en|marmalade": { "meaning": "榲桲果醬" }
+    }
+  },
+  "mango": {
+    "gloss": "香甜多汁、有大果核的熱帶水果；芒果",
+    "story": "抵達印度西南海岸 Kerala 的葡萄牙商人學會了馬拉雅拉姆語 māṅṅa，它和坦米爾語 māṅkāy（芒果）是姊妹詞；葡萄牙人帶著 manga 走遍自己的帝國。英語在 1580 年代從他們那裡學到這個字。",
+    "stages": {
+      "ta|மாங்காய் (māṅkāy)": { "meaning": "芒果" }
+    }
+  },
+  "buffalo": {
+    "gloss": "大型野牛；在北美指美洲野牛（bison）",
+    "story": "希臘語 boubalos 大概是由 bous（牛）構成的，原指一種非洲羚羊；拉丁文和葡萄牙語把它挪給了亞洲的水牛。後來北美的英國移民又把它安到 bison 頭上，而 bison 根本不是 buffalo。",
+    "stages": {
+      "ine-pro|*gʷṓws": { "meaning": "牛" },
+      "grc|βούβαλος (boubalos)": { "meaning": "羚羊；野牛" }
+    }
+  },
+  "coffee": {
+    "gloss": "以烘焙研磨的咖啡豆沖煮的熱飲",
+    "story": "阿拉伯語 qahwa 原本指酒，直到 1400 年代葉門的蘇非派信徒把它用在這種新飲料上。土耳其語 kahve 把它帶進歐洲，成為義大利語 caffè、法語 café 和荷蘭語 koffie；英語很可能在 1600 年前後從荷蘭語接手。英國第一家咖啡館 1650 年在 Oxford 開張。",
+    "stages": {
+      "ar|قهوة (qahwa)": { "meaning": "酒的詩意稱呼；1400 年代起指咖啡" }
+    }
+  },
+  "sugar": {
+    "gloss": "取自甘蔗或甜菜的甜味結晶；糖",
+    "story": "梵語 śarkarā 原指砂礫，用來形容印度人最早從蔗汁熬出的粗糖粒，可說相當貼切。這個字跟著作物一路西行，經過波斯語和阿拉伯語。candy 也來自印度：梵語 khaṇḍa，一塊糖。",
+    "stages": {
+      "sa|शर्करा (śarkarā)": { "meaning": "砂礫；砂糖" }
+    }
+  },
+  "alcohol": {
+    "gloss": "葡萄酒、啤酒與烈酒中使人醉的成分；酒精",
+    "story": "al-kuḥl 就是 kohl，古埃及以來人們用來描眼線的細黑粉末。鍊金術士把它擴大指任何細粉，再指萬物最純的精華，於是「alcohol of wine」成了蒸餾烈酒。到了 1750 年代，這個派對上的精華已經獨占了整個字。",
+    "stages": {
+      "ar|الكحل (al-kuḥl)": { "meaning": "kohl，描眼線用的銻細粉" },
+      "la-med|alcohol": { "meaning": "任何細粉；後指提煉的精華" },
+      "en|alcohol": { "meaning": "細粉" },
+      "en|alcohol#2": { "meaning": "酒中使人醉的成分" },
+      "en|alcohol of wine": { "meaning": "蒸餾烈酒" }
+    }
+  },
+  "zero": {
+    "gloss": "數字 0；無",
+    "story": "印度數學家把空著的位置叫作 śūnya（空），阿拉伯語意譯為 ṣifr。Fibonacci 在 1202 年把它拉丁化為 zephirum，義大利人再擠壓成 zero，英語在 1600 年前後借入。cipher 是同一個字，只是借得更早。",
+    "stages": {
+      "sa|शून्य (śūnya)": { "meaning": "空、虛無" },
+      "ar|صفر (ṣifr)": { "meaning": "空的；零" },
+      "la-med|zephirum": { "note": "Fibonacci 使用的形式" },
+      "it|zero": { "note": "由 zefiro 縮擠而成" }
+    }
+  },
+  "cipher": {
+    "gloss": "密碼；也指無足輕重的人",
+    "story": "在指密碼之前，cipher 指的是零：阿拉伯語 ṣifr（空）。印度－阿拉伯數字讓中世紀歐洲人一頭霧水，於是 cipher 的意思擴及任何數字，再變成祕密文字。無名小卒至今仍叫「a mere cipher」。",
+    "stages": {
+      "sa|शून्य (śūnya)": { "meaning": "空、虛無" },
+      "ar|صفر (ṣifr)": { "meaning": "空的；零" },
+      "fro|cifre": { "meaning": "無、零" },
+      "enm|siphre": { "meaning": "數字 0" },
+      "en|cipher": { "meaning": "祕密文字" }
+    }
+  },
+  "algorithm": {
+    "gloss": "逐步解決問題的程序，尤指電腦所用者；演算法",
+    "story": "Muḥammad ibn Mūsā al-Khwārizmī，意即中亞「Khwarazm 人」，在巴格達寫下的教科書教會了歐洲人印度－阿拉伯數字。拉丁文譯者把他的名字變成 algorismus；後來英語改拼成 -thm，錯把它和希臘語 arithmos（數）扯上關係。",
+    "stages": {
+      "ar|الخوارزمي (al-Khwārizmī)": { "meaning": "「Khwarazm 人」，一位巴格達數學家" },
+      "la-med|algorismus": { "meaning": "印度－阿拉伯數字系統" },
+      "enm|algorisme, augrim": { "meaning": "用阿拉伯數字做的算術" },
+      "en|algorithm": { "note": "仿希臘語 arithmos（數）改拼" }
+    }
+  },
+  "admiral": {
+    "gloss": "艦隊司令；最高階的海軍將領",
+    "story": "阿拉伯語 amīr（指揮官）常出現在 amīr al-baḥr（海上指揮官）這類頭銜裡。歐洲人把 amīr-al 當成一個字，拉丁文抄寫員又比照 admirabilis（令人欽佩的）塞進一個 d。emir 是同一個字，另外借了一次。",
+    "stages": {
+      "ar|أمير البحر (amīr al-baḥr)": { "meaning": "海上指揮官" },
+      "enm|amiral": { "meaning": "埃米爾；薩拉森人的將領" },
+      "en|admiral": { "meaning": "艦隊司令" }
+    }
+  },
+  "magazine": {
+    "gloss": "定期出版的刊物；也指彈藥庫",
+    "story": "阿拉伯語 makhāzin 是倉庫。Edward Cave 1731 年創辦 The Gentleman's Magazine，用意是「文章的倉庫」；軍事上存放火藥或子彈的 magazine 則保留了較早的意思。法語的 magasin 至今仍指商店。",
+    "stages": {
+      "ar|مخازن (makhāzin)": { "meaning": "倉庫（makhzan 的複數）" },
+      "it|magazzino": { "meaning": "貨棧" },
+      "en|magazine": { "meaning": "倉庫；軍火庫" },
+      "en|magazine#2": { "meaning": "期刊" }
+    }
+  },
+  "giraffe": {
+    "gloss": "頸與腿都極長的高大非洲動物；長頸鹿",
+    "story": "來自阿拉伯語 zarāfa，經由義大利語傳入。在此之前，英語管牠叫 camelopard，即「駱駝豹」，因為牠有駱駝的身形、豹的斑紋；這個名字還保留在學名 Giraffa camelopardalis 裡。"
+  },
+  "cotton": {
+    "gloss": "取自植物蒴果的柔軟白色纖維，可紡紗織布；棉",
+    "story": "來自阿拉伯語 quṭn。中世紀歐洲人只認得羊毛和亞麻，長在植物上的「羊毛」簡直是奇觀；德語至今仍稱棉花為 Baumwolle（樹羊毛）。幾百年後，棉花推動了工業革命，也連帶推動了大西洋奴隸貿易。"
+  },
+  "sofa": {
+    "gloss": "可坐數人、有軟墊的長椅；沙發",
+    "story": "阿拉伯語 ṣuffa 是鋪滿地毯和靠墊的高起長凳或平台，鄂圖曼官員可能就坐在上面接見訪客。旅行者把這個字帶了回來，到 1717 年，歐洲人已用它稱呼自家的軟墊長椅。",
+    "stages": {
+      "ar|صفة (ṣuffa)": { "meaning": "長凳；鋪有靠墊的高台" },
+      "en|sofa": { "meaning": "東方鋪著軟墊的高台" },
+      "en|sofa#2": { "meaning": "有軟墊的長椅" }
+    }
+  },
+  "jar": {
+    "gloss": "寬口的玻璃或陶製容器；罐子",
+    "story": "阿拉伯語 jarra 是盛水的大陶甕。這個字沿著地中海商路傳入普羅旺斯語和法語，1400 年代初抵達英語；西班牙語和葡萄牙語至今仍把壺叫作 jarra。",
+    "stages": {
+      "ar|جرة (jarra)": { "meaning": "陶製水甕" }
+    }
+  },
+  "lemon": {
+    "gloss": "味酸的黃色柑橘類水果；檸檬",
+    "story": "波斯語 līmū 和阿拉伯語 laymūn 跟著果子本身一起旅行，中世紀的阿拉伯果農把它種遍地中海沿岸。lime 出自同一來源。1900 年代初起，俚語把沒用的東西叫 lemon；1960 年代起更特指爛車。"
+  },
+  "orange": {
+    "gloss": "圓而多汁的柑橘類水果；介於紅與黃之間的顏色",
+    "story": "弄丟那個 n 的是羅曼語言，不是英語：義大利語 una narancia 變成 un'arancia，法語大概又受 or（黃金）和 Orange 城的影響，把它變成 orenge。先有水果，才有色名；1500 年代以前，這顏色就叫「黃紅色」。",
+    "stages": {
+      "sa|नारङ्ग (nāraṅga)": { "meaning": "柑橘樹" },
+      "enm|orenge": { "meaning": "水果" },
+      "en|orange": { "meaning": "顏色" }
+    }
+  },
+  "amen": {
+    "gloss": "誠心所願；禱告結尾語",
+    "story": "希伯來語 āmēn 出自一個表示「堅定、確實」的字根，猶太會堂、教堂和清真寺的禱詞都以它作結；阿拉伯語作 āmīn。它經由希臘文和拉丁文，幾乎原封不動地傳進數百種語言，是世上最廣為人知的字之一。",
+    "stages": {
+      "hbo|אָמֵן (āmēn)": { "meaning": "誠然、但願如此" }
+    }
+  },
+  "hallelujah": {
+    "gloss": "讚美上帝；表示喜悅的歡呼",
+    "story": "halləlū（你們要讚美）+ Yāh（上帝名號的簡稱）。中世紀英格蘭唱的是拉丁文 alleluia；1530 年代的新教聖經譯者恢復了希伯來語的 h。Handel 的 Messiah（1742）讓這首合唱曲名揚世界。",
+    "stages": {
+      "hbo|הַלְלוּ־יָהּ (halləlū-yāh)": { "meaning": "你們要讚美 Yah（上帝）" }
+    }
+  },
+  "jubilee": {
+    "gloss": "特別的週年紀念，或其慶祝活動",
+    "story": "在希伯來聖經中，每第五十年是釋放之年，債務豁免、奴隸重獲自由，並以吹響 yōḇēl（公羊角）宣告。拉丁文把拼法往 iubilare（歡呼）那邊拉了拉，jubilee 就成了任何盛大的週年慶。",
+    "stages": {
+      "hbo|יוֹבֵל (yōḇēl)": { "meaning": "公羊角" },
+      "la-lat|iubilaeus": { "note": "拼法向 iubilare（歡呼）靠攏" }
+    }
+  },
+  "sabbath": {
+    "gloss": "每週一天的宗教安息日",
+    "story": "šabbāṯ，第七日，來自意為「停下、休息」的動詞。許多語言至今仍用它稱呼星期六，例如西班牙語 sábado、義大利語 sabato 和俄語 subbota；而 sabbatical 就是工作上的長假。",
+    "stages": {
+      "hbo|שַׁבָּת (šabbāṯ)": { "meaning": "安息日（來自 šāḇaṯ「停止」）" }
+    }
+  },
+  "cherub": {
+    "gloss": "有翅膀的天使，常畫成胖嘟嘟的小孩",
+    "story": "聖經裡的 cherubim 是令人敬畏的有翼守衛：他們與一把發火焰的劍擋住了重返伊甸園的路。文藝復興畫家把他們和古典藝術中圓潤的有翼嬰孩（putti）混在一起，cherub 從此走可愛路線。這個希伯來字或許來自阿卡德語中指「代求者」的詞。",
+    "stages": {
+      "hbo|כְּרוּב (kərūḇ)": { "meaning": "有翼的守護靈（複數 kərūḇīm）" }
+    }
+  },
+  "behemoth": {
+    "gloss": "龐然大物，尤指巨型組織或生物",
+    "story": "在《約伯記》中，上帝指給約伯看 Behemoth，一頭「吃草與牛一樣」的巨獸。這個希伯來字是「野獸」的複數，意思或許是「獸中之獸」。讀者猜過河馬或大象；英語則讓它泛指任何龐然大物。",
+    "stages": {
+      "hbo|בְּהֵמוֹת (bəhēmōṯ)": { "meaning": "群獸；巨獸" },
+      "en|behemoth": { "meaning": "任何龐大的事物" }
+    }
+  },
+  "camel": {
+    "gloss": "有一或兩個駝峰的大型沙漠動物；駱駝",
+    "story": "希臘人向黎凡特商人借來了這種動物的閃語名稱 kamēlos；可比較希伯來語 gāmāl 和阿拉伯語 jamal。字母 G 或許也有一段相同的淵源：腓尼基字母 gīml 變成希臘字母 gamma，它的名稱有時解作「駱駝」，不過也有人猜是「投擲棒」。",
+    "stages": {
+      "hbo|גָּמָל (gāmāl)": { "meaning": "駱駝（比較阿拉伯語 jamal）" }
+    }
+  },
+  "oasis": {
+    "gloss": "沙漠中有水的肥沃之地；綠洲",
+    "story": "大概來自古埃及語中指西部沙漠肥沃窪地的字，經由科普特語傳入希臘語。Herodotus 寫到一座名叫 Oasis 的城，從 Thebes 出發穿越沙地要走七天。進入英語後，它很快就能指任何避風港。",
+    "stages": {
+      "egy|wḥꜣt": { "meaning": "沙漠中的肥沃窪地" }
+    }
+  },
+  "ebony": {
+    "gloss": "取自熱帶樹木、極硬的深色木材；烏木",
+    "story": "古埃及語 hbnj 是法老從南方進口的黑色心材，ebony 因此是英語中可追溯得最古老的字之一。希臘語 ebenos 和拉丁文 hebenus 把它傳給古法語 eban；字尾 -y 或許是比照它的白色搭檔 ivory（象牙）而加的。",
+    "stages": {
+      "egy|hbnj": { "meaning": "烏木" }
+    }
+  },
+  "ghoul": {
+    "gloss": "盜墓食屍的惡靈；病態嗜奇的人",
+    "story": "在阿拉伯民間傳說中，ghūl 出沒於沙漠，誘旅人送命，並以屍體為食。英語在 1786 年透過 William Beckford 的哥德小說 Vathek 譯本認識了它。忽明忽暗的 Algol 星，名字就來自阿拉伯語 ra's al-ghūl（惡魔之首）。",
+    "stages": {
+      "ar|غول (ghūl)": { "meaning": "吞食旅人與死者的沙漠惡魔" }
+    }
+  },
+  "hummus": {
+    "gloss": "鷹嘴豆泥加芝麻醬、檸檬和大蒜調成的沾醬",
+    "story": "阿拉伯語 ḥummuṣ 就是「鷹嘴豆」；這道沾醬的全名是 ḥummuṣ bi-ṭaḥīna，鷹嘴豆配芝麻醬。1950 年代英語食譜注意到它，到 2000 年代，它在離東地中海千里之外的超市裡也成了常備品。",
+    "stages": {
+      "ar|حمص (ḥummuṣ)": { "meaning": "鷹嘴豆" }
+    }
+  },
+  "hashish": {
+    "gloss": "以大麻樹脂製成的毒品",
+    "story": "阿拉伯語 ḥashīsh 意為乾草。衍生詞 ḥashīshī（吸食 hashish 的人）是中世紀敘利亞和波斯的 Nizari Ismailis 派得到的敵意綽號，這一派以刺殺敵方首領令人聞風喪膽，綽號後來成了英語的 assassin（刺客）。他們到底有沒有用過這種藥頗值得懷疑：那些故事出自他們的敵人和 Marco Polo。",
+    "stages": {
+      "ar|حشيش (ḥashīsh)": { "meaning": "乾草、青草；大麻" }
+    }
+  },
+  "sheikh": {
+    "gloss": "阿拉伯的領袖、部落或家族首長；伊斯蘭宗教學者",
+    "story": "阿拉伯語 shaykh 意為「老人」，進而指因年高而受敬重的長者：部落、村莊或學派的首領。同樣出於敬老，拉丁文 senex（老人）也成了 senator（元老、參議員）的字根。",
+    "stages": {
+      "ar|شيخ (shaykh)": { "meaning": "老人、長者" }
+    }
+  },
+  "shibboleth": {
+    "gloss": "用來辨認自己人的習俗、說法或信念",
+    "story": "在《士師記》中，基列人把守約旦河渡口，要每個逃亡者說 šibbōleṯ。敵對的以法蓮人發不出 sh 音，只能說成「sibboleth」，當場露了餡。一個攸關生死的試音詞，後來成了任何表明歸屬的標記。",
+    "stages": {
+      "hbo|שִׁבֹּלֶת (šibbōleṯ)": { "meaning": "穀穗；水流" },
+      "en|shibboleth": { "meaning": "試音詞本身", "note": "見於 Coverdale 譯本聖經" },
+      "en|shibboleth#2": { "meaning": "某群體的口頭禪或過時信念" }
+    }
+  },
+  "kibbutz": {
+    "gloss": "以色列的集體農場社區",
+    "story": "現代希伯來語 kibbutz，意為「聚集」，出自表示「收集」的字根。第一個 kibbutz 是 Degania，1910 年由一群年輕移居者在加利利海邊建立，他們共享土地、勞動和收入；這也是希伯來語復興為日常語言這股大潮的一部分。",
+    "stages": {
+      "he|קיבוץ (kibbutz)": { "meaning": "聚集、集體" }
+    }
+  },
+  "paradise": {
+    "gloss": "天堂；至福完美的理想之地",
+    "story": "波斯諸王擁有廣闊的圍牆園林，滿是樹木和獵物，名字的意思是「四面圍牆」。希臘軍人 Xenophon 為之驚嘆，寫下了 paradeisoi；後來翻譯《創世記》的猶太學者用這個字指伊甸園，皇家獵場就這樣變成了天堂。",
+    "stages": {
+      "ine-pro|*dʰeyǵʰ-": { "meaning": "揉捏陶土；築牆" },
+      "ae|pairi-daēza": { "meaning": "圍起的園地（「四面圍牆」）", "note": "希臘語所借的古波斯語形式只能間接得知" },
+      "grc|παράδεισος (paradeisos)": { "meaning": "波斯園林、遊樂花園" },
+      "grc-koi|παράδεισος (paradeisos)": { "meaning": "伊甸園" }
+    }
+  },
+  "bazaar": {
+    "gloss": "小店與攤位聚集的市場；義賣會",
+    "story": "波斯語 bāzār 是設有棚頂攤位的市集，1600 年前後經由赴東方的旅人傳入英語。維多利亞時代的人借它來指慈善義賣。來自義大利語的 bizarre 只是讀音相近而已。",
+    "stages": {
+      "pal|wāzār": { "meaning": "市場" }
+    }
+  }
+}

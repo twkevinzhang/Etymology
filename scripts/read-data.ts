@@ -1,6 +1,7 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Dataset } from '../src/data/types';
+import type { Overlay } from '../src/data/localize';
 
 const root = join(import.meta.dirname, '..', 'data');
 const json = (p: string) => {
@@ -24,5 +25,18 @@ export function readDataset(): Dataset {
     eras: json('eras.json'),
     events: json('events.json'),
     influx: json('influx.json'),
+  };
+}
+
+export function readOverlay(): Overlay {
+  const meta = (name: string) => (existsSync(join(root, 'zh', `${name}.json`)) ? json(`zh/${name}.json`) : {});
+  const words = readdirSync(join(root, 'zh', 'words')).filter((f) => f.endsWith('.json')).sort();
+  return {
+    words: Object.assign({}, ...words.map((f) => json(join('zh', 'words', f)))),
+    languages: meta('languages'),
+    roots: meta('roots'),
+    eras: meta('eras'),
+    events: meta('events'),
+    influx: meta('influx'),
   };
 }

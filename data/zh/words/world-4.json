@@ -1,0 +1,224 @@
+{
+  "chili": {
+    "gloss": "辣椒屬植物味道辛辣的小果實；辣椒",
+    "story": "納瓦特爾語 chīlli。一心以為自己到了亞洲香料之地的 Columbus，把這些火辣的果莢叫作 pimientos（胡椒），其實它們和黑胡椒毫無親緣關係。兩個名字都留了下來，英語至今仍說 chili pepper。"
+  },
+  "coyote": {
+    "gloss": "北美與中美洲的野生犬科動物；郊狼",
+    "story": "納瓦特爾語 coyōtl。Aztec 神話中的 Huehuecoyotl（老郊狼）是掌管音樂與惡作劇的搗蛋神；在許多美洲原住民故事裡，Coyote 也扮演搗蛋鬼，那可是遠在他開始追逐走鵑之前的事了。"
+  },
+  "llama": {
+    "gloss": "與駱駝相近、毛茸茸的南美洲動物；駱馬",
+    "story": "克丘亞語 llama，是印加帝國的馱獸。西班牙語保留了雙 l，多數說西班牙語的人把它唸得像 y（「yama」），英語則照字面讀。Dalai Lama 的頭銜是一個毫不相干的藏語詞。"
+  },
+  "jerky": {
+    "gloss": "切成條狀風乾的肉；肉乾",
+    "story": "克丘亞語 ch'arki 是經日曬霜凍而成的肉條，餵飽了印加帝國的軍隊和接力信差。西班牙語 charqui 到美國成了 jerky；儘管看起來像，它跟 jerk（猛拉）一點關係也沒有。",
+    "stages": {
+      "qu|ch'arki": { "meaning": "肉乾" }
+    }
+  },
+  "puma": {
+    "gloss": "美洲的大型野生貓科動物；美洲獅",
+    "story": "克丘亞語 puma。很少有動物的名字比牠更多：cougar、panther、mountain lion 和 catamount 指的全是同一種大貓，Guinness World Records 曾把牠列為英語名稱最多的動物。"
+  },
+  "jaguar": {
+    "gloss": "中南美洲的大型斑紋野貓；美洲豹",
+    "story": "來自巴西沿海的古圖皮語，經由葡萄牙殖民者傳出。這種美洲最大的貓科動物，1935 年把名字借給了一款英國汽車；英國人和美國人到現在還為唸法各執一詞：JAG-yoo-ar 還是 JAG-wahr。"
+  },
+  "piranha": {
+    "gloss": "牙齒鋒利如刀的南美洲淡水魚；食人魚",
+    "story": "大概是古圖皮語 pirá（魚）+ ãîa（牙齒）。Theodore Roosevelt 結束 1913–14 年的巴西探險歸來後，稱牠們是「世界上最兇猛的魚」；事實上牠們很少攻擊人。",
+    "stages": {
+      "tpw|pirãîa": { "meaning": "大概是 pirá「魚」+ ãîa「牙齒」" }
+    }
+  },
+  "canoe": {
+    "gloss": "用槳划行的狹長小船；獨木舟",
+    "story": "它是歐洲最早聽到的美洲詞彙之一。1492 年 10 月，Columbus 遇見巴哈馬的泰諾人，在日記裡記下 canoa；他們划的獨木舟大得能載四十個人。"
+  },
+  "hurricane": {
+    "gloss": "風力極強的猛烈熱帶風暴；颶風",
+    "story": "來自泰諾語，經由西班牙語傳入。早期英語作者拼法莫衷一是，furacano、haurachana、herycano、uracan 都試過；Shakespeare 筆下的 King Lear 怒吼：「You cataracts and hurricanoes, spout!」（傾盆的瀑雨和颶風啊，噴吧！）現代拼法到 1600 年代中期才定型。"
+  },
+  "barbecue": {
+    "gloss": "戶外燒烤餐；烤肉架",
+    "story": "泰諾語 barbacoa 是一種架高的木框，可以睡在上面，也可以架在火上慢烤肉類。有人說它來自法語 barbe à queue（從鬍子到尾巴），指整隻牲口下去烤，這是毫無證據的通俗字源。",
+    "stages": {
+      "tnq|barbacoa": { "meaning": "用木條搭成的高架" }
+    }
+  },
+  "hammock": {
+    "gloss": "用帆布或網子懸掛起來的床；吊床",
+    "story": "Columbus 看到泰諾人睡在 hamaca 裡，也就是繫在樹間的網子。水手們有樣學樣，這個字每到一種語言就變一次形：英語 hammock，荷蘭語 hangmat（掛起來的蓆子），看似道地荷蘭話，其實不是。"
+  },
+  "tobacco": {
+    "gloss": "某種植物的乾葉，供吸食或嚼食；菸草",
+    "story": "西班牙語的 tabaco 取自加勒比海，16 世紀的編年史家說泰諾人用它指菸管或捲起的菸葉。可是在 Columbus 啟航之前，西班牙語和義大利語早已有個來自阿拉伯語、指藥草的相似詞，所以真正的來源並不確定。",
+    "stages": {
+      "tnq|tabaco": { "note": "據西班牙編年史家所述；仍有爭議" }
+    }
+  },
+  "moose": {
+    "gloss": "鹿科中體型最大的成員；駝鹿",
+    "story": "來自新英格蘭的一種阿爾岡昆語言，意思可能是「牠剝樹皮」，得自這種動物啃食樹木的習性。同一物種在英國叫作 elk。"
+  },
+  "raccoon": {
+    "gloss": "臉戴「眼罩」、尾有環紋的北美灰色哺乳動物；浣熊",
+    "story": "Captain John Smith 1608 年在 Virginia 記下 Powhatan 語詞 aroughcun。常有人說它的意思是「用手搔抓者」，聽來合理，但未經證實。英語把它修剪成 rackoon，再變成 raccoon。"
+  },
+  "skunk": {
+    "gloss": "會噴出惡臭的黑白色美洲哺乳動物；臭鼬",
+    "story": "來自新英格蘭南部的一種阿爾岡昆語言。語言學家把它追溯到一個原始阿爾岡昆語詞，由意為「撒尿」和「狐狸」的字根組成，用來形容一種靠噴液自衛的動物，倒也貼切。",
+    "stages": {
+      "alg|squnck": { "note": "新英格蘭南部的一種阿爾岡昆語言" }
+    }
+  },
+  "caucus": {
+    "gloss": "黨員推選候選人或決定政策的會議；黨團會議",
+    "story": "最早見於 John Adams 1763 年的日記，說的是波士頓一個事先敲定候選人的政治社團。來源不明：或許是 John Smith 記下的 Powhatan 語 caucauasu（顧問），也或許完全另有出處。",
+    "stages": {
+      "alg|caucauasu (Powhatan)": { "meaning": "顧問、長老", "note": "可能的來源之一" }
+    }
+  },
+  "kayak": {
+    "gloss": "有艙面覆蓋的輕巧窄身獨木舟",
+    "story": "格陵蘭語 qajaq，是單人用的海豹皮獵船，貼身到高手可以整個翻滾一圈再浮上來。1750 年代，英語透過丹麥人對格陵蘭的記述認識了它。qajaq 和 kayak 倒著讀都一樣。"
+  },
+  "igloo": {
+    "gloss": "用雪塊砌成的圓頂住所；雪屋",
+    "story": "在因紐特語 Inuktitut 中，iglu 就是「房子」，不論用石頭、草皮、漂流木還是雪蓋的都算。英語把它縮小到令北極探險家大感著迷的圓頂雪磚屋。",
+    "stages": {
+      "inu|iglu": { "meaning": "房子" },
+      "en|igloo": { "meaning": "雪屋" }
+    }
+  },
+  "anorak": {
+    "gloss": "防水的連帽外套；（英國俚語）書呆子氣的狂熱迷",
+    "story": "格陵蘭語 annoraaq，一種連帽的皮外衣。1980 年代的英國，它多了第二個意思：不善社交的狂熱迷，由來是鐵道迷在寒冷月台上穿的那種連帽防水外套。",
+    "stages": {
+      "inu|annoraaq": { "meaning": "連帽的皮製外衣" }
+    }
+  },
+  "kangaroo": {
+    "gloss": "以跳躍移動的澳洲大型有袋動物；袋鼠",
+    "story": "1770 年，Captain Cook 的 Endeavour 號在 Queensland 的 Endeavour River 整修時，船員記下了當地人對這種動物的稱呼。流行的傳說稱它的意思是「我聽不懂你說什麼」，但語言學家 John Haviland 在 1970 年代發現，說 Guugu Yimidhirr 語的人至今仍把一種大灰袋鼠叫作 gangurru。",
+    "stages": {
+      "aus|gangurru (Guugu Yimidhirr)": { "meaning": "一種大灰袋鼠" }
+    }
+  },
+  "boomerang": {
+    "gloss": "彎曲的投擲棒，其中某些種類會飛回投擲者手中；回力鏢",
+    "story": "來自 Sydney 一帶的某種原住民語言，1798 年記作 wo-mur-rang，到 1827 年已寫成 boomerang。只有部分 boomerang 是做來飛回的；較重的狩獵用款是直飛出去的。英語很快就用它指任何回頭打到自己的計謀。",
+    "stages": {
+      "aus|wo-mur-rang": { "note": "記錄於 Sydney 附近；確切的來源語言不明" }
+    }
+  },
+  "ukulele": {
+    "gloss": "來自夏威夷的四弦小吉他；烏克麗麗",
+    "story": "1879 年，來自 Madeira 的葡萄牙移民把一種小吉他 machete 帶到夏威夷；夏威夷人給它改名 ʻukulele（跳蚤），或許是形容演奏者手指飛快跳動。King Kalākaua 大力提倡，1915 年後它風靡美國本土。",
+    "stages": {
+      "haw|ʻukulele": { "meaning": "跳蚤（ʻuku「蚤」+ lele「跳躍」）" }
+    }
+  },
+  "wiki": {
+    "gloss": "使用者可共同編輯的網站",
+    "story": "1995 年，程式設計師 Ward Cunningham 以 Honolulu 機場的 Wiki Wiki Shuttle 接駁巴士為靈感，把他的可編輯網站命名為 WikiWikiWeb；wikiwiki 是夏威夷語的「非常快」。六年後，Wikipedia 帶著這個名字走遍全世界。",
+    "stages": {
+      "haw|wikiwiki": { "meaning": "迅速、飛快" }
+    }
+  },
+  "safari": {
+    "gloss": "觀賞或獵捕野生動物的遠行，尤指在非洲",
+    "story": "史瓦希里語 safari（旅程），來自阿拉伯語 safar，是東非沿岸數百年印度洋貿易留下的遺產。維多利亞時代的獵人讓它變成射獵野味的遠征；如今的 safari 大多只用鏡頭「射」照片。",
+    "stages": {
+      "ar|سفر (safar)": { "meaning": "旅程" },
+      "sw|safari": { "meaning": "旅程、遠行" }
+    }
+  },
+  "banjo": {
+    "gloss": "琴身圓如小鼓的弦樂器；班鳩琴",
+    "story": "被奴役的非洲人在加勒比海和美國南方製作葫蘆琴身的魯特琴；Thomas Jefferson 在 1781 年寫道：「他們特有的樂器是 Banjar，是從非洲帶來的。」這個名稱大概來自 Kimbundu 語的 mbanza，不過也有人認為源自葡萄牙語 bandurra。",
+    "stages": {
+      "bnt|mbanza (Kimbundu)": { "meaning": "一種弦樂器", "note": "可能的來源" }
+    }
+  },
+  "zombie": {
+    "gloss": "傳說中被法術復活的屍體；活像行屍走肉的人",
+    "story": "來自海地克里奧爾語 zonbi，指被巫術喚起、像奴隸般幹活的屍體，大概出自某個中非詞彙，例如 Kimbundu 語的 nzambi（神）。好萊塢的 White Zombie（1932）讓它成了電影怪物；奇怪的是，George Romero 的 Night of the Living Dead（1968）從頭到尾沒用這個字，而是把片中的活死人叫作「ghouls」。",
+    "stages": {
+      "bnt|nzambi (Kimbundu)": { "meaning": "神", "note": "可能的來源" },
+      "ht|zonbi": { "meaning": "被巫術喚起的屍體" }
+    }
+  },
+  "mammoth": {
+    "gloss": "冰河時期已滅絕的長毛象；（形容詞）巨大的",
+    "story": "俄語 mamont，大概來自某種西伯利亞語言，或許是 Mansi 語的「地角」，因為凍土裡不時有象牙出土。1802 年，一塊半噸重的「Mammoth Cheese」送到 Jefferson 總統手上，幫助這頭巨獸變成了形容任何龐然之物的形容詞。",
+    "stages": {
+      "ru|мамонт (mamont)": { "note": "大概來自某種西伯利亞語言" },
+      "en|mammoth#2": { "meaning": "巨大的（形容詞）" }
+    }
+  },
+  "vodka": {
+    "gloss": "以穀物或馬鈴薯蒸餾的無色烈酒；伏特加",
+    "story": "vodka 是俄語的「小水」：voda 加上指小詞尾，和英語 water 出自同一個古老字根。蓋爾語意為「生命之水」的 whisky 也屬同一字根；aquavit 和 eau-de-vie 則分別用拉丁文和法語說「生命之水」。",
+    "stages": {
+      "ine-pro|*wódr̥": { "meaning": "水" },
+      "ru|вода (voda)": { "meaning": "水" },
+      "ru|водка (vodka)": { "meaning": "小水" }
+    }
+  },
+  "sputnik": {
+    "gloss": "蘇聯的人造衛星，尤指第一顆",
+    "story": "俄語 s-（一起）+ put'（路）+ -nik：「同路人」，也就是衛星。1957 年 10 月 4 日蘇聯發射 Sputnik 1，震撼之下展開了太空競賽，也掀起一股 -nik 造詞熱，例如 beatnik 和 peacenik。",
+    "stages": {
+      "ru|спутник (sputnik)": { "meaning": "同路人（s-「一起」+ put'「路」）" },
+      "ru|Спутник-1 (Sputnik 1)": { "meaning": "第一顆人造衛星" }
+    }
+  },
+  "coach": {
+    "gloss": "四輪馬車或長途客運巴士；運動教練",
+    "story": "得名自匈牙利村莊 Kocs，它位於維也納與 Buda 之間的道路上，以輕快的馬車聞名：kocsi szekér 就是「Kocs 的車」。1830 年代的 Oxford 學生打趣說，家庭教師「載」著他們通過考試，coach 於是成了指導者、教練。",
+    "stages": {
+      "hu|kocsi (szekér)": { "meaning": "Kocs 的（車）" },
+      "en|coche, coach": { "meaning": "馬車" },
+      "en|coach": { "meaning": "私人指導老師" },
+      "en|coach#2": { "meaning": "運動教練" }
+    }
+  },
+  "paprika": {
+    "gloss": "乾燥甜椒磨成的紅色香料；紅椒粉",
+    "story": "匈牙利語 paprika 來自塞爾維亞-克羅埃西亞語，是 papar（胡椒）的指小詞：和英語 pepper 同一個字，經拉丁文、希臘語上溯到梵語 pippalī。然而 paprika 是用辣椒屬植物做的，這種新大陸植物和胡椒一點親緣也沒有。",
+    "stages": {
+      "sa|पिप्पली (pippalī)": { "meaning": "長胡椒" },
+      "sh|papar → paprika": { "meaning": "胡椒 → 小胡椒" }
+    }
+  },
+  "sauna": {
+    "gloss": "加熱到高溫供人蒸浴發汗的小房間；三溫暖",
+    "story": "它或許是全世界最知名的芬蘭語詞。芬蘭五百五十萬人口，約有三百萬間 sauna；芬蘭移民把這項習俗連同名稱帶到了世界各地。"
+  },
+  "kiwi": {
+    "gloss": "紐西蘭的一種不會飛的鳥；果肉翠綠、外皮多毛的水果；紐西蘭人",
+    "story": "毛利語 kiwi，大概是模仿這種鳥的叫聲。第一次世界大戰前後，紐西蘭士兵成了「Kiwis」；1959 年，出口商把「中國醋栗」改名為 kiwifruit（奇異果），堪稱行銷神來之筆。",
+    "stages": {
+      "mi|kiwi": { "meaning": "這種鳥，大概因叫聲得名" },
+      "en|kiwi": { "meaning": "鷸鴕（奇異鳥）" },
+      "en|Kiwi": { "meaning": "紐西蘭人" }
+    }
+  },
+  "tattoo": {
+    "gloss": "用墨水和針在皮膚上刺出的永久圖案；刺青",
+    "story": "Captain Cook 1769 年在大溪地寫道：男女都在身上塗畫，「他們的語言稱之為 Tattow」。水手們興致勃勃地學起這一套。軍中的 tattoo（歸營鼓號）是毫不相干的另一個字，來自荷蘭語 doe den tap toe（把酒桶龍頭關上）。",
+    "stages": {
+      "ty|tatau": { "meaning": "皮膚上的記號" }
+    }
+  },
+  "taboo": {
+    "gloss": "社會或宗教上對某事的禁止；禁忌",
+    "story": "Captain Cook 1777 年在東加遇到這個字：凡是 tapu 的事物都神聖而隔絕，不可觸碰。他指出這個詞有「非常廣泛的意義」。幾十年內，英語就用它指任何社會上的禁忌。",
+    "stages": {
+      "to|tapu": { "meaning": "神聖的、隔絕的、禁止的" }
+    }
+  }
+}

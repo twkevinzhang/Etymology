@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { findWord, wordColor } from '../../data';
 import type { Word } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { WordLink } from '../../ui/WordLink';
 import Lifespan from './Lifespan';
@@ -22,7 +23,7 @@ export default function LostCard({ w, index }: { w: Word; index: number }) {
       exit={{ opacity: 0, scale: 0.96, filter: 'blur(6px)', transition: { duration: 0.25 } }}
       transition={{ delay: Math.min(index, 12) * 0.045, duration: 0.7, ease: [0.16, 1, 0.3, 1], layout: { type: 'spring', stiffness: 300, damping: 34 } }}
     >
-      <a className="lost-card__link" href={href.word(w.id)} aria-label={`${w.word}: ${w.gloss}`} />
+      <a className="lost-card__link" href={href.word(w.id)} aria-label={`${w.word}${tr(': ', '：')}${w.gloss}`} />
       <p className="lost-card__top mono">
         <span className={`lost-card__status is-${w.status ?? 'extinct'}`}>{statusLabel(w)}</span>
         {era && <span>{era.name}</span>}
@@ -37,13 +38,13 @@ export default function LostCard({ w, index }: { w: Word; index: number }) {
       <div className="lost-card__life">
         <div className="lost-card__dates mono">
           <span>{lifespan(w)}</span>
-          {lived !== undefined && <span className="lost-card__lived">{lived} yrs</span>}
+          {lived !== undefined && <span className="lost-card__lived">{lived} {tr('yrs', '年')}</span>}
         </div>
         <Lifespan w={w} />
       </div>
       {w.replacedBy && (
         <p className="lost-card__by">
-          <span className="lost-card__arrow" aria-hidden="true">→</span> replaced by{' '}
+          <span className="lost-card__arrow" aria-hidden="true">→</span> {tr('replaced by', '取代者：')}{isZh ? '' : ' '}
           {by ? <WordLink word={by.id} className="lost-card__bylink" /> : <em>{w.replacedBy}</em>}
         </p>
       )}

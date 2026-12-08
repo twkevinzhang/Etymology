@@ -2,6 +2,7 @@ import { data, family, formatYear, rootOf, wordStream } from '../data';
 import type { Stage, StreamId, Word, WordStatus } from '../data';
 import { STREAM } from '../lib/streams';
 import { langInfo } from './langs';
+import { tr } from '../i18n';
 
 /**
  * One shape for everything the sheet renders, whether the word is curated (data/words) or was
@@ -102,7 +103,7 @@ export function langPeriod(lang: string): string | undefined {
   const l = langInfo(lang);
   if (l.start === undefined) return undefined;
   const a = formatYear(l.start, l.proto);
-  if (l.end === undefined) return `${a} – today`;
+  if (l.end === undefined) return `${a} – ${tr('today', '今')}`;
   const b = formatYear(l.end);
   return `${a} – ${b}`;
 }

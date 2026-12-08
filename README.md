@@ -50,6 +50,11 @@ is documented in [`src/data/types.ts`](src/data/types.ts). `npm run validate` ch
 years and shapes, and the build fails if the data is broken. The whole dataset can also be
 downloaded as JSON from the site's footer.
 
+**Chinese.** The site reads in Traditional Chinese by default, with an EN switch in the top bar.
+Translated data lives in [`data/zh/`](data/zh) and is laid over the English files at load time
+([`src/data/localize.ts`](src/data/localize.ts)); UI strings are `tr(en, zh)` pairs in the code.
+`npm run validate` fails if any English text has no Chinese. Live Wiktionary text stays English.
+
 **About the numbers.** Etymologies follow standard references (the OED, Etymonline and
 Wiktionary). The popularity curves are hand-estimated shapes, relative to each word's own peak,
 and are labelled as estimates on the site. "Today" frequencies come live from

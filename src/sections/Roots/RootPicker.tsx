@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import type { Root } from '../../data';
+import { tr } from '../../i18n';
 
 export interface Ranked {
   root: Root;
@@ -57,7 +58,7 @@ export default function RootPicker({ ranked, selected, onSelect, onSurprise, red
     <div className="rp">
       <div className="rp-bar">
         <span className="rp-title mono">
-          {ranked.length} {ranked.length === 1 ? 'root' : 'roots'} <span className="rp-sep">·</span> biggest families first
+          {ranked.length} {tr(ranked.length === 1 ? 'root' : 'roots', '個字根')} <span className="rp-sep">·</span> {tr('biggest families first', '大家族優先')}
         </span>
         <div className="rp-actions">
           <button
@@ -77,18 +78,18 @@ export default function RootPicker({ ranked, selected, onSelect, onSurprise, red
               <circle cx="15.5" cy="8.5" r="1.4" fill="currentColor" />
               <circle cx="8.5" cy="15.5" r="1.4" fill="currentColor" />
             </motion.svg>
-            Surprise me
+            {tr('Surprise me', '隨機挑一個')}
           </button>
-          <button type="button" className="rp-arrow" aria-label="Scroll roots left" onClick={() => page(-1)} disabled={edges.start}>
+          <button type="button" className="rp-arrow" aria-label={tr('Scroll roots left', '字根列向左捲動')} onClick={() => page(-1)} disabled={edges.start}>
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
-          <button type="button" className="rp-arrow" aria-label="Scroll roots right" onClick={() => page(1)} disabled={edges.end}>
+          <button type="button" className="rp-arrow" aria-label={tr('Scroll roots right', '字根列向右捲動')} onClick={() => page(1)} disabled={edges.end}>
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
         </div>
       </div>
       <div className={`rp-shelf${edges.start ? ' at-start' : ''}${edges.end ? ' at-end' : ''}`}>
-        <div className="rp-strip" ref={strip} onScroll={measure} role="group" aria-label="Choose a root" onKeyDown={onKey}>
+        <div className="rp-strip" ref={strip} onScroll={measure} role="group" aria-label={tr('Choose a root', '選擇字根')} onKeyDown={onKey}>
           {ranked.map(({ root, n }, i) => {
             const on = root.id === selected;
             return (
@@ -98,7 +99,7 @@ export default function RootPicker({ ranked, selected, onSelect, onSurprise, red
                 data-root={root.id}
                 className={`rp-card${on ? ' is-on' : ''}`}
                 aria-pressed={on}
-                aria-label={`${root.form}, ${root.meaning}: ${n} English ${n === 1 ? 'word' : 'words'}`}
+                aria-label={tr(`${root.form}, ${root.meaning}: ${n} English ${n === 1 ? 'word' : 'words'}`, `${root.form}，${root.meaning}：${n} 個英語單字`)}
                 onClick={() => onSelect(root.id)}
                 initial={reduced ? false : { opacity: 0, y: 14 }}
                 whileInView={{ opacity: 1, y: 0 }}

@@ -7,6 +7,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import { data } from '../../data';
 import type { StreamId } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { go, href } from '../../lib/router';
 import { STREAM } from '../../lib/streams';
 import { earliestYear, moods, randomWord, usedLanguages } from '../../search/engine';
@@ -64,9 +65,9 @@ export default function Hero() {
         </motion.h1>
 
         <motion.p className="hero-tag" variants={v}>
-          Every word is a <em>time machine.</em>
+          {isZh ? <>每個字，都是一部<em>時光機。</em></> : <>Every word is a <em>time machine.</em></>}
         </motion.p>
-        <motion.p className="hero-sub" variants={v}>Trace any word back thousands of years, in English or 50 other languages.</motion.p>
+        <motion.p className="hero-sub" variants={v}>{tr('Trace any word back thousands of years, in English or 50 other languages.', '英語和另外 50 種語言，任何一個字都能上溯數千年。')}</motion.p>
 
         <motion.div className="hero-morph" variants={v}>
           {entries.length > 0 && <MorphWord entries={entries} onStage={onStage} />}
@@ -78,7 +79,7 @@ export default function Hero() {
 
         <motion.div className="hero-actions" variants={v}>
           <a className="hero-btn" href={href.section('river')} onClick={toRiver}>
-            <span>Explore the river</span>
+            <span>{tr('Explore the river', '漫遊長河')}</span>
             <ArrowIcon size={16} className="hero-btn__arrow" />
           </a>
           <CuriousButton />
@@ -93,12 +94,12 @@ export default function Hero() {
         className="hero-cue"
         href={href.section('river')}
         onClick={toRiver}
-        aria-label="Scroll to the River of English"
+        aria-label={tr('Scroll to the River of English', '捲動到英語長河')}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: reduce ? 0 : 1.6, duration: 0.8 }}
       >
-        <span className="hero-cue__txt">Scroll</span>
+        <span className="hero-cue__txt">{tr('Scroll', '往下捲')}</span>
         <span className="hero-cue__line" />
       </motion.a>
     </section>
@@ -130,7 +131,7 @@ function CuriousButton() {
     const w = randomWord(mood?.pool.length ? mood.pool : data.words);
     if (w) go(href.word(w.id));
   };
-  const label = mood ? mood.label : 'curious';
+  const label = mood ? mood.label : tr('curious', '驚喜');
 
   return (
     <button
@@ -139,12 +140,12 @@ function CuriousButton() {
       onClick={onClick}
       onPointerEnter={onEnter}
       onPointerLeave={onLeave}
-      aria-label={`I'm feeling ${label}: open a random${mood ? ` ${mood.label}` : ''} word`}
+      aria-label={isZh ? `來點${label}：隨機打開一個字` : `I'm feeling ${label}: open a random${mood ? ` ${mood.label}` : ''} word`}
     >
       <motion.span className="hero-btn__dice" animate={{ rotate: spin * 180 }} transition={{ type: 'spring', stiffness: 200, damping: 14 }}>
         <DiceIcon size={16} />
       </motion.span>
-      <span>I’m feeling</span>
+      <span>{tr('I’m feeling', '來點')}</span>
       <span className="hero-btn__slot">
         <AnimatePresence mode="popLayout" initial={false}>
           <motion.span
@@ -199,10 +200,10 @@ function Stats() {
   const c = useCountUp(span, 1100);
   const fmt = (n: number) => n.toLocaleString('en-US');
   return (
-    <dl className="hero-stats" aria-label={`${fmt(words)} words, ${fmt(langs)} languages, ${fmt(span)} years`}>
-      <div><dt>words</dt><dd>{fmt(a)}</dd></div>
-      <div><dt>languages</dt><dd>{fmt(b)}</dd></div>
-      <div><dt>years of history</dt><dd>{fmt(c)}</dd></div>
+    <dl className="hero-stats" aria-label={isZh ? `${fmt(words)} 個字、${fmt(langs)} 種語言、${fmt(span)} 年` : `${fmt(words)} words, ${fmt(langs)} languages, ${fmt(span)} years`}>
+      <div><dt>{tr('words', '單字')}</dt><dd>{fmt(a)}</dd></div>
+      <div><dt>{tr('languages', '語言')}</dt><dd>{fmt(b)}</dd></div>
+      <div><dt>{tr('years of history', '年歷史')}</dt><dd>{fmt(c)}</dd></div>
     </dl>
   );
 }

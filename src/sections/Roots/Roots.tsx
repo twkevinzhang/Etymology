@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
 import type { Root, Word } from '../../data';
 import { data, formatYear, langName } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { href, useRoute } from '../../lib/router';
 import { STREAM } from '../../lib/streams';
 import { WordLink } from '../../ui/WordLink';
@@ -25,7 +26,7 @@ export default function Roots() {
       data.roots
         .map((root) => ({ root, n: data.wordsByRoot.get(root.id)?.length ?? 0 }))
         .filter((r) => r.n >= 2)
-        .sort((a, b) => b.n - a.n || a.root.meaning.localeCompare(b.root.meaning)),
+        .sort((a, b) => b.n - a.n || a.root.meaning.localeCompare(b.root.meaning, isZh ? 'zh-Hant' : undefined)),
     [],
   );
 
@@ -53,17 +54,33 @@ export default function Roots() {
     <section id="roots" className="section rt" aria-labelledby="roots-title">
       <div className="page">
         <motion.header className="section__head" initial="hide" whileInView="show" viewport={{ once: true, amount: 0.5 }} variants={{ show: { transition: { staggerChildren: reduced ? 0 : 0.09 } } }}>
-          <motion.div className="section__eyebrow" variants={rise(reduced)}>Chapter 2 · Word families</motion.div>
+          <motion.div className="section__eyebrow" variants={rise(reduced)}>{tr('Chapter 2 · Word families', '第 2 章 · 詞族')}</motion.div>
           <motion.h2 id="roots-title" className="section__title" variants={rise(reduced)}>
-            One root, <em>a hundred</em> words
+            {isZh ? (
+              <>
+                一個字根，<em>百個</em>單字
+              </>
+            ) : (
+              <>
+                One root, <em>a hundred</em> words
+              </>
+            )}
           </motion.h2>
           <motion.p className="section__lede" variants={rise(reduced)}>
-            Six thousand years ago, somewhere on the steppe, <span className="old">*bʰer-</span> meant “to carry”. Today you <i>bear</i> it, <i>transfer</i> it, <i>offer</i> it and call it a <i>metaphor</i>. Pick a root and watch its family branch into modern English.
+            {isZh ? (
+              <>
+                六千年前，在草原上的某個地方，<span className="old">*bʰer-</span> 的意思是「攜帶」。如今你 <i>bear</i>（承受）、<i>transfer</i>（轉移）、<i>offer</i>（獻上），還會打個 <i>metaphor</i>（隱喻），用的都是它。挑一個字根，看它的家族如何開枝散葉，長進現代英語。
+              </>
+            ) : (
+              <>
+                Six thousand years ago, somewhere on the steppe, <span className="old">*bʰer-</span> meant “to carry”. Today you <i>bear</i> it, <i>transfer</i> it, <i>offer</i> it and call it a <i>metaphor</i>. Pick a root and watch its family branch into modern English.
+              </>
+            )}
           </motion.p>
         </motion.header>
 
         {ranked.length === 0 ? (
-          <div className="rt-empty card">Word families appear here as soon as words are linked to their roots.</div>
+          <div className="rt-empty card">{tr('Word families appear here as soon as words are linked to their roots.', '單字一旦連上字根，詞族就會出現在這裡。')}</div>
         ) : (
           <>
             <RootPicker ranked={ranked} selected={sel} onSelect={select} onSurprise={surprise} reduced={reduced} />
@@ -95,7 +112,15 @@ function Stage({ root, words, reduced }: { root: Root; words: Word[]; reduced: b
       <div className="rt-canvas" ref={box}>
         {words.length === 0 ? (
           <div className="rt-none">
-            <span className="old">{root.form}</span> has no English words in Etymon yet.
+            {isZh ? (
+              <>
+                Etymon 尚未收錄出自 <span className="old">{root.form}</span> 的英語單字。
+              </>
+            ) : (
+              <>
+                <span className="old">{root.form}</span> has no English words in Etymon yet.
+              </>
+            )}
           </div>
         ) : (
           width > 0 && (
@@ -129,21 +154,22 @@ function RootCard({ root, words, reduced }: { root: Root; words: Word[]; reduced
           exit={reduced ? undefined : { opacity: 0, y: -6, transition: { duration: 0.16 } }}
           transition={{ duration: 0.5, ease: EASE }}
         >
-          <div className="rt-card__eyebrow mono">{langName(root.lang)} root</div>
+          <div className="rt-card__eyebrow mono">{tr(`${langName(root.lang)} root`, `${langName(root.lang)}字根`)}</div>
           <h3 className="rt-card__form old">{root.form}</h3>
-          <p className="rt-card__mean">“{root.meaning}”</p>
+          <p className="rt-card__mean">{tr(`“${root.meaning}”`, `「${root.meaning}」`)}</p>
           {root.blurb && <p className="rt-card__blurb">{root.blurb}</p>}
 
           <div className="rt-card__stats">
             <div className="rt-stat">
               <span className="rt-stat__n">{n}</span>
-              <span className="rt-stat__l">English {n === 1 ? 'descendant' : 'descendants'}</span>
+              <span className="rt-stat__l">{tr(`English ${n === 1 ? 'descendant' : 'descendants'}`, '個英語後代')}</span>
             </div>
             {oldest && (
               <div className="rt-stat">
                 <span className="rt-stat__n rt-stat__n--yr">{formatYear(oldest.first, oldest.first < 1500)}</span>
                 <span className="rt-stat__l">
-                  oldest, <WordLink word={oldest.id} />
+                  {tr('oldest, ', '最早：')}
+                  <WordLink word={oldest.id} />
                 </span>
               </div>
             )}
@@ -151,7 +177,7 @@ function RootCard({ root, words, reduced }: { root: Root; words: Word[]; reduced
 
           {streams.length > 0 && (
             <div className="rt-card__streams">
-              <div className="rt-card__label mono">Travelled through</div>
+              <div className="rt-card__label mono">{tr('Travelled through', '途經')}</div>
               <div className="rt-card__chips">
                 {streams.map((s) => (
                   <span key={s.id} className="rt-chip" style={{ '--c': STREAM[s.id].color } as React.CSSProperties} title={STREAM[s.id].label}>
@@ -166,7 +192,10 @@ function RootCard({ root, words, reduced }: { root: Root; words: Word[]; reduced
 
           {newest && (
             <p className="rt-card__foot">
-              Youngest: <WordLink word={newest.id} />, {formatYear(newest.first)}
+              {tr('Youngest: ', '最年輕：')}
+              <WordLink word={newest.id} />
+              {tr(', ', '，')}
+              {formatYear(newest.first)}
             </p>
           )}
         </motion.div>

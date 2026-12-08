@@ -6,6 +6,7 @@
 import { data, langName } from '../data';
 import type { Language, Root, StreamId, Word } from '../data';
 import { STREAM } from '../lib/streams';
+import { isZh, tagLabel, tr } from '../i18n';
 
 /** Fold a string to plain lowercase ASCII-ish letters so "wæter", "Wæter" and "waeter" all meet. */
 export function norm(s: string): string {
@@ -86,7 +87,7 @@ interface WordEntry {
   tags: string[];
 }
 
-let index: { words: WordEntry[]; roots: { r: Root; form: string; meaning: string; id: string }[]; langs: { l: Language; name: string; id: string; stream: string }[] } | null = null;
+let index: { words: WordEntry[]; roots: { r: Root; form: string; meaning: string; id: string }[]; langs: { l: Language; name: string; nameEn: string; id: string; stream: string }[] } | null = null;
 
 function build() {
   const words: WordEntry[] = data.words.map((w) => {
@@ -110,11 +111,12 @@ function build() {
       rootMeaning: root ? norm(root.meaning) : '',
       lang: norm(langName(w.origin)),
       gloss: norm(w.gloss ?? ''),
-      tags: (w.tags ?? []).map(norm),
+      // Tags are English keys; in Chinese their labels are searchable too.
+      tags: (w.tags ?? []).flatMap((t) => (isZh ? [norm(t), norm(tagLabel(t))] : [norm(t)])),
     };
   });
   const roots = data.roots.map((r) => ({ r, form: norm(r.form), meaning: norm(r.meaning ?? ''), id: norm(r.id) }));
-  const langs = data.languages.map((l) => ({ l, name: norm(l.name), id: l.id.toLowerCase(), stream: norm(STREAM[l.stream]?.label ?? '') }));
+  const langs = data.languages.map((l) => ({ l, name: norm(l.name), nameEn: norm(l.nameEn ?? ''), id: l.id.toLowerCase(), stream: norm(STREAM[l.stream]?.label ?? '') }));
   index = { words, roots, langs };
   return index;
 }
@@ -139,7 +141,9 @@ export function search(raw: string, limits = { words: 12, roots: 4, langs: 4 }):
   const q = norm(raw);
   const out: Results = { q: raw, words: [], roots: [], langs: [] };
   if (!q) return out;
-  const long = q.length >= 3;
+  // Chinese says in one or two characters what English needs a whole word for, and has no spaces.
+  const han = /\p{Script=Han}/u.test(q);
+  const long = han || q.length >= 3;
 
   for (const e of ix.words) {
     let best = 0;
@@ -155,7 +159,7 @@ export function search(raw: string, limits = { words: 12, roots: 4, langs: 4 }):
     if (long) {
       if (e.rootMeaning) consider(scoreText(q, e.rootMeaning, false) * 0.42, 'root', data.root.get(e.w.root!)?.form);
       consider(scoreText(q, e.lang, false) * 0.5, 'lang', langName(e.w.origin));
-      consider(scoreText(q, e.gloss, false) * 0.4, 'gloss');
+      consider(scoreText(q, e.gloss, false) * (han ? 0.85 : 0.4), 'gloss');
       for (const t of e.tags) consider(scoreText(q, t, false) * 0.45, 'tag', t);
       for (const m of e.meanings) consider(scoreText(q, m, false) * 0.36, 'meaning', m);
     }
@@ -165,7 +169,7 @@ export function search(raw: string, limits = { words: 12, roots: 4, langs: 4 }):
     out.words.push({ word: e.w, score: best, field, via, viaLang });
   }
   // One or two letters: only prefixes and word-starts, not letters buried mid-word.
-  const floor = q.length <= 2 ? 58 : 0;
+  const floor = !han && q.length <= 2 ? 58 : 0;
   if (floor) out.words = out.words.filter((h) => h.score >= floor * (h.field === 'word' ? 1 : 0.86));
   out.words.sort((a, b) => b.score - a.score || a.word.word.length - b.word.word.length || a.word.word.localeCompare(b.word.word));
   out.words = out.words.slice(0, limits.words);
@@ -178,7 +182,7 @@ export function search(raw: string, limits = { words: 12, roots: 4, langs: 4 }):
   out.roots = out.roots.filter((r) => r.score >= Math.max(30, floor)).slice(0, limits.roots);
 
   for (const l of ix.langs) {
-    const s = Math.max(scoreText(q, l.name), l.id === q ? 92 : 0, long ? scoreText(q, l.stream, false) * 0.55 : 0);
+    const s = Math.max(scoreText(q, l.name), scoreText(q, l.nameEn), l.id === q ? 92 : 0, long ? scoreText(q, l.stream, false) * 0.55 : 0);
     if (s > 0) out.langs.push({ lang: l.l, score: s, count: usedLangCount(l.l.id) });
   }
   out.langs.sort((a, b) => b.score - a.score || b.count - a.count);
@@ -232,15 +236,15 @@ export function moods(): Mood[] {
   const byStream = (s: StreamId) => data.wordsByStream.get(s) ?? [];
   const byTag = (t: string) => data.words.filter((w) => w.tags?.includes(t));
   const list: Mood[] = [
-    { id: 'viking', label: 'Viking', pool: byStream('norse') },
-    { id: 'french', label: 'French', pool: byStream('french') },
-    { id: 'latin', label: 'Latin', pool: byStream('latin') },
-    { id: 'greek', label: 'Greek', pool: byStream('greek') },
-    { id: 'ancient', label: 'ancient', pool: data.words.filter((w) => w.path?.[0]?.lang === 'ine-pro') },
-    { id: 'nostalgic', label: 'nostalgic', pool: data.lost },
-    { id: 'hungry', label: 'hungry', pool: byTag('food') },
-    { id: 'online', label: 'online', pool: byTag('internet') },
-    { id: 'worldly', label: 'worldly', pool: [...byStream('asia'), ...byStream('world'), ...byStream('semitic')] },
+    { id: 'viking', label: tr('Viking', '維京味'), pool: byStream('norse') },
+    { id: 'french', label: tr('French', '法國味'), pool: byStream('french') },
+    { id: 'latin', label: tr('Latin', '拉丁味'), pool: byStream('latin') },
+    { id: 'greek', label: tr('Greek', '希臘味'), pool: byStream('greek') },
+    { id: 'ancient', label: tr('ancient', '古早味'), pool: data.words.filter((w) => w.path?.[0]?.lang === 'ine-pro') },
+    { id: 'nostalgic', label: tr('nostalgic', '懷舊的'), pool: data.lost },
+    { id: 'hungry', label: tr('hungry', '好吃的'), pool: byTag('food') },
+    { id: 'online', label: tr('online', '網路味'), pool: byTag('internet') },
+    { id: 'worldly', label: tr('worldly', '異國味'), pool: [...byStream('asia'), ...byStream('world'), ...byStream('semitic')] },
   ];
   return list.filter((m) => m.pool.length >= 2);
 }

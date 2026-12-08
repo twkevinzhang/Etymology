@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
 import { data } from '../../data';
 import type { Word } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { T0, T1 } from './lostUtil';
 
 interface Props {
@@ -10,8 +11,9 @@ interface Props {
   onCentury: (c: number | null) => void;
 }
 
-const fmt = (c: number) => `${c}s`;
+const fmt = (c: number) => tr(`${c}s`, `${c / 100 + 1} 世紀`);
 const short = (t: string) => {
+  if (isZh) return t;
   const s = t.replace(/^The /, '');
   return s.charAt(0).toUpperCase() + s.slice(1);
 };
@@ -56,7 +58,7 @@ export default function DeathStrip({ words, century, onCentury }: Props) {
   {
     let lastEnd = -Infinity;
     for (const e of events) {
-      const width = (String(e.year).length + short(e.title).length + 3) * 6.2 + 14;
+      const width = [...`${e.year} · ${short(e.title)}`].reduce((n, c) => n + (c > '\u2e7f' ? 10.4 : 6.2), 14);
       const ex = x(e.year);
       if (ex > lastEnd + 8 && ex + width < W + 40 && (!narrow || e.year === 1066)) {
         labelled.add(e.year);
@@ -67,30 +69,34 @@ export default function DeathStrip({ words, century, onCentury }: Props) {
 
   const why = (c: number) =>
     c >= 1050 && c < 1400
-      ? 'the long shadow of the Norman Conquest'
+      ? tr('the long shadow of the Norman Conquest', '諾曼征服的陰影久久不散')
       : c >= 1400 && c < 1700
-        ? 'as print, the Renaissance and a flood of Latin reshaped the language'
+        ? tr('as print, the Renaissance and a flood of Latin reshaped the language', '印刷術、文藝復興和大量湧入的拉丁詞彙重塑了英語')
         : c >= 1700 && c < 1900
-          ? 'as dictionaries and schools fixed what counted as proper English'
+          ? tr('as dictionaries and schools fixed what counted as proper English', '字典和學校定下了什麼才算正規英語')
           : c < 1050
-            ? 'as Norse settlers and then Norman lords changed the language'
-            : 'in the age of mass media';
+            ? tr('as Norse settlers and then Norman lords changed the language', '先是北歐移民、後是諾曼領主改變了英語')
+            : tr('in the age of mass media', '時值大眾傳媒時代');
 
   const hb = hover !== null ? bins.find((b) => b.c === hover) : undefined;
 
   return (
     <div className="lost-strip">
       <div className="lost-strip__head">
-        <h3 className="lost-strip__title">When they fell silent</h3>
+        <h3 className="lost-strip__title">{tr('When they fell silent', '它們何時沉寂')}</h3>
         {total > 1 && top.ws.length > 1 && (
           <p className="lost-strip__caption">
-            More words in our collection died in the <b>{fmt(top.c)}</b> than in any other century: {why(top.c)}.
+            {isZh ? (
+              <>本站收錄的詞彙，以 <b>{fmt(top.c)}</b>消亡的最多，勝過其他任何世紀：{why(top.c)}。</>
+            ) : (
+              <>More words in our collection died in the <b>{fmt(top.c)}</b> than in any other century: {why(top.c)}.</>
+            )}
           </p>
         )}
       </div>
       <div ref={ref} className="lost-strip__chart" style={{ height: H }}>
         {W > 0 && (
-          <svg width={W} height={H} role="img" aria-label={`Number of lost words by the century they died. ${bins.filter((b) => b.ws.length).map((b) => `${fmt(b.c)}: ${b.ws.length}`).join(', ')}`}>
+          <svg width={W} height={H} role="img" aria-label={`${tr('Number of lost words by the century they died. ', '各世紀消亡的詞彙數。')}${bins.filter((b) => b.ws.length).map((b) => `${fmt(b.c)}${tr(': ', '：')}${b.ws.length}`).join(tr(', ', '、'))}`}>
             <defs>
               <linearGradient id="lost-bar" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0" stopColor="var(--lost-ember)" stopOpacity="1" />
@@ -103,11 +109,15 @@ export default function DeathStrip({ words, century, onCentury }: Props) {
             {/* eras along the bottom */}
             {data.eras.map((e, i) => {
               const a = x(Math.max(T0, e.start)), b = x(Math.min(T1, e.end));
-              const label = narrow ? e.name.replace(' English', '').replace('Early Modern', 'Early Mod.') : e.name;
+              const label = !narrow
+                ? e.name
+                : isZh
+                  ? (e.id === 'old' ? e.name : e.name.replace(/英語$/, ''))
+                  : e.name.replace(' English', '').replace('Early Modern', 'Early Mod.');
               return (
                 <g key={e.id}>
                   <rect x={a} y={m.t + ih + 30} width={Math.max(0, b - a - 2)} height={2} rx={1} className={`lost-strip__era ${i % 2 ? 'is-alt' : ''}`} />
-                  {b - a > label.length * 6 && (
+                  {b - a > [...label].reduce((n, c) => n + (c > '\u2e7f' ? 11 : 6), 0) && (
                     <text x={a} y={m.t + ih + 48} className="lost-strip__label">{label}</text>
                   )}
                 </g>
@@ -137,7 +147,7 @@ export default function DeathStrip({ words, century, onCentury }: Props) {
                   role={b.ws.length ? 'button' : undefined}
                   tabIndex={b.ws.length ? 0 : -1}
                   aria-pressed={b.ws.length ? century === b.c : undefined}
-                  aria-label={b.ws.length ? `${fmt(b.c)}: ${b.ws.length} word${b.ws.length > 1 ? 's' : ''} fell silent. Filter the collection.` : undefined}
+                  aria-label={b.ws.length ? tr(`${fmt(b.c)}: ${b.ws.length} word${b.ws.length > 1 ? 's' : ''} fell silent. Filter the collection.`, `${fmt(b.c)}：${b.ws.length} 個詞沉寂。篩選詞彙。`) : undefined}
                   onPointerEnter={() => setHover(b.c)}
                   onPointerLeave={() => setHover(null)}
                   onFocus={() => setHover(b.c)}
@@ -190,8 +200,8 @@ export default function DeathStrip({ words, century, onCentury }: Props) {
               exit={{ opacity: 0, y: 4, transition: { duration: 0.12 } }}
               transition={{ type: 'spring', stiffness: 500, damping: 40 }}
             >
-              <b>{fmt(hb.c)}</b> · {hb.ws.length} fell silent
-              <span>{hb.ws.slice(0, 5).map((w) => w.word).join(', ')}{hb.ws.length > 5 ? '…' : ''}</span>
+              <b>{fmt(hb.c)}</b> · {tr(`${hb.ws.length} fell silent`, `${hb.ws.length} 個詞沉寂`)}
+              <span>{hb.ws.slice(0, 5).map((w) => w.word).join(tr(', ', '、'))}{hb.ws.length > 5 ? '…' : ''}</span>
             </motion.div>
           )}
         </AnimatePresence>

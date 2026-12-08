@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, LayoutGroup, MotionConfig, motion } from 'framer-motion';
 import { data } from '../../data';
 import type { Word } from '../../data';
+import { isZh, tagLabel, tr } from '../../i18n';
 import Embers from './Embers';
 import type { BurstFn } from './Embers';
 import Featured from './Featured';
@@ -107,19 +108,21 @@ export default function Lost() {
 
           <div className="page lost__content">
             <motion.header className="section__head lost__head" {...rise}>
-              <p className="section__eyebrow">Chapter 5 · The lost words</p>
+              <p className="section__eyebrow">{tr('Chapter 5 · The lost words', '第 5 章 · 失落詞彙')}</p>
               <h2 id="lost-title" className="section__title">
-                Gone, but <em>not forgotten</em>
+                {isZh ? <>消逝了，<em>卻未被遺忘</em></> : <>Gone, but <em>not forgotten</em></>}
               </h2>
               <p className="section__lede">
-                English has let thousands of words slip away. Some were elbowed out by French or Norse rivals, some went
-                out of fashion, and some vanished without anyone noting why.{' '}
-                {n > 1 ? `Here are ${n} we miss.` : n === 1 ? 'Here is one we miss.' : ''}
+                {tr(
+                  'English has let thousands of words slip away. Some were elbowed out by French or Norse rivals, some went out of fashion, and some vanished without anyone noting why. ',
+                  '英語任由成千上萬的詞悄悄溜走。有的被法語或古諾斯語的對手擠下台，有的退了流行，有的消失得無聲無息，沒人記下原因。',
+                )}
+                {n > 1 ? tr(`Here are ${n} we miss.`, `這裡有 ${n} 個令人懷念的詞。`) : n === 1 ? tr('Here is one we miss.', '這裡有一個令人懷念的詞。') : ''}
               </p>
             </motion.header>
 
             {n === 0 ? (
-              <p className="lost__empty">The lost words are still being gathered. Check back soon.</p>
+              <p className="lost__empty">{tr('The lost words are still being gathered. Check back soon.', '失落詞彙仍在蒐集中，請稍後再來。')}</p>
             ) : (
               <>
                 <Featured words={lost} burstRef={burstRef} />
@@ -130,29 +133,29 @@ export default function Lost() {
 
                 <div className="lost__collection">
                   <motion.div className="lost__collection-head" {...rise}>
-                    <h3>The collection</h3>
+                    <h3>{tr('The collection', '詞彙典藏')}</h3>
                     <p className="mono">
-                      {filtered.length === n ? `${n} word${n === 1 ? '' : 's'}` : `${filtered.length} of ${n} words`}
+                      {filtered.length === n ? tr(`${n} word${n === 1 ? '' : 's'}`, `${n} 個詞`) : tr(`${filtered.length} of ${n} words`, `${filtered.length}／${n} 個詞`)}
                     </p>
                   </motion.div>
 
                   {showFilters && (
                     <motion.div className="lost-filters" {...rise}>
                       {counts.extinct > 0 && counts.archaic > 0 && (
-                        <div className="lost-seg" role="radiogroup" aria-label="Status">
+                        <div className="lost-seg" role="radiogroup" aria-label={tr('Status', '狀態')}>
                           {(['all', 'extinct', 'archaic'] as Status[]).map((s) => (
                             <button key={s} type="button" role="radio" aria-checked={status === s} className={status === s ? 'is-on' : ''} onClick={() => setStatus(s)}>
                               {status === s && <motion.span layoutId="lost-seg-pill" className="lost-seg__pill" transition={{ type: 'spring', stiffness: 500, damping: 38 }} />}
                               <span className="lost-seg__label">
-                                {s === 'all' ? 'All' : s === 'extinct' ? 'Extinct' : 'Archaic'}
+                                {s === 'all' ? tr('All', '全部') : s === 'extinct' ? tr('Extinct', '消亡') : tr('Archaic', '古舊')}
                                 <span className="lost-seg__n">{s === 'all' ? n : s === 'extinct' ? counts.extinct : counts.archaic}</span>
                               </span>
                             </button>
                           ))}
                         </div>
                       )}
-                      <div className="lost-chips" role="group" aria-label="Died in">
-                        <span className="lost-chips__label mono">Died in</span>
+                      <div className="lost-chips" role="group" aria-label={tr('Died in', '消亡時期')}>
+                        <span className="lost-chips__label mono">{tr('Died in', '消亡於')}</span>
                         {counts.eras.map(({ e, n: c }) => (
                           <button key={e.id} type="button" className={`chip ${era === e.id ? 'is-on' : ''}`} aria-pressed={era === e.id} onClick={() => setEra(era === e.id ? null : e.id)}>
                             {e.name} <span className="lost-chips__n">{c}</span>
@@ -160,16 +163,16 @@ export default function Lost() {
                         ))}
                         {counts.lingering > 0 && (
                           <button type="button" className={`chip ${era === '__lingering' ? 'is-on' : ''}`} aria-pressed={era === '__lingering'} onClick={() => setEra(era === '__lingering' ? null : '__lingering')}>
-                            Still fading <span className="lost-chips__n">{counts.lingering}</span>
+                            {tr('Still fading', '仍在淡出')} <span className="lost-chips__n">{counts.lingering}</span>
                           </button>
                         )}
                       </div>
                       {counts.tags.length > 1 && (
-                        <div className="lost-chips" role="group" aria-label="Themes">
-                          <span className="lost-chips__label mono">Theme</span>
+                        <div className="lost-chips" role="group" aria-label={tr('Themes', '主題')}>
+                          <span className="lost-chips__label mono">{tr('Theme', '主題')}</span>
                           {counts.tags.map(([t, c]) => (
                             <button key={t} type="button" className={`chip ${tag === t ? 'is-on' : ''}`} aria-pressed={tag === t} onClick={() => setTag(tag === t ? null : t)}>
-                              {t.replace(/-/g, ' ')} <span className="lost-chips__n">{c}</span>
+                              {tagLabel(t).replace(/-/g, ' ')} <span className="lost-chips__n">{c}</span>
                             </button>
                           ))}
                         </div>
@@ -178,11 +181,11 @@ export default function Lost() {
                         {anyFilter && (
                           <motion.div className="lost-active" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }}>
                             {century !== null && (
-                              <button type="button" className="chip is-on" onClick={() => setCentury(null)} aria-label={`Remove filter: died in the ${century}s`}>
-                                Died in the {century}s <span aria-hidden="true">×</span>
+                              <button type="button" className="chip is-on" onClick={() => setCentury(null)} aria-label={tr(`Remove filter: died in the ${century}s`, `移除篩選：消亡於 ${century / 100 + 1} 世紀`)}>
+                                {tr(`Died in the ${century}s`, `消亡於 ${century / 100 + 1} 世紀`)} <span aria-hidden="true">×</span>
                               </button>
                             )}
-                            <button type="button" className="lost-active__reset" onClick={reset}>Clear filters</button>
+                            <button type="button" className="lost-active__reset" onClick={reset}>{tr('Clear filters', '清除篩選')}</button>
                           </motion.div>
                         )}
                       </AnimatePresence>
@@ -205,15 +208,15 @@ export default function Lost() {
 
                   {filtered.length === 0 && (
                     <p className="lost__none">
-                      No lost words match that. <button type="button" onClick={reset}>Clear filters</button>
+                      {tr('No lost words match that.', '沒有符合條件的失落詞彙。')}{isZh ? '' : ' '}<button type="button" onClick={reset}>{tr('Clear filters', '清除篩選')}</button>
                     </p>
                   )}
 
                   {filtered.length > shown && (
                     <div className="lost__more">
                       <button type="button" className="btn btn--ghost" onClick={() => setShown((s) => s + PAGE)}>
-                        Show {Math.min(PAGE, filtered.length - shown)} more
-                        <span className="lost__more-n mono">{filtered.length - shown} left</span>
+                        {tr(`Show ${Math.min(PAGE, filtered.length - shown)} more`, `再顯示 ${Math.min(PAGE, filtered.length - shown)} 個`)}
+                        <span className="lost__more-n mono">{tr(`${filtered.length - shown} left`, `尚餘 ${filtered.length - shown} 個`)}</span>
                       </button>
                     </div>
                   )}

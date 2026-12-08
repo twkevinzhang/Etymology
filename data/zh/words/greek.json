@@ -1,0 +1,836 @@
+{
+  "philosophy": {
+    "gloss": "哲學：探究知識、實在與存在之根本性質的學問",
+    "story": "philos（愛）+ sophia（智慧）。相傳 Pythagoras 是第一個自稱 philosophos 的人：他謙虛得不敢說自己有智慧，只說自己熱愛智慧。在中古英語裡，這個字涵蓋一切學問，連鍊金術也算在內，所以才有 philosopher's stone（賢者之石）。",
+    "stages": {
+      "grc|φιλοσοφία (philosophia)": {
+        "meaning": "愛智慧"
+      },
+      "enm|philosophie": {
+        "meaning": "一切學問，包括科學與鍊金術"
+      }
+    }
+  },
+  "democracy": {
+    "gloss": "民主：由全體人民治理，通常透過民選代表",
+    "story": "dēmos（人民）+ kratos（權力），西元前五世紀誕生於雅典。此後兩千年間，它多半是個帶警告意味的字，因為 Plato 和 Aristotle 都不信任群眾統治。直到美國獨立和法國大革命之後，它才成為值得為之奮戰的理想。",
+    "stages": {
+      "grc|δημοκρατία (dēmokratia)": {
+        "meaning": "人民的統治（dēmos + kratos）"
+      },
+      "la-med|democratia": {
+        "note": "見於 William of Moerbeke 的 Aristotle 拉丁文譯本"
+      }
+    }
+  },
+  "idea": {
+    "gloss": "想法、點子；心中對某事物的圖像",
+    "story": "在 Plato 看來，idea 是事物完美而永恆的「理型」，現實中的每匹馬、每張椅子都只是它影子般的摹本。這個字源自 idein（「看」）：idea 起初就是一個「模樣」。它的親戚有 wit、wise、video 和 history。",
+    "stages": {
+      "ine-pro|*weyd-": {
+        "meaning": "看"
+      },
+      "grc|ἰδέα (idea)": {
+        "meaning": "外觀、形式；Plato 的永恆理型"
+      },
+      "la|idea": {
+        "meaning": "原型、理想範式"
+      },
+      "enm|idea": {
+        "meaning": "上帝心中某事物的原型"
+      },
+      "en|idea": {
+        "meaning": "想法、念頭"
+      }
+    }
+  },
+  "history": {
+    "gloss": "歷史學；對過去事件的記載",
+    "story": "西元前五世紀，Herodotus 把自己的書取名 Historiai，意思是「探究」：一個四處走訪打聽的人所得的成果。history 和 story 是同一個字，story 繞道法語而來，history 直接取自拉丁文，幾百年間兩者都可以指故事。",
+    "stages": {
+      "ine-pro|*weyd-": {
+        "meaning": "看、知道"
+      },
+      "grc|ἵστωρ (histōr)": {
+        "meaning": "知情者；裁判"
+      },
+      "grc|ἱστορία (historia)": {
+        "meaning": "探究；靠詢問得來的知識"
+      },
+      "la|historia": {
+        "meaning": "記述、敘事"
+      },
+      "enm|historie": {
+        "meaning": "故事、傳說"
+      },
+      "en|history": {
+        "meaning": "過去事件的記載"
+      }
+    }
+  },
+  "theory": {
+    "gloss": "理論：用來解釋某事的一套觀念",
+    "story": "thea（觀看、景象）同時生出了 theory 和 theatre。theōros 是觀眾，有時是奉派去觀禮節慶或求問神諭的官方使節，theōria 就是「觀看」這個行為。說到底，理論至今仍是一種看事情的方式。",
+    "stages": {
+      "grc|θεωρός (theōros)": {
+        "meaning": "觀眾；派往節慶的使節"
+      },
+      "grc|θεωρία (theōria)": {
+        "meaning": "觀看；沉思；景觀"
+      },
+      "en|theory": {
+        "meaning": "沉思、心中的觀照"
+      },
+      "en|theory#2": {
+        "meaning": "解釋事實的觀念體系"
+      }
+    }
+  },
+  "music": {
+    "gloss": "音樂：經過安排、悅耳或能表情達意的聲音",
+    "story": "mousikē 指由九位 Muses 掌管的任何藝術，除了歌唱，還有詩、舞蹈和學問。museum（「Muses 的居所」）是它的親戚；奇怪的是，amuse 卻不是。",
+    "stages": {
+      "grc|Μοῦσα (Mousa)": {
+        "meaning": "繆思女神"
+      },
+      "grc|μουσική (mousikē)": {
+        "meaning": "繆思的藝術"
+      }
+    }
+  },
+  "school": {
+    "gloss": "學校",
+    "story": "希臘語 skholē 原指閒暇，後來指自由人拿閒暇做的事：辯論、聽講、學習。所以 school 的字面意思其實是「空閒時間」。（a school of fish 的 school 是另一個字，來自荷蘭語。）",
+    "stages": {
+      "grc|σχολή (skholē)": {
+        "meaning": "閒暇、空閒；後指講學場所"
+      },
+      "la|schola": {
+        "meaning": "講堂、學校"
+      }
+    }
+  },
+  "telephone": {
+    "gloss": "電話",
+    "story": "在英語裡用希臘零件組裝出來的字：tēle（遠）+ phōnē（聲音），比這種裝置問世早了幾十年；1830 年代，它指的是用樂音或號角傳送訊號的系統。1876 年 Alexander Graham Bell 那條會說話的電線接收了這個名字，到 1880 年代，人們已經簡稱它為 phone。",
+    "stages": {
+      "ine-pro|*bʰeh₂-": {
+        "meaning": "說話"
+      },
+      "grc|τῆλε (tēle) + φωνή (phōnē)": {
+        "meaning": "遠方 + 嗓音、聲音"
+      },
+      "en|telephone": {
+        "meaning": "用聲音傳訊號的裝置"
+      },
+      "en|telephone#2": {
+        "meaning": "經由電線傳送話語的器具"
+      }
+    }
+  },
+  "atom": {
+    "gloss": "原子：化學元素的最小單位",
+    "story": "Democritus 想像世界是由切不開的微小粒子構成的：a-（不）+ tomos（切）。1932 年，物理學家還是把它劈開了。希臘語的這個「切」也藏在 anatomy（解剖）和 tome（從大部頭著作切分出來的一冊）裡。",
+    "stages": {
+      "grc|ἄτομος (atomos)": {
+        "meaning": "切不開的、不可分割的"
+      },
+      "en|attomos, atom": {
+        "meaning": "假想中不可分割的粒子"
+      },
+      "en|atom": {
+        "meaning": "元素的最小單位（Dalton）"
+      }
+    }
+  },
+  "planet": {
+    "gloss": "行星：繞恆星運行的大型天體",
+    "story": "在固定不動的星圖之上，有七個光點四處遊蕩：太陽、月亮、水星、金星、火星、木星和土星。希臘人稱之為「漫遊的星」，所以在歷史上大部分時間裡，太陽是 planet，地球反而不是。",
+    "stages": {
+      "grc|ἀστέρες πλανῆται (asteres planētai)": {
+        "meaning": "漫遊的星"
+      }
+    }
+  },
+  "comet": {
+    "gloss": "彗星：靠近太陽時長出發光長尾的冰質天體",
+    "story": "comet 是「長髮星」，發光的尾巴如髮絲般飄散。1066 年 Halley's Comet 出現時，距諾曼征服只剩幾個月，Anglo-Saxon Chronicle 記載有人稱它為「cometa 星，有些人叫它長毛星」。",
+    "stages": {
+      "grc|κόμη (komē)": {
+        "meaning": "頭髮"
+      },
+      "grc|κομήτης (komētēs)": {
+        "meaning": "長髮的（星）"
+      },
+      "enm|comete": {
+        "note": "經古法語再度借入"
+      }
+    }
+  },
+  "cosmos": {
+    "gloss": "宇宙（視為井然有序的整體）",
+    "story": "kosmos 意為秩序，也指裝飾，凡是安排得當的都算。據說 Pythagoras 是第一個把宇宙稱為 kosmos（有序整體）的人。「裝飾」的意思保存在 cosmetic 裡，也就是把臉打理得井井有條的藝術。",
+    "stages": {
+      "grc|κόσμος (kosmos)": {
+        "meaning": "秩序；裝飾；井然有序的宇宙"
+      }
+    }
+  },
+  "chaos": {
+    "gloss": "混亂、一片混沌",
+    "story": "在 Hesiod 的創世敘述裡，最先出現的是 Chaos：它不是一團亂，而是一道張著大口的裂隙。「徹底混亂」是後來才有的意思。十七世紀時，法蘭德斯化學家 Jan Baptist van Helmont 把希臘語的 ch 照荷蘭語的 g 來讀，由此造出一個新字：gas。",
+    "stages": {
+      "grc|χάος (khaos)": {
+        "meaning": "深淵、張口的虛空"
+      },
+      "en|chaos": {
+        "meaning": "創世前張著大口的虛空"
+      },
+      "en|chaos#2": {
+        "meaning": "徹底的混亂"
+      }
+    }
+  },
+  "echo": {
+    "gloss": "回聲",
+    "story": "照 Ovid 的說法，寧芙 Echo 遭 Juno 詛咒，只能重複別人對她說的最後幾個字。她愛上俊美的 Narcissus，卻被他拒絕，日漸憔悴，最後只剩下聲音。",
+    "stages": {
+      "grc|ἠχώ (ēkhō)": {
+        "meaning": "聲音、回聲；一位山林寧芙"
+      }
+    }
+  },
+  "panic": {
+    "gloss": "恐慌：突如其來、無法控制的恐懼",
+    "story": "長著羊腿的荒野之神 Pan，能讓羊群和軍隊突然陷入莫名的驚恐：panikon deima（「Pan 的恐懼」）。雅典人甚至認為，西元前 490 年他們在 Marathon 擊潰波斯人，有他一份功勞。",
+    "stages": {
+      "grc|Πάν (Pan)": {
+        "meaning": "掌管牧人與荒野、長著羊腿的神"
+      },
+      "grc|πανικός (panikos)": {
+        "meaning": "Pan 的"
+      },
+      "en|panic": {
+        "meaning": "（恐懼）突然而無來由的"
+      },
+      "en|panic#2": {
+        "meaning": "突來的驚嚇（名詞）"
+      }
+    }
+  },
+  "tantalize": {
+    "gloss": "吊胃口：用想要卻得不到的東西折磨或逗弄人",
+    "story": "Tantalus 王觸怒眾神，被罰永遠站在果樹下的水池裡：他俯身喝水，水就退走；伸手摘果，樹枝便升高。1802 年，化學家 Anders Ekeberg 以他的名字為元素 tantalum（鉭）命名，因為這種元素泡在酸裡也「喝」不進一點酸。",
+    "stages": {
+      "grc|Τάνταλος (Tantalos)": {
+        "meaning": "神話中在冥界受罰的國王"
+      }
+    }
+  },
+  "narcissism": {
+    "gloss": "自戀",
+    "story": "Ovid 筆下的 Narcissus 愛上自己在池中的倒影，無法自拔。1898 年，Havelock Ellis 借用這則神話來描述一種自我沉溺；一年後 Paul Näcke 造出德語術語，Freud 1914 年的論文「On Narcissism」更讓它聲名大噪。",
+    "stages": {
+      "grc|Νάρκισσος (Narkissos)": {
+        "meaning": "愛上自己倒影的少年"
+      },
+      "de|Narcismus": {
+        "note": "由精神科醫師 Paul Näcke 創造"
+      }
+    }
+  },
+  "nemesis": {
+    "gloss": "剋星、無可逃避的毀滅者；死對頭",
+    "story": "Nemesis 是讓人得到應得下場的女神，多半是讓傲慢者遭到報應。她的名字源自 nemein（「分配」）。今天 nemesis 更常指死敵，好比 Moriarty 之於 Sherlock Holmes。",
+    "stages": {
+      "grc|νέμεσις (nemesis)": {
+        "meaning": "義憤；報應；執行報應的女神"
+      },
+      "en|Nemesis": {
+        "meaning": "報應女神"
+      },
+      "en|nemesis": {
+        "meaning": "任何施加報應者"
+      }
+    }
+  },
+  "hypocrite": {
+    "gloss": "偽君子",
+    "story": "hypokritēs 原本只是演員，或許是「回應」歌隊的人。以希臘語寫成的福音書用它來指把虔誠當戲演的人，流傳下來的正是這層譏諷之意。",
+    "stages": {
+      "grc|ὑποκριτής (hypokritēs)": {
+        "meaning": "舞台演員；偽裝者"
+      }
+    }
+  },
+  "idiot": {
+    "gloss": "笨蛋、白痴",
+    "story": "在雅典，idiōtēs 是平民百姓：沒有公職、也沒有專業技能的人，源自 idios（「自己的」）。拉丁文把這個門外漢變成無知之徒，英語再把他變成傻瓜。它的手足 idiom（慣用語）和 idiosyncrasy（癖性）則保留了「自己的」之意。",
+    "stages": {
+      "grc|ἴδιος (idios)": {
+        "meaning": "自己的、私人的"
+      },
+      "grc|ἰδιώτης (idiōtēs)": {
+        "meaning": "平民百姓；沒有專長的外行人"
+      },
+      "la|idiota": {
+        "meaning": "普通人；無知者"
+      },
+      "enm|idiote": {
+        "meaning": "缺乏理智的人"
+      }
+    }
+  },
+  "sarcasm": {
+    "gloss": "諷刺、挖苦（正話反說的嘲弄）",
+    "story": "諷刺是會咬人的。希臘語 sarkazein 原指像狗一樣撕扯皮肉，後來指氣得咬嘴唇，再後來指冷笑譏嘲。同一個 sarx（肉）也出現在 sarcophagus（石棺）裡，字面是「食肉者」：希臘人相信這種石灰岩棺材會把屍身吃掉。",
+    "stages": {
+      "grc|σάρξ (sarx)": {
+        "meaning": "肉"
+      },
+      "grc|σαρκάζειν (sarkazein)": {
+        "meaning": "像狗一樣撕肉；氣得咬唇；冷嘲"
+      },
+      "grc|σαρκασμός (sarkasmos)": {
+        "meaning": "刻薄的譏諷"
+      }
+    }
+  },
+  "enthusiasm": {
+    "gloss": "熱情、熱忱",
+    "story": "enthousiastos 就是體內住著一位神（en + theos），神透過你說話，一如 Delphi 的神諭。十七、十八世紀時，這個字是罵人話，專門拿來砸那些自稱得到私人啟示的宗教狂熱者。後來它才降溫，變成單純的熱中。",
+    "stages": {
+      "grc|ἔνθεος (entheos)": {
+        "meaning": "有神在體內的"
+      },
+      "grc|ἐνθουσιασμός (enthousiasmos)": {
+        "meaning": "神靈附身、靈感"
+      },
+      "en|enthusiasm": {
+        "meaning": "被神附體"
+      },
+      "en|enthusiasm#2": {
+        "meaning": "宗教狂熱"
+      },
+      "en|enthusiasm#3": {
+        "meaning": "熱切的興趣"
+      }
+    }
+  },
+  "cynic": {
+    "gloss": "憤世嫉俗者：認定人行事全出於私利的人",
+    "story": "Cynics（犬儒學派）就是「像狗的那群人」，這或許是因為創始人在名叫 Kynosarges 的體育場講學，也或許是因為他們像狗一樣毫不害臊地在大庭廣眾下過活。其中最有名的 Diogenes，據說睡在儲物大甕裡，還叫 Alexander 大帝別擋住他的陽光。",
+    "stages": {
+      "ine-pro|*ḱwṓ": {
+        "meaning": "狗"
+      },
+      "grc|κύων (kyōn)": {
+        "meaning": "狗"
+      },
+      "grc|κυνικός (kynikos)": {
+        "meaning": "像狗的；犬儒派哲學家"
+      },
+      "en|cynic": {
+        "meaning": "犬儒派哲學家"
+      },
+      "en|cynic#2": {
+        "meaning": "不信任他人動機的人"
+      }
+    }
+  },
+  "skeptic": {
+    "gloss": "懷疑論者：傾向質疑公認見解的人",
+    "story": "skeptikos 是「仔細觀看的人」。Pyrrho 的追隨者主張我們對任何事都無法確知，所以智者應當懸置判斷。希臘語的 skep-，其實就是 spy 和 spectacle 的那個古老字根，只是兩個音對調了位置。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看、觀察"
+      },
+      "grc|σκέπτομαι (skeptomai)": {
+        "meaning": "我察看、我思量"
+      },
+      "grc|σκεπτικός (skeptikos)": {
+        "meaning": "好探究的、深思的"
+      },
+      "en|sceptic": {
+        "meaning": "Pyrrho 的追隨者"
+      },
+      "en|skeptic": {
+        "meaning": "懷疑者"
+      }
+    }
+  },
+  "bishop": {
+    "gloss": "主教：掌管一個教區的高階基督教神職人員",
+    "story": "episkopos 是「監督者」（epi + skopos，看守人）。口語拉丁文丟掉了開頭的 e-，古英語把剩下的部分唸軟，episkopos 就成了 biscop；西班牙語把它變成 obispo，法語變成 évêque。書面詞 episcopal 則保住了完整的希臘樣貌。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看、觀察"
+      },
+      "grc|ἐπίσκοπος (episkopos)": {
+        "meaning": "監督者、守護者"
+      }
+    }
+  },
+  "telescope": {
+    "gloss": "望遠鏡",
+    "story": "Galileo 起初把他的儀器叫作 perspicillum。telescopio 這個名稱是 1611 年在羅馬一場為他舉行的宴會上提出的，據說出自希臘學者 Giovanni Demisiani：tēle（遠）+ skopein（看）。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看、觀察"
+      },
+      "grc|τηλεσκόπος (tēleskopos)": {
+        "meaning": "看得遠的"
+      }
+    }
+  },
+  "octopus": {
+    "gloss": "章魚",
+    "story": "八（oktō）隻腳（pous）。由於它是希臘字而非拉丁字，照學究的規矩，複數應該是 octopodes；octopi 是誤套了拉丁文字尾。用最平常的英語說 octopuses 完全正確。",
+    "stages": {
+      "ine-pro|*pṓds": {
+        "meaning": "腳"
+      },
+      "grc|ὀκτώπους (oktōpous)": {
+        "meaning": "八足的"
+      }
+    }
+  },
+  "podium": {
+    "gloss": "講台、指揮台、頒獎台",
+    "story": "一隻長大了的「小腳」。在羅馬圓形劇場裡，podium 是環繞競技場、供皇帝和元老就座的高牆台座。它的拉丁文複數 podia 經由法語，還給了英語 pew（教堂長椅）。",
+    "stages": {
+      "ine-pro|*pṓds": {
+        "meaning": "腳"
+      },
+      "grc|πόδιον (podion)": {
+        "meaning": "小腳；基座"
+      },
+      "la|podium": {
+        "meaning": "環繞競技場的高台"
+      },
+      "en|podium": {
+        "meaning": "高起的基座或平台"
+      }
+    }
+  },
+  "rhinoceros": {
+    "gloss": "犀牛",
+    "story": "rhis（鼻）+ keras（角）。1515 年，Albrecht Dürer 為一頭送給葡萄牙國王的犀牛刻了一幅著名木版畫，而他從沒親眼見過這頭動物。他只憑一張速寫和一封信下刀，給牠添了盔甲般的板片，背上還多了一支小角；此後兩百年，歐洲人照抄的都是他這個版本。",
+    "stages": {
+      "ine-pro|*ḱer-": {
+        "meaning": "角、頭"
+      },
+      "grc|ῥινόκερως (rhinokerōs)": {
+        "meaning": "鼻上長角的"
+      }
+    }
+  },
+  "hippopotamus": {
+    "gloss": "河馬",
+    "story": "「河裡的馬」（hippos + potamos）。西元前五世紀的 Herodotus 聲稱牠有馬的鬃毛和尾巴，叫聲也像馬嘶。其實牠根本不是馬：現存最近的親戚竟是鯨魚。",
+    "stages": {
+      "ine-pro|*h₁éḱwos": {
+        "meaning": "馬"
+      },
+      "grc|ἵππος ὁ ποτάμιος (hippos ho potamios)": {
+        "meaning": "河裡的馬"
+      }
+    }
+  },
+  "chameleon": {
+    "gloss": "變色龍",
+    "story": "khamai（在地上）+ leōn（獅子）：「地獅」。人們長久以來相信變色龍光靠空氣就能活，所以當有人問 Hamlet 過得如何，他打趣道：「Of the chameleon's dish: I eat the air, promise-crammed.」（吃變色龍的伙食：喝空氣，滿肚子空頭承諾。）它的遠親包括 human 和 humble，都是屬於泥土的生靈。",
+    "stages": {
+      "ine-pro|*dʰéǵʰōm": {
+        "meaning": "土地"
+      },
+      "grc|χαμαιλέων (khamaileōn)": {
+        "meaning": "地獅（khamai「在地上」+ leōn「獅子」）"
+      }
+    }
+  },
+  "anonymous": {
+    "gloss": "匿名的、作者不詳的",
+    "story": "an-（無）+ onyma（onoma「名字」的方言形式）。Virginia Woolf 曾大膽猜測：「Anon（佚名）寫了那麼多詩卻不署名，往往是個女人。」它的親戚包括 name、noun 和 synonym。",
+    "stages": {
+      "ine-pro|*h₁nómn̥": {
+        "meaning": "名字"
+      },
+      "grc|ἀνώνυμος (anōnymos)": {
+        "meaning": "無名的"
+      }
+    }
+  },
+  "synonym": {
+    "gloss": "同義詞",
+    "story": "syn-（一起）+ onyma（名字）：共享意義的字。英語借詞毫不客氣，所以同義詞特別豐富：古英語來的 kingly、法語來的 royal、拉丁文來的 regal，說的都是同一回事。",
+    "stages": {
+      "ine-pro|*h₁nómn̥": {
+        "meaning": "名字"
+      },
+      "grc|συνώνυμον (synōnymon)": {
+        "meaning": "同義的字"
+      }
+    }
+  },
+  "lexicon": {
+    "gloss": "詞彙；詞典",
+    "story": "lexikon 是「字書」；九世紀的拜占庭學者 Photius 就編過一部有名的。1755 年 Samuel Johnson 完成英語詞典時，把 lexicographer（詞典編纂者）定義為「寫詞典的人；一個無害的苦力」。",
+    "stages": {
+      "ine-pro|*leǵ-": {
+        "meaning": "收集；說話"
+      },
+      "grc|λέξις (lexis)": {
+        "meaning": "詞、言語"
+      },
+      "grc|λεξικόν (lexikon)": {
+        "meaning": "字書"
+      }
+    }
+  },
+  "catalogue": {
+    "gloss": "目錄、清單（常附說明）",
+    "story": "一項一項數出來的清單：kata（完整地）+ legein（數、細述）。最有名的是 Iliad 裡 Homer 的「船艦目錄」，逐一列出開赴 Troy 的每支希臘部隊，總計 1,186 艘船。後來美國人把拼法修剪成 catalog。",
+    "stages": {
+      "ine-pro|*leǵ-": {
+        "meaning": "收集；數"
+      },
+      "grc|κατάλογος (katalogos)": {
+        "meaning": "清單、名冊（kata「完整地」+ legein「數」）"
+      }
+    }
+  },
+  "logic": {
+    "gloss": "邏輯：依嚴格原則進行的推理",
+    "story": "logos 一字兼有詞、言語、敘述和理性之意；《約翰福音》開篇就是「太初有 Logos（道）」。logikē 是用言詞推理的技藝，而從 biology 到 theology，每個 -logy 字尾也都是同一個 logos。",
+    "stages": {
+      "ine-pro|*leǵ-": {
+        "meaning": "收集；說話"
+      },
+      "grc|λόγος (logos)": {
+        "meaning": "詞、言語、敘述、理性"
+      },
+      "grc|λογική (logikē)": {
+        "meaning": "推理的技藝"
+      }
+    }
+  },
+  "mania": {
+    "gloss": "狂熱、癡迷；異常亢奮的精神狀態",
+    "story": "在 Plato 的 Phaedrus 裡，Socrates 稱讚 mania 是神的贈禮：先知、詩人和戀人的瘋狂。它和 mind、mental 同一個古老字根，瘋狂就是心智超速運轉。英語後來把它變成表示風潮的字尾，從 bibliomania（藏書癖）到 Beatlemania 都是。",
+    "stages": {
+      "ine-pro|*men-": {
+        "meaning": "思考"
+      },
+      "grc|μαίνομαι (mainomai)": {
+        "meaning": "我狂怒、我發瘋"
+      },
+      "grc|μανία (mania)": {
+        "meaning": "瘋狂、狂亂；神賜的靈感"
+      }
+    }
+  },
+  "mentor": {
+    "gloss": "良師、可信賴的資深顧問",
+    "story": "在 Odyssey 裡，女神 Athena 化身為老人 Mentor，引導 Odysseus 之子 Telemachus。François Fénelon 1699 年的暢銷書 Télémaque 讓 Mentor 紅了起來，英語便把他的名字變成普通名詞。這個名字本身大概就是「謀士」的意思，出自 mind 的字根。",
+    "stages": {
+      "ine-pro|*men-": {
+        "meaning": "思考"
+      },
+      "grc|Μέντωρ (Mentōr)": {
+        "meaning": "Odysseus 的朋友兼顧問"
+      },
+      "fr|Mentor": {
+        "note": "Fénelon 所著 Télémaque 的主角"
+      },
+      "en|mentor": {
+        "meaning": "睿智的指導者"
+      }
+    }
+  },
+  "protagonist": {
+    "gloss": "主角：故事、戲劇或真實事件中的主要人物",
+    "story": "古典希臘悲劇最多用三名有台詞的演員：prōtagōnistēs（第一競爭者）、deuteragonist（第二）和 tritagonist（第三）。字首的 pro- 不是「支持」，而是 prōtos（第一），所以嚴格說來，一齣戲只有一個 protagonist。",
+    "stages": {
+      "ine-pro|*h₂eǵ-": {
+        "meaning": "驅趕、引領"
+      },
+      "grc|ἀγών (agōn)": {
+        "meaning": "競賽、鬥爭"
+      },
+      "grc|πρωταγωνιστής (prōtagōnistēs)": {
+        "meaning": "扮演第一角色的演員"
+      }
+    }
+  },
+  "agony": {
+    "gloss": "極度的身心痛苦",
+    "story": "agōn 是一場較量：體育賽事、訴訟或鬥智。agōnia 則是其中的掙扎與煎熬。英語起初用 agony 指基督在 Gethsemane 園中的痛苦，後來才泛指任何劇痛。",
+    "stages": {
+      "ine-pro|*h₂eǵ-": {
+        "meaning": "驅趕、引領"
+      },
+      "grc|ἀγών (agōn)": {
+        "meaning": "集會；運動會上的競賽"
+      },
+      "grc|ἀγωνία (agōnia)": {
+        "meaning": "爭勝的拼搏；極度焦慮"
+      },
+      "enm|agonie": {
+        "meaning": "精神痛苦，尤指基督在 Gethsemane 園中所受的"
+      },
+      "en|agony": {
+        "meaning": "劇烈的痛苦"
+      }
+    }
+  },
+  "apocalypse": {
+    "gloss": "世界末日、毀滅性的大災難",
+    "story": "apo-（移開）+ kalyptein（遮蓋）：啟示，也就是掀開面紗。它成了《聖經》最後一卷《約翰啟示錄》的希臘文書名，書中的末世異象賦予這個字今天的毀滅色彩。同一個動詞也在 eucalyptus（尤加利樹）裡，這種樹因花苞上那個把花「好好蓋住」的帽蓋而得名。",
+    "stages": {
+      "ine-pro|*ḱel-": {
+        "meaning": "遮蓋、隱藏"
+      },
+      "grc|καλύπτειν (kalyptein)": {
+        "meaning": "遮蓋"
+      },
+      "grc-koi|ἀποκάλυψις (apokalypsis)": {
+        "meaning": "揭開、啟示"
+      },
+      "enm|apocalips": {
+        "meaning": "啟示；《啟示錄》"
+      },
+      "en|apocalypse": {
+        "meaning": "世界末日"
+      }
+    }
+  },
+  "cardiac": {
+    "gloss": "心臟的",
+    "story": "源自 kardia，它是英語 heart 和拉丁文 cor（衍生出 courage、cordial、record）的希臘親戚。希臘醫師也用 kardia 指胃的上端開口，解剖學家至今仍稱之為 cardia（賁門）。",
+    "stages": {
+      "ine-pro|*ḱḗr": {
+        "meaning": "心"
+      },
+      "grc|καρδία (kardia)": {
+        "meaning": "心臟"
+      },
+      "grc|καρδιακός (kardiakos)": {
+        "meaning": "心臟的"
+      }
+    }
+  },
+  "astronomy": {
+    "gloss": "天文學",
+    "story": "字面意思是星辰（astron）的法則（nomos）。幾百年間，astronomy 和 astrology 幾乎是同義詞，天文學家替人排星盤是家常便飯；兩者到十七世紀才分道揚鑣。",
+    "stages": {
+      "ine-pro|*h₂stḗr": {
+        "meaning": "星"
+      },
+      "grc|ἀστρονομία (astronomia)": {
+        "meaning": "排列星辰（astron + nomos「法則」）"
+      }
+    }
+  },
+  "asterisk": {
+    "gloss": "星號 *，用來標示註解或省略",
+    "story": "「小星星」。古代 Alexandria 的學者在校訂 Homer 時用它標記有疑問的詩行，從此它就一直擔任標示註解和省略的工作。René Goscinny 筆下的高盧小英雄 Astérix，名字就取自法語 astérisque。",
+    "stages": {
+      "ine-pro|*h₂stḗr": {
+        "meaning": "星"
+      },
+      "grc|ἀστήρ (astēr)": {
+        "meaning": "星"
+      },
+      "grc|ἀστερίσκος (asteriskos)": {
+        "meaning": "小星星"
+      }
+    }
+  },
+  "hydrogen": {
+    "gloss": "氫：最輕的化學元素，無色可燃的氣體",
+    "story": "Henry Cavendish 發現他的「可燃空氣」燃燒後會生成水。1787 年，Antoine Lavoisier 和同事依希臘語 hydōr 將它命名為 hydrogène（「造水者」）。它和英語 water、俄語 vodka 是遠親。",
+    "stages": {
+      "ine-pro|*wódr̥": {
+        "meaning": "水"
+      },
+      "grc|ὕδωρ (hydōr)": {
+        "meaning": "水"
+      },
+      "fr|hydrogène": {
+        "meaning": "產生水的東西"
+      }
+    }
+  },
+  "metaphor": {
+    "gloss": "隱喻",
+    "story": "meta-（越過）+ pherein（搬運）：隱喻把意義從一件事物搬到另一件上。在今天的希臘，這個字還在賣力幹活：搬家貨車上就寫著 μεταφορές（「運輸」）。",
+    "stages": {
+      "ine-pro|*bʰer-": {
+        "meaning": "搬運"
+      },
+      "grc|μεταφορά (metaphora)": {
+        "meaning": "搬過去、轉移"
+      }
+    }
+  },
+  "euphoria": {
+    "gloss": "極度的幸福與興奮感",
+    "story": "eu-（好）+ pherein（承受）：希臘醫師用 euphoria 形容撐得住病痛的患者。英語在十八世紀把它借作醫學術語；那種輕飄飄、暈陶陶的狂喜，要到十九世紀末才出現。",
+    "stages": {
+      "ine-pro|*bʰer-": {
+        "meaning": "搬運、承受"
+      },
+      "grc|εὐφορία (euphoria)": {
+        "meaning": "承受得住的能力"
+      },
+      "la-new|euphoria": {
+        "meaning": "病人的舒適安康感"
+      },
+      "en|euphoria": {
+        "meaning": "安適感（醫學）"
+      },
+      "en|euphoria#2": {
+        "meaning": "極度興奮"
+      }
+    }
+  },
+  "theme": {
+    "gloss": "主題",
+    "story": "thema 是「放下的東西」：講者擺到聽眾面前的題文。中古英語拼作 teme，後來學者把 h 補回去，好讓它重新有希臘味。theme park（主題樂園）則在 1960 年問世。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "放、置"
+      },
+      "grc|θέμα (thema)": {
+        "meaning": "擺出來的東西；命題"
+      },
+      "enm|teme": {
+        "meaning": "講道的經文題旨"
+      }
+    }
+  },
+  "thesis": {
+    "gloss": "論點、命題；學位論文",
+    "story": "thesis 字面上是「放下」：你把一個立場插在地上，然後捍衛它。它的親戚也是同樣的造法：hypothesis（假說）是放在底下，synthesis（綜合）是放在一起，antithesis（對立面）是放在對面。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "放、置"
+      },
+      "grc|θέσις (thesis)": {
+        "meaning": "放下；命題"
+      },
+      "en|thesis": {
+        "meaning": "（詩律中的）非重讀音節"
+      },
+      "en|thesis#2": {
+        "meaning": "有待辯護的命題"
+      },
+      "en|thesis#3": {
+        "meaning": "學位論文"
+      }
+    }
+  },
+  "system": {
+    "gloss": "系統：相互連結、整體運作的一組部分",
+    "story": "system 就是「站在一起」成為整體的事物。英語起初用它指整個宇宙；到十九世紀初，人們已經在痛批「體制」（the system），意指整個社會秩序。",
+    "stages": {
+      "ine-pro|*steh₂-": {
+        "meaning": "站立"
+      },
+      "grc|σύστημα (systēma)": {
+        "meaning": "有組織的整體（syn「一起」+ histanai「使站立」）"
+      },
+      "en|system": {
+        "meaning": "整個宇宙"
+      },
+      "en|system#2": {
+        "meaning": "相互連結的一組部分"
+      }
+    }
+  },
+  "ecstasy": {
+    "gloss": "狂喜",
+    "story": "ek-（外）+ stasis（站立）：人在 ecstasy 之中，簡直就是站到自己身外去了。中世紀的神祕主義者用它指靈魂出竅；1980 年代，它又成了毒品 MDMA 的街頭俗名。",
+    "stages": {
+      "ine-pro|*steh₂-": {
+        "meaning": "站立"
+      },
+      "grc|ἔκστασις (ekstasis)": {
+        "meaning": "站在自身之外；出神、驚愕"
+      },
+      "enm|extasie": {
+        "meaning": "狂亂、迷惘"
+      },
+      "en|ecstasy": {
+        "meaning": "欣喜若狂"
+      }
+    }
+  },
+  "genesis": {
+    "gloss": "起源、事物的誕生",
+    "story": "genesis 意為「起源」或「出生」。約西元前 250 年，在 Alexandria 翻譯希伯來聖經的希臘譯者把這個名稱給了第一卷書，其希伯來文書名 Bereshit 意為「起初」。到十七世紀，英語開始用它泛指任何開端。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "grc|γένεσις (genesis)": {
+        "meaning": "起源、出生、創造"
+      },
+      "grc-koi|Γένεσις (Genesis)": {
+        "meaning": "《聖經》第一卷的書名《創世記》"
+      },
+      "en|genesis": {
+        "meaning": "任何起源"
+      }
+    }
+  },
+  "gene": {
+    "gloss": "基因：親代傳給子代的遺傳單位",
+    "story": "1909 年，丹麥植物學家 Wilhelm Johannsen 想要一個不帶任何假說色彩的短字來稱呼遺傳單位，便從 Hugo de Vries 的 pangene 裁出了 Gen。妙的是 genetics（遺傳學）反而先到：William Bateson 早在 1905 年就替這門科學取了名。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "grc|γένος (genos)": {
+        "meaning": "種族、種類、後代"
+      },
+      "de|Gen": {
+        "note": "由 Wilhelm Johannsen 創造"
+      }
+    }
+  },
+  "diagnosis": {
+    "gloss": "診斷",
+    "story": "dia-（分開）+ gnōsis（認識）：診斷就是把一種疾病和另一種區分開來。它的古老字根還給了英語 know、can 和 cunning，以及拉丁文系的 noble 和 ignore。",
+    "stages": {
+      "ine-pro|*ǵneh₃-": {
+        "meaning": "知道"
+      },
+      "grc|διάγνωσις (diagnōsis)": {
+        "meaning": "分辨、識別"
+      }
+    }
+  },
+  "alphabet": {
+    "gloss": "字母表",
+    "story": "唸出頭兩個字母，就等於把全部都點了名：alpha + bēta。希臘人的字母和字母名稱都取自腓尼基人，在腓尼基語裡 ʾālep 是「牛」，bēt 是「房子」。把大寫 A 倒過來，仍看得出牛頭和牛角。",
+    "stages": {
+      "phn|ʾālep + bēt": {
+        "meaning": "牛 + 房子（頭兩個字母）"
+      }
+    }
+  },
+  "dinosaur": {
+    "gloss": "恐龍：中生代的史前爬行動物",
+    "story": "1842 年，英國解剖學家 Richard Owen 為當時在英格蘭陸續出土的巨型爬行動物化石造了這個字：deinos（恐怖的、大得嚇人的）+ sauros（蜥蜴）。恐龍根本不是蜥蜴，現存最近的親戚是鳥類。",
+    "stages": {
+      "grc|δεινός (deinos) + σαῦρος (sauros)": {
+        "meaning": "恐怖的、大得嚇人的 + 蜥蜴"
+      },
+      "la-new|Dinosauria": {
+        "note": "由 Richard Owen 創造"
+      }
+    }
+  }
+}

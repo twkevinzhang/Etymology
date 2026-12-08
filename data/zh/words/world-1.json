@@ -1,0 +1,285 @@
+{
+  "whisky": {
+    "gloss": "以發芽穀物蒸餾而成的烈酒",
+    "story": "蓋爾語 uisge beatha 意為「生命之水」，是照著鍊金術士的拉丁文 aqua vitae 翻過來的。英語起初把整個詞組借成 usquebaugh，後來只留下了「水」。uisge 與英語 water、俄語 vodka 出自同一個古老字根。",
+    "stages": {
+      "ine-pro|*wódr̥": { "meaning": "水" },
+      "sga|uisce": { "meaning": "水" },
+      "gd|uisge beatha": { "meaning": "生命之水" }
+    }
+  },
+  "slogan": {
+    "gloss": "用於廣告或政治、簡短好記的口號",
+    "story": "蘇格蘭高地的氏族衝鋒陷陣時，會高喊 sluagh-ghairm，也就是「大軍的吶喊」，喊的往往是氏族名稱或集結地點。到了 1704 年，英語已用 slogan 指政黨的標語，剩下的就交給廣告商發揚光大了。",
+    "stages": {
+      "gd|sluagh-ghairm": { "meaning": "戰吼（sluagh「大軍」+ gairm「呼喊」）" },
+      "en|slogorne": { "meaning": "氏族的戰吼" },
+      "en|slogan": { "meaning": "政黨的標語" }
+    }
+  },
+  "clan": {
+    "gloss": "自認出於同一祖先的一群家族",
+    "story": "說來意外，clan 源自拉丁文 planta（幼芽）。早期的愛爾蘭語沒有 p 音，借入的拉丁文 p 就變成了 c：planta 成了 cland（後代），所謂 clan，就是從同一株根苗上長出來的所有人。",
+    "stages": {
+      "la|planta": { "meaning": "幼芽、分枝" },
+      "sga|cland": { "meaning": "後代、家族" },
+      "gd|clann": { "meaning": "子女、家族" }
+    }
+  },
+  "glen": {
+    "gloss": "狹窄的山谷，尤指蘇格蘭或愛爾蘭的山谷",
+    "story": "高地上狹窄而兩側陡峭的山谷，來自蓋爾語 gleann。蘇格蘭地圖上到處是它的印記，從 Glencoe 到 Glenfinnan；許多單一麥芽威士忌的酒標上也看得到。",
+    "stages": {
+      "sga|glenn": { "meaning": "山谷" }
+    }
+  },
+  "galore": {
+    "gloss": "很多、大量（一律放在名詞之後）",
+    "story": "來自愛爾蘭語 go leor（足夠、充分地）。英語裡只有極少數的字會跟在所修飾的名詞後面，它是其中之一，語序正和愛爾蘭語的說法一樣：whisky galore（威士忌多得是）、bargains galore（便宜貨滿坑滿谷）。",
+    "stages": {
+      "ga|go leor": { "meaning": "足夠、充分地" }
+    }
+  },
+  "smithereens": {
+    "gloss": "細小的碎片",
+    "story": "愛爾蘭語 smiodar 是碎片，smidirín 是小碎片；英語再加上自家的複數字尾 -s。這個字幾乎只出現在一個說法裡：blown to smithereens（炸得粉碎）。",
+    "stages": {
+      "ga|smidirín": { "meaning": "小碎片（來自 smiodar「碎片」）" }
+    }
+  },
+  "bog": {
+    "gloss": "由腐爛植物形成的鬆軟溼地",
+    "story": "來自蓋爾語 bog（柔軟的）。泥炭沼澤缺氧又偏酸，掉進去的東西往往能完好保存下來：愛爾蘭的沼澤至今仍會挖出一桶桶「沼澤奶油」，是幾百年、有時幾千年前埋下的。",
+    "stages": {
+      "gd|bogach": { "meaning": "沼地（來自 bog「柔軟的」）" }
+    }
+  },
+  "corgi": {
+    "gloss": "腿短、頭似狐狸的威爾斯犬種",
+    "story": "威爾斯語 cor（矮人）+ ci（狗）：矮腳狗，培育來咬牛的腳跟、驅趕牛群。ci 與 hound、cynic 出自同一個古老字根。Queen Elizabeth II 在位期間養過三十多隻 corgi。",
+    "stages": {
+      "ine-pro|*ḱwṓ": { "meaning": "狗" },
+      "cy|cor + ci": { "meaning": "矮人 + 狗" }
+    }
+  },
+  "flannel": {
+    "gloss": "柔軟的織布，通常以羊毛或棉製成",
+    "story": "大概來自威爾斯語 gwlanen（一種毛料），當時威爾斯以紡織聞名；英語把拗口的 gwl- 磨順成 fl-。威爾斯語 gwlân 與英語 wool 是遠房親戚。",
+    "stages": {
+      "cy|gwlân": { "meaning": "羊毛" },
+      "cy|gwlanen": { "meaning": "一種毛料" }
+    }
+  },
+  "car": {
+    "gloss": "裝有引擎、供少數人乘坐的道路車輛",
+    "story": "高盧人的貨車和戰車讓羅馬人印象深刻，carrus 一詞便借了過來。它一路滾進法語和英語，先泛指各種推車，後來指火車車廂，1896 年起又指「不用馬拉的馬車」。carry、cargo、career、charge 全是它的後代。",
+    "stages": {
+      "ine-pro|*ḱers-": { "meaning": "奔跑" },
+      "cel-gau|*karros": { "meaning": "貨車、戰車" },
+      "la|carrus": { "meaning": "四輪貨車" },
+      "enm|carre": { "meaning": "有輪子的車、推車" },
+      "en|car": { "meaning": "火車車廂" },
+      "en|car#2": { "meaning": "汽車" }
+    }
+  },
+  "bard": {
+    "gloss": "詩人，尤指古代凱爾特傳統中的吟遊詩人",
+    "story": "希臘和羅馬作家早已知道凱爾特的 bard，那是歌頌首領功績的詩人。到了中世紀晚期的蘇格蘭，這個字成了貶稱，法令把四處流浪的 bard 和乞丐、遊民歸為一類。浪漫主義作家讓它重現光彩，Shakespeare 也就成了「the Bard of Avon」。",
+    "stages": {
+      "cel-pro|*bardos": { "meaning": "詩人、頌歌手" }
+    }
+  },
+  "banshee": {
+    "gloss": "以哀號預告死亡的女性精靈",
+    "story": "愛爾蘭語 bean sí，意為「síd 的女子」；síd 是仙丘，相傳古老的眾神就住在裡面。她的悲號預示家中將有人過世。bean（女人）與英語 queen、希臘語 gynē（如 gynaecology）是遠房親戚。",
+    "stages": {
+      "ine-pro|*gʷén-": { "meaning": "女人" },
+      "sga|ben síde": { "meaning": "仙丘的女子" }
+    }
+  },
+  "piano": {
+    "gloss": "以琴槌敲擊琴弦的大型鍵盤樂器",
+    "story": "1700 年前後，佛羅倫斯的 Bartolomeo Cristofori 造出一架以琴槌敲弦的大鍵琴，能彈弱也能彈強：gravicembalo col piano e forte（有弱有強的大鍵琴）。pianoforte 後來簡稱 piano，諷刺的是，名字裡只剩下它的輕柔。",
+    "stages": {
+      "la|plānus": { "meaning": "平坦、光滑" },
+      "it|piano": { "meaning": "輕柔、安靜" },
+      "it|pianoforte": { "meaning": "弱與強（一種樂器）" }
+    }
+  },
+  "opera": {
+    "gloss": "為歌手與管弦樂團譜寫的音樂戲劇",
+    "story": "拉丁文 opera 是 opus 的複數，意思是「作品」。1600 年前後，佛羅倫斯的音樂家發明了一種從頭唱到尾的新式戲劇，這樣一部音樂「作品」便成了這門藝術的名稱。英國旅人 1640 年代在義大利見識到它，把這個字帶回了家。",
+    "stages": {
+      "la|opera": { "meaning": "作品、勞作（opus 的複數）" },
+      "it|opera": { "meaning": "作品；演唱的戲劇" }
+    }
+  },
+  "fresco": {
+    "gloss": "在未乾灰泥上繪製的壁畫",
+    "story": "fresco 的意思就是「新鮮的」，是義大利語從某個日耳曼語言借來的，跟英語 fresh 是親戚。濕壁畫畫家把顏料刷在剛抹好、還濕著的灰泥上，顏色會隨著乾燥和牆面融為一體，所以 Michelangelo 畫 Sistine Chapel 天花板時，只能一塊一塊地趕工。",
+    "stages": {
+      "gem-pro|*friskaz": { "meaning": "新鮮的" },
+      "it|fresco": { "meaning": "新鮮的" },
+      "en|fresco": { "meaning": "畫在新抹灰泥上的畫" }
+    }
+  },
+  "balcony": {
+    "gloss": "從建築牆面向外伸出、設有欄杆的平台",
+    "story": "義大利語 balcone 出自一個指「梁木」的日耳曼字，與英語 balk 是親戚。大約 1825 年以前，英語把重音放在中間，唸成 bal-CO-ny；詩人 Samuel Rogers 曾抱怨：contemplate 的新唸法已經夠糟了，balcony 的新唸法簡直讓他想吐。",
+    "stages": {
+      "gem-pro|*balkô": { "meaning": "梁木" }
+    }
+  },
+  "bank": {
+    "gloss": "保管並貸放金錢的機構",
+    "story": "中世紀義大利的錢幣兌換商在市集裡守著一張 banca（長凳或櫃檯）做生意；這是個日耳曼字，與英語 bench 是親戚。義大利銀行家把它傳遍歐洲，倫敦的 Lombard Street 至今仍以他們為名。",
+    "stages": {
+      "gem-pro|*bankiz": { "meaning": "長凳" },
+      "it|banca": { "meaning": "長凳；錢幣兌換商的櫃檯" }
+    }
+  },
+  "bankrupt": {
+    "gloss": "無力償還債務的",
+    "story": "義大利語 banca rotta，「破掉的長凳」：付不出錢的兌換商就此完蛋。傳說他的長凳會當眾砸毀，故事很精彩，但難以證實。後來英語仿照拉丁文 ruptus（破裂的，如 rupture）改拼了後半截。",
+    "stages": {
+      "gem-pro|*bankiz": { "meaning": "長凳" },
+      "it|banca rotta": { "meaning": "破掉的長凳；無力償債" },
+      "en|bankrupt": { "note": "仿拉丁文 ruptus（破裂的）改拼" }
+    }
+  },
+  "umbrella": {
+    "gloss": "裝在傘柄上、可收合的傘面，用來擋雨或遮陽",
+    "story": "來自拉丁文 umbra，本義是「小小的陰影」，起初指陽傘。1750 年代，Jonas Hanway 在倫敦街頭撐傘擋雨，招來一片訕笑，因為當時認為傘只適合女人；不到一個世代，紳士們已是人手一把。",
+    "stages": {
+      "la|umbra": { "meaning": "陰影" },
+      "la|umbella": { "meaning": "陽傘" }
+    }
+  },
+  "ghetto": {
+    "gloss": "城市中少數族群聚居的區域，往往出於強迫或貧窮",
+    "story": "1516 年，威尼斯把猶太居民限制在 Cannaregio 區一座築牆圍起的小島上。那裡原是舊銅鑄造廠的所在地，地名和這個字大概就來自 getto（鑄造）。英國旅人 Thomas Coryat 在 1611 年描述過威尼斯的 Ghetto。",
+    "stages": {
+      "it|ghetto": { "meaning": "威尼斯的猶太區", "note": "大概出自威尼斯方言 ghèto（鑄造廠）" }
+    }
+  },
+  "influenza": {
+    "gloss": "呼吸道的病毒性傳染病；流感",
+    "story": "義大利語 influenza 意為「影響」，特指星象的影響：當時人們把疫病爆發怪到星星頭上。英語在 1743 年歐洲大流行期間借入這個字，到 1839 年已簡稱為 flu。",
+    "stages": {
+      "la-med|influentia": { "meaning": "流入（星辰力量的灌注）" },
+      "it|influenza": { "meaning": "影響；流行病" }
+    }
+  },
+  "malaria": {
+    "gloss": "由蚊子傳播的寄生蟲引起的熱病；瘧疾",
+    "story": "mal'aria，「壞空氣」：義大利人把夏季熱病歸咎於羅馬周邊沼澤升起的穢氣。Horace Walpole 1740 年在家書中提到「一種叫 mal'aria 的可怕東西，每年夏天來到羅馬，取人性命」。真正的元凶是蚊子攜帶的寄生蟲，直到 1880、1890 年代才揪出來。",
+    "stages": {
+      "it|mal'aria": { "meaning": "壞空氣" }
+    }
+  },
+  "quarantine": {
+    "gloss": "為阻止疾病傳播而實施的隔離期",
+    "story": "從 1370 年代起，Ragusa（Dubrovnik）以及後來的威尼斯，要求來自瘟疫港口的船隻在外海等候，起初三十天，後來四十天：quaranta giorni。為何是四十天並不清楚，或許是受到聖經中四旬期與大洪水的四十天啟發。",
+    "stages": {
+      "la|quadrāgintā": { "meaning": "四十" },
+      "it|quaranta giorni": { "meaning": "四十天" }
+    }
+  },
+  "pizza": {
+    "gloss": "鋪上番茄、起司等配料烘烤的扁圓麵餅",
+    "story": "這個字最早見於西元 997 年那不勒斯附近 Gaeta 的一份拉丁文文件，不過沒人知道那時的 pizza 長什麼樣子，也不知道這個字從何而來。鋪番茄的 pizza 是 1700 到 1800 年代那不勒斯人的創作；20 世紀的義大利移民讓它成了美國的家常食物。",
+    "stages": {
+      "la-med|pizza": { "note": "見於那不勒斯附近 Gaeta 的一份拉丁文文件" }
+    }
+  },
+  "volcano": {
+    "gloss": "有噴發口、會噴出熔岩與氣體的山",
+    "story": "得名自羅馬的火神兼鍛冶之神 Vulcan。人們想像他的作坊就在西西里島北方那座冒煙的 Vulcano 島底下。義大利語把這個島名變成了所有「火山」的通稱。",
+    "stages": {
+      "la|Vulcānus": { "meaning": "火神 Vulcan" },
+      "it|vulcano": { "meaning": "火山（最初指 Vulcano 島）" }
+    }
+  },
+  "canyon": {
+    "gloss": "兩側陡峭的深谷，通常由河流切割而成",
+    "story": "西班牙語 cañón 是大管子，來自 caño（管子），再上溯到拉丁文 canna（蘆葦）；在墨西哥，它引申為又深又窄的峽谷。美國人西進時把拼法英語化。cannon 和 cane 也是從同一根蘆葦長出來的。",
+    "stages": {
+      "la|canna": { "meaning": "蘆葦、莖稈" },
+      "es|caño": { "meaning": "管子" },
+      "es|cañón": { "meaning": "大管子；（墨西哥）深峽谷" }
+    }
+  },
+  "guitar": {
+    "gloss": "琴頸細長、以撥弦演奏的弦樂器",
+    "story": "希臘的 kithara 是一種里拉琴；經由阿拉伯語 qīthāra，變成西班牙語 guitarra。其實英語早先已透過法語借過同一個字一次，叫 gittern；德語則經由拉丁文把它變成了 zither。",
+    "stages": {
+      "grc|κιθάρα (kithara)": { "meaning": "一種里拉琴" }
+    }
+  },
+  "mosquito": {
+    "gloss": "雌蟲會吸血的小型飛蟲；蚊子",
+    "story": "在西班牙語裡不過是「小蒼蠅」，來自 mosca。西班牙探險家用它稱呼美洲那些叮人的蟲子。三百年後，科學家證實蚊子會傳播瘧疾和黃熱病，這隻小蒼蠅因此成了地球上最致命的動物。",
+    "stages": {
+      "la|musca": { "meaning": "蒼蠅" },
+      "es|mosca": { "meaning": "蒼蠅" },
+      "es|mosquito": { "meaning": "小蒼蠅" }
+    }
+  },
+  "tornado": {
+    "gloss": "從雷雨雲向下伸展、猛烈旋轉的空氣柱；龍捲風",
+    "story": "大概是水手把西班牙語 tronada（雷雨）唸走了樣，又受 tornar（轉動）影響而改了形。起初指熱帶大西洋上猛烈的暴風；美國平原上扭動的漏斗雲，才讓「旋轉」這層意思扎了根。",
+    "stages": {
+      "es|tronada": { "meaning": "雷雨" },
+      "en|ternado": { "meaning": "海上的猛烈雷暴" },
+      "en|tornado": { "meaning": "旋轉的漏斗狀風暴" }
+    }
+  },
+  "alligator": {
+    "gloss": "產於美洲與中國、與鱷魚相近的大型爬蟲類",
+    "story": "加勒比海的西班牙水手管這種生物叫 el lagarto，「那隻蜥蜴」。英語連冠詞帶名詞一口吞下，el lagarto 就成了 alligator。lizard 也來自同一個拉丁文 lacertus。",
+    "stages": {
+      "la|lacertus": { "meaning": "蜥蜴" },
+      "es|el lagarto": { "meaning": "那隻蜥蜴" }
+    }
+  },
+  "cockroach": {
+    "gloss": "身體扁平、跑得飛快、在建築物中滋生的昆蟲；蟑螂",
+    "story": "Captain John Smith 在 1624 年寫到「一種印度蟲子，西班牙人叫牠 Cacarootch」。英語使用者拿兩個熟悉的字 cock（公雞）和 roach（一種魚）重組了這個外來詞，儘管這蟲子兩者都不是。"
+  },
+  "ranch": {
+    "gloss": "大型農場，尤指牧養牛馬的牧場",
+    "story": "在西班牙，rancho 原指一起搭伙吃飯的一群士兵或牧人，後來指他們住的小屋。到了墨西哥，它成了農場，美國牛仔再把它剪短成 ranch。",
+    "stages": {
+      "es|rancho": { "meaning": "一起吃飯的一群人；小屋" },
+      "es|rancho#2": { "meaning": "（墨西哥）小農場" }
+    }
+  },
+  "rodeo": {
+    "gloss": "展現騎野馬、套牛等牛仔技藝的表演賽",
+    "story": "來自西班牙語 rodear（繞行）：rodeo 原是趕牛集合，vaquero 騎著馬繞著牛群打轉。1900 年代初，公開的騎術與套索表演沿用了這個名稱。rotate 是它的親戚。",
+    "stages": {
+      "la|rotāre": { "meaning": "轉動、旋轉" },
+      "es|rodear": { "meaning": "繞行、包圍" },
+      "es|rodeo": { "meaning": "趕牛集合" },
+      "en|rodeo": { "meaning": "趕牛集合" },
+      "en|rodeo#2": { "meaning": "牛仔技藝的公開表演" }
+    }
+  },
+  "vanilla": {
+    "gloss": "取自一種熱帶蘭花豆莢的香料；香草",
+    "story": "西班牙語 vainilla，「小豆莢」，來自 vaina（鞘），而 vaina 又來自拉丁文 vāgīna（劍鞘），聽來有點嚇人。Aztecs 用它為可可飲料調味。「平淡無奇」的意思要到 20 世紀後期才出現。",
+    "stages": {
+      "la|vāgīna": { "meaning": "鞘、劍鞘" },
+      "es|vaina": { "meaning": "鞘、豆莢" },
+      "es|vainilla": { "meaning": "小豆莢" }
+    }
+  },
+  "cobra": {
+    "gloss": "受威脅時會撐開頸部皮褶的毒蛇",
+    "story": "在印度的葡萄牙探險家叫牠 cobra de capello，「戴兜帽的蛇」，指的是牠受威脅時撐開的那片皮褶。英語只留下了「蛇」：cobra 在葡萄牙語裡就是蛇，來自拉丁文 colubra。",
+    "stages": {
+      "la|colubra": { "meaning": "蛇" },
+      "pt|cobra de capello": { "meaning": "戴兜帽的蛇" }
+    }
+  }
+}

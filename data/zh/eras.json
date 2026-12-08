@@ -1,0 +1,22 @@
+{
+  "old": {
+    "name": "古英語",
+    "blurb": "日耳曼部落定居不列顛。這是一個充滿 kenning（隱喻複合詞）和格位詞尾的語言，是 Beowulf 與 Alfred the Great 的時代。800 年代，Vikings 又添上了古諾斯語。"
+  },
+  "middle": {
+    "name": "中古英語",
+    "blurb": "Norman Conquest 之後，法語統治宮廷與法律，英語在田野間存活下來。等到英語重返舞台，已經脫胎換骨：這就是 Chaucer 的英語。"
+  },
+  "early-modern": {
+    "name": "早期現代英語",
+    "blurb": "印刷術、文藝復興與 Shakespeare。成千上萬的拉丁文和希臘語詞彙湧入；Great Vowel Shift（母音大推移）改變了一切的讀音。"
+  },
+  "modern": {
+    "name": "現代英語",
+    "blurb": "字典把拼寫定了下來，帝國與科學把英語傳遍世界，也從各大洲借回詞彙。"
+  },
+  "global": {
+    "name": "全球英語",
+    "blurb": "廣播、電影與網路。英語成為世界通用語，造新字的速度前所未見：radar、emoji、selfie。"
+  }
+}

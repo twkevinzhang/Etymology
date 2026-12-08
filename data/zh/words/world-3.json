@@ -1,0 +1,278 @@
+{
+  "caravan": {
+    "gloss": "結伴穿越沙漠的旅隊；可供居住的拖車",
+    "story": "十字軍學到了 kārvān，指一同穿越沙漠的商人與駱駝隊伍。到了英語裡，它變成有篷馬車，後來又指拖車；1829 年，倫敦人把它剪短成 van。",
+    "stages": {
+      "fa|کاروان (kārvān)": { "meaning": "沙漠旅隊" },
+      "en|van": { "note": "由 caravan 縮短而成" }
+    }
+  },
+  "checkmate": {
+    "gloss": "西洋棋中國王無路可逃的局面；將死、徹底失敗",
+    "story": "波斯棋手困住對方國王時會說 šāh māt（國王無計可施）。常有人譯成「國王死了」，可是西洋棋裡的國王從來不會被吃掉。šāh 還衍生出 chess、check、exchequer（財政部）那張格紋桌子，以及銀行的 cheque。",
+    "stages": {
+      "fa|شاه مات (šāh māt)": { "meaning": "國王無計可施" }
+    }
+  },
+  "pajamas": {
+    "gloss": "睡覺時穿的寬鬆上衣與長褲；睡衣（英式拼法 pyjamas）",
+    "story": "波斯語 pāy（腿）+ jāma（衣服）：蒙兀兒印度各地穿的寬鬆束繩長褲。1800 年代，英國殖民者把它拿來當舒服的睡衣。波斯語 pāy 和英語 foot 可上溯到同一個古老字根。",
+    "stages": {
+      "ine-pro|*pṓds": { "meaning": "腳" },
+      "fa|پای‌جامه (pāy-jāma)": { "meaning": "腿衣" },
+      "hi|पाजामा (pājāmā)": { "meaning": "寬鬆的束繩長褲" }
+    }
+  },
+  "jungle": {
+    "gloss": "茂密的熱帶森林；叢林",
+    "story": "梵語 jaṅgala 指乾燥荒瘠的土地。到了印地語，jaṅgal 變成任何未開墾的荒地，往往草木蔓生；英國人再把它想像成濃密悶濕的熱帶森林。Kipling 的 Jungle Book（1894）讓這個形象從此定格。",
+    "stages": {
+      "sa|जङ्गल (jaṅgala)": { "meaning": "乾旱、林木稀疏的土地" },
+      "hi|जंगल (jaṅgal)": { "meaning": "未開墾的荒野；森林" }
+    }
+  },
+  "bungalow": {
+    "gloss": "低矮的單層住宅",
+    "story": "字面意思是「孟加拉的」：一種在 Bengal 常見的低矮茅頂平房。英國人在印度拿它當鄉間住宅，後來又輸出到各地，bungalow 於是成了英國、美國和澳洲郊區的寵兒。",
+    "stages": {
+      "hi|बंगला (baṅglā)": { "meaning": "孟加拉式的（房屋）" }
+    }
+  },
+  "loot": {
+    "gloss": "掠奪來的財物，尤指在戰爭或暴亂中",
+    "story": "印地語 lūṭ，劫掠。1780 年代，它跟著 East India Company 的士兵和職員回到英國，是英屬印度教給英語的一批字之一，thug 也在其中。",
+    "stages": {
+      "sa|लोप्त्र (loptra)": { "meaning": "戰利品" },
+      "hi|लूट (lūṭ)": { "meaning": "劫掠" }
+    }
+  },
+  "thug": {
+    "gloss": "兇暴的人；惡棍",
+    "story": "印地語 ṭhag 指騙子。1830 年代，英國官員把 Thugs 描述為專門勒殺旅人的祕密教派，並大舉追捕；如今史家認為他們誇大了這個組織的嚴密程度。這個字很快就擴大指任何暴力罪犯。",
+    "stages": {
+      "sa|स्थग (sthaga)": { "meaning": "狡詐的、欺騙的" },
+      "hi|ठग (ṭhag)": { "meaning": "騙子" },
+      "en|thug": { "meaning": "Thuggee 盜匪幫的一員" },
+      "en|thug#2": { "meaning": "任何兇暴的惡棍" }
+    }
+  },
+  "avatar": {
+    "gloss": "神祇的化身；在網路上代表個人的虛擬形象",
+    "story": "ava-（向下）+ tṛ（渡越）：神降臨人間，例如 Vishnu 化身為 Krishna 或 Rama。1980 年代中期，Lucasfilm 線上世界 Habitat 的設計者借用它，指玩家派進虛擬空間的那個角色；James Cameron 2009 年的電影更讓它家喻戶曉。",
+    "stages": {
+      "sa|अवतार (avatāra)": { "meaning": "（神的）下凡" },
+      "en|avatar": { "meaning": "印度教神祇的化身" },
+      "en|avatar#2": { "meaning": "虛擬世界中的使用者角色" }
+    }
+  },
+  "karma": {
+    "gloss": "自身行為塑造未來的觀念；業報",
+    "story": "karman 本來只是「行為」，在印度教和佛教思想中，也指每個行為帶往今生與來世的後果。英語在 1820 年代開始使用；到 20 世紀後期，它已是指「老天算帳」的日常俚語。",
+    "stages": {
+      "sa|कर्मन् (karman)": { "meaning": "行為；行為的果報" }
+    }
+  },
+  "guru": {
+    "gloss": "精神導師；具影響力的專家",
+    "story": "梵語 guru 意為「重的」，引申為「有分量、可敬的」：真正有份量的老師。這可不只是雙關語，因為 guru 和拉丁文 gravis（grave 與 gravity 的來源）出自同一個古老字根。",
+    "stages": {
+      "ine-pro|*gʷréh₂us": { "meaning": "重的" },
+      "sa|गुरु (guru)": { "meaning": "重的；可敬的；老師" },
+      "hi|गुरु (guru)": { "meaning": "精神導師" }
+    }
+  },
+  "yoga": {
+    "gloss": "結合呼吸、冥想與身體姿勢的印度教修行；瑜伽",
+    "story": "梵語 yoga 意為「套上軛」：像把牛套在犁上一樣駕馭身心。經由同一個古老字根，它和英語 yoke 是親戚，和 join、junction、conjugal 也是。",
+    "stages": {
+      "ine-pro|*yewg-": { "meaning": "連接、套軛" },
+      "sa|योग (yoga)": { "meaning": "套軛、結合；修行" }
+    }
+  },
+  "mantra": {
+    "gloss": "冥想時反覆唸誦的神聖字音；掛在嘴邊的口號",
+    "story": "man-（思考）+ -tra（工具）：mantra 是心靈的工具，是冥想時反覆唸誦的神聖音節或詩句。mind、mental、mentor 與它同根。近來它也用來指任何一再重複的口號。",
+    "stages": {
+      "ine-pro|*men-": { "meaning": "思考" },
+      "sa|मन्त्र (mantra)": { "meaning": "神聖咒語；「思考的工具」" }
+    }
+  },
+  "juggernaut": {
+    "gloss": "龐大而不可阻擋的力量；（英式）超大型卡車",
+    "story": "Jagannātha（世界之主）是 Puri 所供奉的 Krishna 化相，神像每年乘著巨大的木造神車出巡。從 1300 年代起，歐洲旅人就繪聲繪影地說信徒撲到車輪下獻身，多半是誇大之詞；juggernaut 於是用來指任何碾壓一切、勢不可擋的力量。",
+    "stages": {
+      "sa|जगन्नाथ (Jagannātha)": { "meaning": "世界之主" },
+      "en|Juggernaut": { "meaning": "Puri 的神像" },
+      "en|juggernaut": { "meaning": "勢不可擋的碾壓力量" }
+    }
+  },
+  "cot": {
+    "gloss": "有高圍欄的嬰兒床（英式）；摺疊行軍床（美式）",
+    "story": "印地語 khāṭ 是一種用繩索編床面的輕便木床架。1600 年代，在印度的英國水手和士兵把這個字連同這件家具一起接收了。如今 cot 在英國是嬰兒床，在美國是摺疊行軍床。",
+    "stages": {
+      "sa|खट्वा (khaṭvā)": { "meaning": "臥榻、床架" },
+      "hi|खाट (khāṭ)": { "meaning": "繩編的輕便床架" },
+      "en|cot": { "meaning": "輕便床架" }
+    }
+  },
+  "curry": {
+    "gloss": "以辛香醬汁烹煮的肉類或蔬菜料理；咖哩",
+    "story": "坦米爾語 kaṟi 是配飯吃的辛香醬汁，大概是由葡萄牙商人傳出來的，他們寫作 caril。英國第一家咖哩館 Hindoostane Coffee House 1810 年在倫敦開幕。至於「curry favour」（拍馬屁）裡的 curry 完全是另一個字，來自古法語，講的是刷馬。",
+    "stages": {
+      "ta|கறி (kaṟi)": { "meaning": "配飯的醬汁或佐菜" }
+    }
+  },
+  "catamaran": {
+    "gloss": "有兩個平行船體的船；雙體船",
+    "story": "坦米爾語 kaṭṭumaram，「綁起來的木頭」：用原木紮成的筏子，印度 Coromandel Coast 的漁民至今仍在使用。這個名稱後來轉給了高速的雙體帆船。",
+    "stages": {
+      "ta|கட்டுமரம் (kaṭṭumaram)": { "meaning": "綁起來的木頭（kaṭṭu「綁」+ maram「樹、木」）" },
+      "en|catamaran": { "meaning": "原木筏" },
+      "en|catamaran#2": { "meaning": "雙體船" }
+    }
+  },
+  "ketchup": {
+    "gloss": "濃稠香甜的番茄醬",
+    "story": "大概來自福佬話 kê-tsiap，一種發酵魚露，英國商人在東南亞嘗到過（馬來語有 kicap）。英國廚子試著用蘑菇、核桃和牡蠣仿製；番茄口味的 ketchup 要到 1800 年代初才出現。",
+    "stages": {
+      "nan|膎汁 (kê-tsiap)": { "meaning": "醃魚的滷汁", "note": "可能的來源" },
+      "ms|kicap": { "meaning": "魚露或醬油" }
+    }
+  },
+  "tea": {
+    "gloss": "乾茶葉用滾水沖泡而成的熱飲；茶",
+    "story": "漢語的「茶」有兩種讀法：官話和粵語讀 chá，福佬話讀 tê。經陸路或透過葡屬澳門取得茶葉的地方，說法近似 chai 或 chá；由荷蘭船從福建供貨的地方，則說 tea、thé 或 Tee。英語起初唸成「tay」（Alexander Pope 拿它和 obey 押韻），Samuel Pepys 在 1660 年喝下生平第一「cup of tee (a China drink)」。",
+    "stages": {
+      "zh|茶": { "meaning": "茶", "note": "官話和粵語讀 chá，福佬話讀 tê" },
+      "en|tee, tea": { "meaning": "讀作「tay」" }
+    }
+  },
+  "kowtow": {
+    "gloss": "卑躬屈膝；磕頭討好",
+    "story": "叩頭（kòutóu）就是跪在皇帝面前以額觸地。1793 年，英國使節 Lord Macartney 拒絕向乾隆皇帝行此禮，改以單膝跪地致敬，這件事十分有名。英語把它變成了表示卑躬屈膝的動詞。",
+    "stages": {
+      "zh|叩頭 (kòutóu)": { "meaning": "以頭叩地" },
+      "en|kowtow": { "meaning": "叩頭之禮" },
+      "en|kowtow#2": { "meaning": "卑躬屈膝" }
+    }
+  },
+  "typhoon": {
+    "gloss": "西太平洋的熱帶氣旋；颱風",
+    "story": "兩個字被風吹到了一起。印度洋上的葡萄牙水手把大風暴叫 tufão，來自阿拉伯語 ṭūfān（或許源自希臘的旋風怪物 Typhōn）；在中國的英國商人則聽到粵語 daai fung（大風）。到 1770 年代，兩者已合而為一，成了 typhoon。",
+    "stages": {
+      "grc|Τυφῶν (Typhōn)": { "meaning": "風暴怪物；旋風", "note": "或許是阿拉伯語詞的來源" },
+      "ar|طوفان (ṭūfān)": { "meaning": "洪水、大水、風暴" },
+      "yue|大風 (daai6 fung1)": { "meaning": "大風", "note": "改變了英語詞形" }
+    }
+  },
+  "tycoon": {
+    "gloss": "財大勢大的商界人物；大亨",
+    "story": "taikun（大君）是 1850 年代外國人對日本幕府將軍的稱呼。Abraham Lincoln 的祕書們私下喜歡叫他「the Tycoon」；第一次世界大戰後，這個字就落在工商鉅子身上了。",
+    "stages": {
+      "ja|大君 (taikun)": { "meaning": "大君主" },
+      "en|tycoon": { "meaning": "日本的幕府將軍" },
+      "en|tycoon#2": { "meaning": "商業鉅子" }
+    }
+  },
+  "karaoke": {
+    "gloss": "跟著預錄伴奏唱歌；卡拉 OK",
+    "story": "kara（空）+ oke（ōkesutora 的簡稱）：「空的樂團」，有樂隊而沒有歌手。這個字繞了一大圈。orchestra 原是希臘劇場舞台前方的舞蹈場地，經由英語傳到日本，又在 1970 年代後期以 karaoke 的樣貌回來。",
+    "stages": {
+      "grc|ὀρχήστρα (orkhēstra)": { "meaning": "劇場的舞蹈場地" },
+      "ja|オーケストラ (ōkesutora)": { "meaning": "管弦樂團" },
+      "ja|カラオケ (karaoke)": { "meaning": "空的樂團" }
+    }
+  },
+  "emoji": {
+    "gloss": "用來表達想法或情緒的小型數位圖案；表情符號",
+    "story": "e（圖畫）+ moji（文字）。它和 emotion、emoticon 長得像，純屬巧合。1990 年代後期的日本手機讓它走紅，尤其是 Shigetaka Kurita 1999 年為 NTT Docomo 設計的那套 176 個圖案；2015 年，Oxford Dictionaries 把其中的 😂「Face with Tears of Joy」選為年度代表字。",
+    "stages": {
+      "ja|絵 (e) + 文字 (moji)": { "meaning": "圖畫 + 文字" }
+    }
+  },
+  "tsunami": {
+    "gloss": "地震或火山噴發引起的巨大海浪；海嘯",
+    "story": "tsu（港口）+ nami（波浪）：出海的漁民可能幾乎察覺不到湧浪，回家卻發現港口已成廢墟。Lafcadio Hearn 在 1897 年把這個字引介到英語。科學家寧可用它而不用 tidal wave，因為這跟潮汐毫無關係；2004 年的印度洋大災難則讓它通行全世界。",
+    "stages": {
+      "ja|津波 (tsunami)": { "meaning": "港口的波浪（tsu「港口」+ nami「波」）" }
+    }
+  },
+  "honcho": {
+    "gloss": "負責人；老大",
+    "story": "hanchō（班長）是美軍在占領下的日本和韓戰期間學來的。回到美國，就有了 head honcho（大頭頭）。聽起來像西班牙語，其實不是。",
+    "stages": {
+      "ja|班長 (hanchō)": { "meaning": "班長（han「班」+ chō「長」）" }
+    }
+  },
+  "kiosk": {
+    "gloss": "販售報紙或票券的小亭；公共觸控機台",
+    "story": "在波斯語和鄂圖曼土耳其語中，köşk 是宮苑裡雅致的敞亭。西歐人在自家公園仿建這種通風的建築；縮小之後，kiosk 變成了書報攤、售票亭，如今又變成觸控螢幕。",
+    "stages": {
+      "fa|کوشک (kušk)": { "meaning": "宮殿、亭閣" },
+      "ota|كوشك (köşk)": { "meaning": "花園涼亭" }
+    }
+  },
+  "yogurt": {
+    "gloss": "牛奶發酵製成、濃稠微酸的食品；優格",
+    "story": "土耳其語 yoğurt，來自一個表示「變稠、凝結」的動詞。1620 年代它就出現在英國旅人的記述中，卻當了三百年的異國食物，直到 1960、70 年代才塞滿西方超市的冰櫃。英語到現在拼法還沒喬好：yogurt、yoghurt、yoghourt。",
+    "stages": {
+      "ota|یوغورت (yoğurt)": { "meaning": "變稠凝結的奶" }
+    }
+  },
+  "tulip": {
+    "gloss": "花朵呈杯狀的春季花卉；鬱金香",
+    "story": "tulip 和 turban（頭巾）是同一個字：土耳其語 tülbend，來自波斯語 dulband。1550 年代，一位造訪鄂圖曼宮廷的歐洲人似乎把這種布和形狀相似的花搞混了（土耳其人管這花叫 lâle）。1637 年的荷蘭鬱金香狂熱，把一顆球根炒到抵得上一棟阿姆斯特丹豪宅。",
+    "stages": {
+      "fa|دلبند (dulband)": { "meaning": "頭巾" },
+      "ota|تولبند (tülbend)": { "meaning": "薄紗；頭巾" }
+    }
+  },
+  "amok": {
+    "gloss": "狂亂失控地（run amok）",
+    "story": "1500 年代到馬來亞的葡萄牙人描述，有些戰士陷入狂亂時見人就砍：馬來語叫 amuk。英語起初聽成「a muck」，彷彿跟污泥有什麼關係；Dryden 就寫過一個人「runs an Indian muck at all he meets」（逢人便瘋狂砍殺）。",
+    "stages": {
+      "ms|amuk": { "meaning": "狂亂攻擊" },
+      "pt|amouco": { "meaning": "狂暴的戰士" }
+    }
+  },
+  "orangutan": {
+    "gloss": "婆羅洲和蘇門答臘的紅毛大猿；紅毛猩猩",
+    "story": "馬來語 orang（人）+ hutan（森林）。歐洲博物學家在 1600 年代學到這個詞；英國解剖學家 Edward Tyson 1699 年發表了一份著名的「Orang-Outang」研究，研究對象其實是一隻年幼的黑猩猩。字尾多一個 g 的 orangutang，是歐洲人由來已久的筆誤，至今陰魂不散。",
+    "stages": {
+      "ms|orang hutan": { "meaning": "森林中的人" }
+    }
+  },
+  "boondocks": {
+    "gloss": "遠離城鎮的荒僻鄉野",
+    "story": "他加祿語 bundók 意為山。駐菲律賓的美軍拿它指崎嶇偏遠的窮鄉僻壤；boondocks 在第二次世界大戰期間傳開，boonies 則在越戰期間流行。",
+    "stages": {
+      "tl|bundók": { "meaning": "山" }
+    }
+  },
+  "yo-yo": {
+    "gloss": "沿著細繩旋轉下降又爬回來的線軸玩具；溜溜球",
+    "story": "大概來自菲律賓北部的伊洛卡諾語，這種旋轉玩具在當地很流行。菲律賓移民 Pedro Flores 1928 年在加州開始生產 yo-yo；Donald F. Duncan 買下他的公司，並把名稱註冊為商標，直到 1965 年法院判定它只是個普通名詞。",
+    "stages": {
+      "ilo|yóyo": { "note": "可能的來源" }
+    }
+  },
+  "chocolate": {
+    "gloss": "可可籽烘焙研磨製成的食品，通常加糖；巧克力",
+    "story": "Aztecs 喝的可可打得滿是泡沫、味道苦澀，還常加辣椒；西班牙殖民者替它加了糖。它確切的納瓦特爾語來源是個謎，因為最早的紀錄裡並沒有 chocolātl，它可能是個混成詞，不過詞尾大概是 ātl（水）。",
+    "stages": {
+      "nci|chocolātl": { "meaning": "可可飲料", "note": "不見於最早的納瓦特爾語紀錄；或許是混成詞" }
+    }
+  },
+  "tomato": {
+    "gloss": "當蔬菜食用、紅潤光亮的果實；番茄",
+    "story": "納瓦特爾語 tomatl 原指黏果酸漿（tomatillo）及其近親。英語借入西班牙語 tomate，後來把字尾改成 -o，大概是仿照 potato。許多歐洲人把這種植物當稀奇玩意栽種了很久，才敢端上餐桌。"
+  },
+  "avocado": {
+    "gloss": "梨形、果肉綠而綿密的熱帶水果；酪梨",
+    "story": "納瓦特爾語 āhuacatl 指這種果實，同時也指睪丸，想必是形狀的緣故。說西班牙語的人先把這個怪字變成 aguacate，再變成 avocado，而後者本來就是「律師」的意思。guacamole 則是 āhuacamōlli，酪梨醬。",
+    "stages": {
+      "nci|āhuacatl": { "meaning": "酪梨；亦指睪丸" },
+      "es|avocado": { "note": "改形成「律師」一詞的樣子" }
+    }
+  }
+}

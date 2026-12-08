@@ -11,6 +11,7 @@ import { langInfo } from '../word/langs';
 import { linkLang, lookupLangName } from './lang';
 import type { Recent } from './recent';
 import { ClockIcon, DiceIcon, GlobeIcon, ReturnIcon, RootIcon } from './icons';
+import { isZh, posLabel, tr } from '../i18n';
 
 export type Item =
   | { kind: 'word'; key: string; word: Word; hit?: WordHit }
@@ -29,21 +30,21 @@ export function buildGroups(q: string, recent: Recent[], opts: { compact?: boole
   if (!query) {
     const groups: Group[] = [];
     if (recent.length && !opts.compact) {
-      groups.push({ id: 'recent', label: 'Recent', action: 'clear-recent', items: recent.slice(0, 5).map((r) => ({ kind: 'recent', key: `recent:${r.kind}:${r.id}:${r.kind === 'live' ? (r.lang ?? '') : ''}`, recent: r })) });
+      groups.push({ id: 'recent', label: tr('Recent', '最近搜尋'), action: 'clear-recent', items: recent.slice(0, 5).map((r) => ({ kind: 'recent', key: `recent:${r.kind}:${r.id}:${r.kind === 'live' ? (r.lang ?? '') : ''}`, recent: r })) });
     }
     const featured = featuredWords().slice(0, opts.compact ? 4 : 6);
-    if (featured.length) groups.push({ id: 'featured', label: 'Featured words', items: featured.map((w) => ({ kind: 'word', key: `w:${w.id}`, word: w })) });
-    groups.push({ id: 'surprise', label: 'Feeling curious?', items: [{ kind: 'random', key: 'random' }] });
+    if (featured.length) groups.push({ id: 'featured', label: tr('Featured words', '精選字詞'), items: featured.map((w) => ({ kind: 'word', key: `w:${w.id}`, word: w })) });
+    groups.push({ id: 'surprise', label: tr('Feeling curious?', '好奇嗎？'), items: [{ kind: 'random', key: 'random' }] });
     return groups;
   }
   const live: Item = { kind: 'live', key: `live:${lang}`, q: query, lang };
   if (lang !== 'auto' && lang !== 'en') return [{ id: 'live', label: lookupLangName(lang), items: [live] }];
   const r = search(query, opts.compact ? { words: 5, roots: 1, langs: 1 } : { words: 12, roots: 4, langs: 4 });
   const groups: Group[] = [];
-  if (r.words.length) groups.push({ id: 'words', label: 'Words', items: r.words.map((h) => ({ kind: 'word', key: `w:${h.word.id}`, word: h.word, hit: h })) });
-  if (r.roots.length) groups.push({ id: 'roots', label: 'Roots', items: r.roots.map((h) => ({ kind: 'root', key: `r:${h.root.id}`, root: h.root, count: h.count, score: h.score })) });
-  if (r.langs.length) groups.push({ id: 'langs', label: 'Languages', items: r.langs.map((h) => ({ kind: 'lang', key: `l:${h.lang.id}`, lang: h.lang, count: h.count, score: h.score })) });
-  groups.push({ id: 'live', label: groups.length ? 'Beyond the collection' : 'Not in the collection yet', items: [live] });
+  if (r.words.length) groups.push({ id: 'words', label: tr('Words', '字詞'), items: r.words.map((h) => ({ kind: 'word', key: `w:${h.word.id}`, word: h.word, hit: h })) });
+  if (r.roots.length) groups.push({ id: 'roots', label: tr('Roots', '字根'), items: r.roots.map((h) => ({ kind: 'root', key: `r:${h.root.id}`, root: h.root, count: h.count, score: h.score })) });
+  if (r.langs.length) groups.push({ id: 'langs', label: tr('Languages', '語言'), items: r.langs.map((h) => ({ kind: 'lang', key: `l:${h.lang.id}`, lang: h.lang, count: h.count, score: h.score })) });
+  groups.push({ id: 'live', label: groups.length ? tr('Beyond the collection', '館藏之外') : tr('Not in the collection yet', '館藏尚未收錄'), items: [live] });
   return groups;
 }
 
@@ -110,22 +111,27 @@ export function activate(item: Item): boolean {
 export function itemLabel(item: Item): string {
   switch (item.kind) {
     case 'word': return `${item.word.word}: ${item.word.gloss ?? ''}`;
-    case 'root': return `Root ${item.root.form}, ${item.root.meaning}`;
-    case 'lang': return `Language: ${item.lang.name}`;
+    case 'root': return tr(`Root ${item.root.form}, ${item.root.meaning}`, `字根 ${item.root.form}，${item.root.meaning}`);
+    case 'lang': return tr(`Language: ${item.lang.name}`, `語言：${item.lang.name}`);
     case 'live': return liveTitle(item);
-    case 'random': return 'Random word';
-    case 'recent': return `Recent: ${item.recent.label}`;
+    case 'random': return tr('Random word', '隨機一字');
+    case 'recent': return tr(`Recent: ${recentLabel(item.recent)}`, `最近搜尋：${recentLabel(item.recent)}`);
   }
 }
 
 function liveTitle(item: Extract<Item, { kind: 'live' }>): string {
-  return item.lang === 'auto' ? `Look up “${item.q}” live on Wiktionary` : `Look up “${item.q}” in ${lookupLangName(item.lang)}`;
+  return item.lang === 'auto'
+    ? tr(`Look up “${item.q}” live on Wiktionary`, `到 Wiktionary 即時查詢「${item.q}」`)
+    : tr(`Look up “${item.q}” in ${lookupLangName(item.lang)}`, `查詢${lookupLangName(item.lang)}的「${item.q}」`);
 }
 
+/** Saved language names are in whatever UI language was on at the time, so name them afresh. */
+const recentLabel = (r: Recent) => (r.kind === 'lang' ? langName(r.id) : r.label);
+
 function liveSub(lang: string): string {
-  if (lang === 'auto') return 'English first, otherwise any language Wiktionary knows';
-  if (lang === 'en') return 'Fetches its etymology from Wiktionary & Datamuse';
-  return `Fetches the ${lookupLangName(lang)} etymology from Wiktionary`;
+  if (lang === 'auto') return tr('English first, otherwise any language Wiktionary knows', '英語優先，否則查 Wiktionary 收錄的任何語言');
+  if (lang === 'en') return tr('Fetches its etymology from Wiktionary & Datamuse', '從 Wiktionary 與 Datamuse 取得字源');
+  return tr(`Fetches the ${lookupLangName(lang)} etymology from Wiktionary`, `從 Wiktionary 取得${lookupLangName(lang)}字源`);
 }
 
 function Marked({ text, q }: { text: string; q: string }) {
@@ -139,6 +145,8 @@ function Marked({ text, q }: { text: string; q: string }) {
   );
 }
 
+const wordCount = (n: number) => tr(`${n} word${n === 1 ? '' : 's'}`, `${n} 個字`);
+
 const yearOf = (w: Word) => (typeof w.first === 'number' ? formatYear(w.first, w.first < 1100) : '');
 
 function wordSub(item: Extract<Item, { kind: 'word' }>) {
@@ -146,13 +154,13 @@ function wordSub(item: Extract<Item, { kind: 'word' }>) {
   if (h && h.field === 'form' && h.via) {
     return (
       <>
-        <span className="sx-via">from</span> <span className="old sx-old">{h.via}</span>
+        <span className="sx-via">{tr('from', '源自')}</span> <span className="old sx-old">{h.via}</span>
         {h.viaLang && <span className="sx-via"> · {langName(h.viaLang)}</span>}
       </>
     );
   }
   if (h && h.field === 'root' && h.via) {
-    return (<><span className="sx-via">root</span> <span className="old sx-old">{h.via}</span> <span className="sx-via">·</span> {item.word.gloss}</>);
+    return (<><span className="sx-via">{tr('root', '字根')}</span> <span className="old sx-old">{h.via}</span> <span className="sx-via">·</span> {item.word.gloss}</>);
   }
   return item.word.gloss;
 }
@@ -168,7 +176,7 @@ export const ItemRow = memo(function ItemRow({ item, q, active }: { item: Item; 
           <span className="sx-main">
             <span className="sx-title">
               <span className={`sx-word${lost ? ' is-lost' : ''}`}><Marked text={w.word} q={!item.hit || item.hit.field === 'word' ? q : ''} /></span>
-              {w.pos && <span className="sx-pos">{w.pos}</span>}
+              {w.pos && <span className="sx-pos">{posLabel(w.pos)}</span>}
             </span>
             <span className="sx-sub">{wordSub(item)}</span>
           </span>
@@ -185,9 +193,9 @@ export const ItemRow = memo(function ItemRow({ item, q, active }: { item: Item; 
           <span className="sx-icon" style={{ '--c': langColor(item.root.lang) } as React.CSSProperties}><RootIcon size={16} /></span>
           <span className="sx-main">
             <span className="sx-title"><span className="sx-word old">{item.root.form}</span></span>
-            <span className="sx-sub">“{item.root.meaning}” · {langName(item.root.lang)}</span>
+            <span className="sx-sub">{tr('“', '「')}{item.root.meaning}{tr('”', '」')} · {langName(item.root.lang)}</span>
           </span>
-          <span className="sx-meta"><span>Root</span>{item.count > 0 && <span className="sx-year">{item.count} word{item.count === 1 ? '' : 's'}</span>}</span>
+          <span className="sx-meta"><span>{tr('Root', '字根')}</span>{item.count > 0 && <span className="sx-year">{wordCount(item.count)}</span>}</span>
         </>
       );
     case 'lang':
@@ -196,9 +204,9 @@ export const ItemRow = memo(function ItemRow({ item, q, active }: { item: Item; 
           <span className="dot sx-dot" style={{ '--c': langColor(item.lang.id) } as React.CSSProperties} />
           <span className="sx-main">
             <span className="sx-title"><span className="sx-word"><Marked text={item.lang.name} q={q} /></span></span>
-            <span className="sx-sub">{STREAM[item.lang.stream]?.label ?? ''}{item.lang.start !== undefined ? ` · from ${formatYear(item.lang.start, true)}` : ''}</span>
+            <span className="sx-sub">{STREAM[item.lang.stream]?.label ?? ''}{item.lang.start !== undefined ? tr(` · from ${formatYear(item.lang.start, true)}`, ` · ${formatYear(item.lang.start, true)} 年起`) : ''}</span>
           </span>
-          <span className="sx-meta"><span>Language</span>{item.count > 0 && <span className="sx-year">{item.count} word{item.count === 1 ? '' : 's'}</span>}</span>
+          <span className="sx-meta"><span>{tr('Language', '語言')}</span>{item.count > 0 && <span className="sx-year">{wordCount(item.count)}</span>}</span>
         </>
       );
     case 'live':
@@ -208,7 +216,11 @@ export const ItemRow = memo(function ItemRow({ item, q, active }: { item: Item; 
           <span className="sx-main">
             <span className="sx-title">
               <span className="sx-plain">
-                Look up <strong>“{item.q}”</strong> {item.lang === 'auto' ? 'live on Wiktionary' : <>in {lookupLangName(item.lang)}</>}
+                {isZh ? (
+                  <>{item.lang === 'auto' ? '到 Wiktionary 即時查詢' : `查詢${lookupLangName(item.lang)}的`}<strong>「{item.q}」</strong></>
+                ) : (
+                  <>Look up <strong>“{item.q}”</strong> {item.lang === 'auto' ? 'live on Wiktionary' : <>in {lookupLangName(item.lang)}</>}</>
+                )}
               </span>
             </span>
             <span className="sx-sub">{liveSub(item.lang)}</span>
@@ -221,8 +233,8 @@ export const ItemRow = memo(function ItemRow({ item, q, active }: { item: Item; 
         <>
           <span className="sx-icon sx-icon--dice"><DiceIcon size={16} /></span>
           <span className="sx-main">
-            <span className="sx-title"><span className="sx-plain">Random word</span></span>
-            <span className="sx-sub">One of {data.words.length.toLocaleString('en-US')} curated journeys</span>
+            <span className="sx-title"><span className="sx-plain">{tr('Random word', '隨機一字')}</span></span>
+            <span className="sx-sub">{tr(`One of ${data.words.length.toLocaleString('en-US')} curated journeys`, `${data.words.length.toLocaleString('en-US')} 段精選演變歷程之一`)}</span>
           </span>
           <span className="sx-meta sx-meta--icon">{active ? <ReturnIcon size={15} /> : null}</span>
         </>
@@ -233,9 +245,9 @@ export const ItemRow = memo(function ItemRow({ item, q, active }: { item: Item; 
         <>
           <span className="sx-icon"><ClockIcon size={16} /></span>
           <span className="sx-main">
-            <span className="sx-title"><span className={`sx-word${r.kind === 'root' ? ' old' : ''}`}>{r.label}</span></span>
+            <span className="sx-title"><span className={`sx-word${r.kind === 'root' ? ' old' : ''}`}>{recentLabel(r)}</span></span>
           </span>
-          <span className="sx-meta"><span>{r.kind === 'live' ? (r.lang && r.lang !== 'en' ? `${langInfo(r.lang).name} · live` : 'Live lookup') : r.kind === 'lang' ? 'Language' : r.kind === 'root' ? 'Root' : 'Word'}</span></span>
+          <span className="sx-meta"><span>{r.kind === 'live' ? (r.lang && r.lang !== 'en' ? tr(`${langInfo(r.lang).name} · live`, `${langInfo(r.lang).name} · 即時`) : tr('Live lookup', '即時查詢')) : r.kind === 'lang' ? tr('Language', '語言') : r.kind === 'root' ? tr('Root', '字根') : tr('Word', '字詞')}</span></span>
         </>
       );
     }

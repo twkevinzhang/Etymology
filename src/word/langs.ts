@@ -1,6 +1,8 @@
 import { data } from '../data';
 import type { StreamId } from '../data';
 import { STREAM } from '../lib/streams';
+import { isZh } from '../i18n';
+import { ZH_LANG } from '../i18n/langNames';
 
 /**
  * Language lookups for the word sheet. Curated data (data.lang) always wins; a small built-in
@@ -182,15 +184,16 @@ export function langInfo(code: string): LangInfo {
   const l = data.lang.get(id);
   const x = EXTRA[id];
   const stream: StreamId = l?.stream ?? x?.stream ?? (id.endsWith('-pro') ? 'ancient' : 'world');
+  const english = l?.nameEn ?? l?.name ?? x?.name ?? id;
   const info: LangInfo = {
     id,
-    name: l?.name ?? x?.name ?? id,
+    name: l?.name ?? (isZh ? ZH_LANG[id] : undefined) ?? x?.name ?? id,
     stream: STREAM_IDS.has(stream) ? stream : 'world',
     color: STREAM[STREAM_IDS.has(stream) ? stream : 'world'].color,
     region: l?.region ?? x?.region,
     start: l?.start,
     end: l?.end,
-    proto: id.endsWith('-pro') || /^Proto-/.test(l?.name ?? x?.name ?? ''),
+    proto: id.endsWith('-pro') || /^Proto-/.test(english),
   };
   cache.set(code, info);
   return info;
@@ -204,8 +207,9 @@ export function isKnownLang(code: string): boolean {
 
 // ── live lookups in other languages ─────────────────────────────────────────────
 
-/** Languages offered by the search's language picker. `name` is the Wiktionary section heading. */
-export const LOOKUP_LANGS: { code: string; name: string }[] = [
+/** Languages offered by the search's language picker. `name` is the Wiktionary section heading,
+ *  `label` is what the reader sees. */
+export const LOOKUP_LANGS: { code: string; name: string; label: string }[] = [
   ['af', 'Afrikaans'], ['grc', 'Ancient Greek'], ['ar', 'Arabic'], ['bn', 'Bengali'], ['ca', 'Catalan'], ['zh', 'Chinese'],
   ['cs', 'Czech'], ['da', 'Danish'], ['nl', 'Dutch'], ['en', 'English'], ['eo', 'Esperanto'], ['fi', 'Finnish'], ['fr', 'French'],
   ['de', 'German'], ['el', 'Greek'], ['he', 'Hebrew'], ['hi', 'Hindi'], ['hu', 'Hungarian'], ['is', 'Icelandic'], ['id', 'Indonesian'],
@@ -214,11 +218,13 @@ export const LOOKUP_LANGS: { code: string; name: string }[] = [
   ['pt', 'Portuguese'], ['ro', 'Romanian'], ['ru', 'Russian'], ['sa', 'Sanskrit'], ['gd', 'Scottish Gaelic'], ['es', 'Spanish'],
   ['sw', 'Swahili'], ['sv', 'Swedish'], ['tl', 'Tagalog'], ['ta', 'Tamil'], ['th', 'Thai'], ['tr', 'Turkish'], ['uk', 'Ukrainian'],
   ['ur', 'Urdu'], ['vi', 'Vietnamese'], ['cy', 'Welsh'], ['yi', 'Yiddish'],
-].map(([code, name]) => ({ code, name }));
+].map(([code, name]) => ({ code, name, label: (isZh ? data.lang.get(code)?.name ?? ZH_LANG[code] : undefined) ?? name }));
 
 /** The Wiktionary section heading for a language code ("de" → "German"). */
 export function headingFor(code: string): string {
-  return LOOKUP_LANGS.find((l) => l.code === code)?.name ?? langInfo(code).name;
+  const id = normLang(code);
+  const curated = data.lang.get(id);
+  return LOOKUP_LANGS.find((l) => l.code === code)?.name ?? curated?.nameEn ?? curated?.name ?? EXTRA[id]?.name ?? id;
 }
 
 let byHeading: Map<string, string> | null = null;
@@ -227,7 +233,7 @@ export function codeForHeading(heading: string): string | undefined {
   if (!byHeading) {
     byHeading = new Map();
     for (const [id, x] of Object.entries(EXTRA)) byHeading.set(x.name, id);
-    for (const l of data.languages) byHeading.set(l.name, l.id);
+    for (const l of data.languages) byHeading.set(l.nameEn ?? l.name, l.id);
     for (const l of LOOKUP_LANGS) byHeading.set(l.name, l.code);
   }
   return byHeading.get(heading);

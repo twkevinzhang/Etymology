@@ -1,6 +1,8 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, animate, motion, useInView, useMotionValue, useTransform } from 'framer-motion';
 import { data } from '../../data';
+import { isZh, tr } from '../../i18n';
+import { STREAM } from '../../lib/streams';
 import { countRows, shareRows } from './model';
 import { useWidth } from './hooks';
 
@@ -67,15 +69,15 @@ export default function Pour({ reduced }: { reduced: boolean }) {
     <div className="lg-pour" ref={view}>
       <div className="lg-pour__bar">
         <div>
-          <h3 className="lg-h3">Where the words came from</h3>
-          <p className="lg-cap">{m === 'share' ? 'Share of the dictionary that ultimately comes from each source.' : `The ${total} words in Etymon, by the language English took each one from.`}</p>
+          <h3 className="lg-h3">{tr('Where the words came from', '詞彙從哪裡來')}</h3>
+          <p className="lg-cap">{m === 'share' ? tr('Share of the dictionary that ultimately comes from each source.', '詞典詞彙追本溯源，各個來源所占的比例。') : tr(`The ${total} words in Etymon, by the language English took each one from.`, `Etymon 收錄的 ${total} 個詞，依英語直接取自哪種語言劃分。`)}</p>
         </div>
         {hasShare && (
-          <div className="lg-seg" role="group" aria-label="Measure">
+          <div className="lg-seg" role="group" aria-label={tr('Measure', '計算方式')}>
             {(['share', 'count'] as const).map((k) => (
               <button key={k} type="button" className={`lg-seg__b${m === k ? ' is-on' : ''}`} aria-pressed={m === k} onClick={() => setMode(k)}>
                 {m === k && <motion.span layoutId={`${uid}-seg`} className="lg-seg__pill" transition={reduced ? { duration: 0 } : { type: 'spring', stiffness: 500, damping: 38 }} />}
-                <span className="lg-seg__t">{k === 'share' ? 'Dictionary (approx.)' : 'Words in Etymon'}</span>
+                <span className="lg-seg__t">{k === 'share' ? tr('Dictionary (approx.)', '詞典（約略）') : tr('Words in Etymon', 'Etymon 收詞')}</span>
               </button>
             ))}
           </div>
@@ -85,7 +87,7 @@ export default function Pour({ reduced }: { reduced: boolean }) {
       <div className={`lg-pour__fig${hover ? ' is-hovering' : ''}`} ref={box} style={{ height: W ? G.H : 360 }} onMouseLeave={() => setHover(null)}>
         {W > 0 && (
           <>
-            <svg width={W} height={G.H} className="lg-pour__svg" role="img" aria-label={rows.map((r) => `${r.label} ${Math.round(r.value)}%`).join(', ')}>
+            <svg width={W} height={G.H} className="lg-pour__svg" role="img" aria-label={rows.map((r) => `${r.label} ${Math.round(r.value)}%`).join(tr(', ', '、'))}>
               <defs>
                 {G.placed.map((p) => (
                   <linearGradient key={p.r.id} id={`${uid}-g-${p.r.id}`} gradientUnits="userSpaceOnUse" x1={G.x0} x2={G.x2} y1={0} y2={0}>
@@ -146,7 +148,7 @@ export default function Pour({ reduced }: { reduced: boolean }) {
                         {p.r.label}
                         {m === 'count' && p.r.count !== undefined && <span className="lg-row__n mono">{p.r.count}</span>}
                       </span>
-                      {p.r.sub && p.r.sub !== p.r.label && <span className="lg-row__sub">{p.r.sub}</span>}
+                      {p.r.sub && p.r.sub !== p.r.label && !(isZh && p.r.id !== 'other' && p.r.sub === STREAM[p.r.id].label) && <span className="lg-row__sub">{p.r.sub}</span>}
                     </span>
                   </motion.div>
                 ))}
@@ -160,8 +162,8 @@ export default function Pour({ reduced }: { reduced: boolean }) {
               animate={seen ? { opacity: 1, x: 0 } : { opacity: 0, x: -12 }}
               transition={{ delay: reduced ? 0 : 1.6, duration: reduced ? 0 : 0.8, ease: EASE }}
             >
-              <span className="lg-pour__en">English</span>
-              <span className="lg-pour__en-sub mono">{m === 'share' ? 'the whole dictionary' : `${total} words`}</span>
+              <span className="lg-pour__en">{tr('English', '英語')}</span>
+              <span className="lg-pour__en-sub mono">{m === 'share' ? tr('the whole dictionary', '整部詞典') : tr(`${total} words`, `${total} 個詞`)}</span>
             </motion.div>
           </>
         )}
@@ -169,9 +171,17 @@ export default function Pour({ reduced }: { reduced: boolean }) {
 
       <p className="lg-note">
         {m === 'share' ? (
-          <>
-            <b>Approximate.</b> After Finkenstaedt &amp; Wolff’s survey of the ~80,000 words in the <i>Shorter Oxford Dictionary</i> (1973), as summarised by Williams (1975); “everything else” covers other languages, words from names and words of unknown origin. Count every word you actually say, though, and the balance flips: nearly all of the hundred commonest English words are Germanic.
-          </>
+          isZh ? (
+            <>
+              <b>約略數字。</b>根據 Finkenstaedt &amp; Wolff 對 <i>Shorter Oxford Dictionary</i>（1973）約 80,000 詞所做的調查，採 Williams（1975）的摘要；「其他」包括其他語言、源自專名的詞和來源不明的詞。不過，若把你實際說出口的每個詞都算進去，局面就倒過來了：英語最常用的一百個詞，幾乎全是日耳曼詞。
+            </>
+          ) : (
+            <>
+              <b>Approximate.</b> After Finkenstaedt &amp; Wolff’s survey of the ~80,000 words in the <i>Shorter Oxford Dictionary</i> (1973), as summarised by Williams (1975); “everything else” covers other languages, words from names and words of unknown origin. Count every word you actually say, though, and the balance flips: nearly all of the hundred commonest English words are Germanic.
+            </>
+          )
+        ) : isZh ? (
+          <>依每個詞直接來源所屬的支流分組：<i>beef</i> 雖然源頭在拉丁文，仍算作法語詞。「自造」詞則是在英語內部造出來的。</>
         ) : (
           <>Grouped by the stream of each word’s immediate source: <i>beef</i> counts as French, even though it began in Latin. “Coined” words were made inside English.</>
         )}

@@ -6,6 +6,7 @@ import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { SheetWord } from './model';
 import { langInfo } from './langs';
+import { isZh, tr } from '../i18n';
 
 type Land = GeoPermissibleObjects;
 let landCache: Land | null = null;
@@ -150,7 +151,9 @@ function MapInner({ stops }: { stops: Stop[] }) {
     return stops.map((s, i) => {
       const [x, y] = geo.P[i];
       const text = s.langs.length > 2 ? `${s.langs[0]} → ${s.langs[s.langs.length - 1]}` : s.langs.join(' → ');
-      const tw = text.length * 6.6 + 8;
+      // Chinese characters are about a full em wide.
+      const wide = text.match(/[\u3000-\u9fff\uff00-\uffef]/g)?.length ?? 0;
+      const tw = (text.length - wide) * 6.6 + wide * 12.5 + 8;
       let anchor: 'start' | 'end' = x + 14 + tw > w - 8 ? 'end' : 'start';
       let lx = anchor === 'start' ? x + 14 : x - 14;
       let ly = y + 4;
@@ -248,23 +251,29 @@ function MapInner({ stops }: { stops: Stop[] }) {
   return (
     <section className="ws-sec ws-map-sec" aria-labelledby={`${gid}-t`}>
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">The map</p>
+        <p className="ws-sec__eyebrow">{tr('The map', '地圖')}</p>
         <h2 className="ws-sec__title" id={`${gid}-t`}>
           {km >= 200 ? (
-            <>
-              A <em>{km.toLocaleString('en-US')} km</em> journey
-            </>
+            isZh ? (
+              <><em>{km.toLocaleString('en-US')} 公里</em>的旅程</>
+            ) : (
+              <>
+                A <em>{km.toLocaleString('en-US')} km</em> journey
+              </>
+            )
+          ) : isZh ? (
+            <>離<em>家</em>不遠</>
           ) : (
             <>Close to <em>home</em></>
           )}
         </h2>
         <p className="ws-sec__lede">
-          From {first} to {last}, following where each language was spoken.
+          {tr(`From ${first} to ${last}, following where each language was spoken.`, `從${first}到${last}，循著各語言的通行地一路走來。`)}
         </p>
       </div>
       <div ref={wrap} className="ws-map" style={{ height: h }}>
         {geo && (
-          <svg width={w} height={h} role="img" aria-label={`Map of the word's route: ${stops.map((s) => s.langs.join(', ')).join(' → ')}`}>
+          <svg width={w} height={h} role="img" aria-label={`${tr("Map of the word's route: ", '這個字的路線圖：')}${stops.map((s) => s.langs.join(tr(', ', '、'))).join(' → ')}`}>
             <defs>
               {geo.arcs.map((a, i) => (
                 <linearGradient key={i} id={`${gid}-g${i}`} gradientUnits="userSpaceOnUse" x1={a.a[0]} y1={a.a[1]} x2={a.b[0]} y2={a.b[1]}>

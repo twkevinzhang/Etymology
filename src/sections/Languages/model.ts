@@ -1,5 +1,6 @@
 import type { Language, StreamId, Word } from '../../data';
 import { data, langName } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { STREAM, STREAMS } from '../../lib/streams';
 
 const ORDER = new Map(STREAMS.map((s, i) => [s.id, i] as [StreamId, number]));
@@ -34,12 +35,12 @@ export function shareRows(): PourRow[] {
     id,
     label: STREAM[id].short,
     value: e.v,
-    sub: e.langs.sort((a, b) => (b.share ?? 0) - (a.share ?? 0)).map((l) => l.name).join(', '),
+    sub: e.langs.sort((a, b) => (b.share ?? 0) - (a.share ?? 0)).map((l) => l.name).join(tr(', ', '、')),
     color: STREAM[id].color,
   }));
   rows.sort((a, b) => b.value - a.value || streamOrder(a.id as StreamId) - streamOrder(b.id as StreamId));
   const total = rows.reduce((s, r) => s + r.value, 0);
-  if (total < 99.5) rows.push({ id: 'other', label: 'Everything else', value: 100 - total, sub: 'names, unknown & the rest', color: OTHER_COLOR });
+  if (total < 99.5) rows.push({ id: 'other', label: tr('Everything else', '其他'), value: 100 - total, sub: tr('names, unknown & the rest', '專名、來源不明及其他'), color: OTHER_COLOR });
   if (total > 100) rows.forEach((r) => (r.value = (r.value / total) * 100));
   return rows;
 }
@@ -93,15 +94,15 @@ export function relationText(id: string): string {
   const name = langName(id);
   switch (r.kind) {
     case 'self':
-      return 'The destination. Every line on this page ends here.';
+      return tr('The destination. Every line on this page ends here.', '終點站。本頁的每一條線，最後都通到這裡。');
     case 'ancestor':
-      return r.gens === 1 ? `${name} is the direct parent of Modern English.` : `A direct ancestor of English, ${r.gens} generations back.`;
+      return r.gens === 1 ? tr(`${name} is the direct parent of Modern English.`, `${name}是現代英語的直接母語。`) : tr(`A direct ancestor of English, ${r.gens} generations back.`, `英語的直系祖先，往上數 ${r.gens} 代。`);
     case 'descendant':
-      return `A descendant of English.`;
+      return tr('A descendant of English.', '英語的後代。');
     case 'cousin':
-      return `A cousin of English: both descend from ${langName(r.via)}.`;
+      return tr(`A cousin of English: both descend from ${langName(r.via)}.`, `英語的表親：兩者同出於${langName(r.via)}。`);
     default:
-      return `No shared ancestor with English in our data — a pure lender.`;
+      return tr('No shared ancestor with English in our data — a pure lender.', '在本站資料裡，它和英語沒有共同祖先——純粹是借詞給英語。');
   }
 }
 
@@ -133,13 +134,19 @@ export function byCentury(ws: Word[]): [string, Word[]][] {
   }
   return [...m.entries()]
     .sort((a, b) => a[0] - b[0])
-    .map(([c, list]) => [c === 99999 ? 'Undated' : c < 0 ? `${Math.abs(c)}s BCE` : `${c}s`, list.sort((a, b) => (a.first ?? 0) - (b.first ?? 0) || a.word.localeCompare(b.word))]);
+    .map(([c, list]) => [c === 99999 ? tr('Undated', '年代不詳') : centuryLabel(c), list.sort((a, b) => (a.first ?? 0) - (b.first ?? 0) || a.word.localeCompare(b.word))]);
+}
+
+/** "1300s" / "14 世紀", from the first year of the hundred. */
+function centuryLabel(c: number): string {
+  if (isZh) return c < 0 ? `西元前 ${-c / 100} 世紀` : `${c / 100 + 1} 世紀`;
+  return c < 0 ? `${Math.abs(c)}s BCE` : `${c}s`;
 }
 
 /** "c. 700 BCE – 600", "1500 – today". */
 export function period(l: Language, fmt: (y: number, approx?: boolean) => string): string | undefined {
   if (typeof l.start !== 'number') return undefined;
   const s = fmt(l.start, l.start < 1500);
-  const e = typeof l.end === 'number' ? fmt(l.end) : 'today';
+  const e = typeof l.end === 'number' ? fmt(l.end) : tr('today', '今');
   return `${s} – ${e}`;
 }

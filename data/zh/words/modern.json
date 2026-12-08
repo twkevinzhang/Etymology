@@ -1,0 +1,671 @@
+{
+  "bedroom": {
+    "gloss": "臥室",
+    "story": "最早見於 A Midsummer Night's Dream，Lysander 向 Hermia 央求：「Then by your side no bed-room me deny」（那就別不讓我睡在你身旁）。他指的是床上的空位，不是房間；不出一代人的時間，這個字就指房間本身了。",
+    "stages": {
+      "ang|bedd + rūm": {
+        "meaning": "床 + 空間"
+      },
+      "en|bed-room": {
+        "meaning": "床上的空位"
+      },
+      "en|bedroom": {
+        "meaning": "睡覺的房間"
+      }
+    }
+  },
+  "swagger": {
+    "gloss": "大搖大擺、趾高氣揚",
+    "story": "最早見於 A Midsummer Night's Dream，Puck 窺見那群業餘演員時說：「What hempen home-spuns have we swaggering here?」（哪來的粗布土包子在這兒大搖大擺？）它出自 swag（搖晃、踉蹌）。今天你可以有 swagger，也可以只說 swag（氣場）。",
+    "stages": {
+      "en|swag": {
+        "meaning": "搖晃、踉蹌"
+      }
+    }
+  },
+  "eyeball": {
+    "gloss": "眼球",
+    "story": "Shakespeare 是目前所知第一個使用它的作家：A Midsummer Night's Dream 裡，Oberon 的魔法會讓 Lysander 的「eyeballs roll with wonted sight」（眼珠轉動，恢復往常的視力）；The Tempest 裡，Prospero 讓 Ariel「invisible to every eyeball else」（除他之外誰的眼睛都看不見）。",
+    "stages": {
+      "ang|ēage": {
+        "meaning": "眼睛"
+      }
+    }
+  },
+  "lonely": {
+    "gloss": "孤單寂寞的；孤獨的",
+    "story": "踏上流亡之路的 Coriolanus 自比為「a lonely dragon」（一條孤龍），這是此字最早的紀錄。它是把 alone（原為「all one」）削掉第一個字母，再加上 -ly。",
+    "stages": {
+      "enm|al one": {
+        "meaning": "完全獨一個、獨自"
+      }
+    }
+  },
+  "gloomy": {
+    "gloss": "陰暗的；鬱悶絕望的",
+    "story": "最早見於 Shakespeare 的 Titus Andronicus，劇中提起一樁發生在「the ruthless, vast, and gloomy woods」（無情、遼闊而幽暗的森林）裡的罪行。它由 gloom 衍生而來，而 gloom 起初是動詞，意為皺眉、板著臉。",
+    "stages": {
+      "enm|gloumen": {
+        "meaning": "板著臉、皺眉"
+      },
+      "en|gloomy": {
+        "meaning": "陰暗的、幽暗的"
+      }
+    }
+  },
+  "assassination": {
+    "gloss": "暗殺（通常出於政治動機刺殺要人）",
+    "story": "Macbeth 的台詞「If th' assassination / Could trammel up the consequence」（倘若這場行刺能一網兜住所有後果）是目前所知最早的用例之一。assassin 經義大利語和中世紀拉丁文上溯到阿拉伯語裡罵中世紀 Nizari 教派的話「吸大麻的人」；這個教派以刺殺敵方首領而令人聞風喪膽。",
+    "stages": {
+      "ar|حشاشين (ḥaššāšīn)": {
+        "meaning": "吸大麻的人（罵人話）"
+      },
+      "it|assassino": {
+        "meaning": "兇手"
+      }
+    }
+  },
+  "bedazzled": {
+    "gloss": "目眩的；被光亮或華美震懾的",
+    "story": "The Taming of the Shrew 裡，Kate 順著 Petruchio 的意，向一位老人道歉，說自己「mistaking eyes, / That have been so bedazzled with the sun」（這雙認錯人的眼睛，是讓太陽晃花了）。這是目前所知第一個 bedazzle：dazzle 加上表示加強的 be-。"
+  },
+  "fashionable": {
+    "gloss": "流行的、時髦的",
+    "story": "最早見於 Troilus and Cressida，Ulysses 告誡道：「time is like a fashionable host / That slightly shakes his parting guest by the hand」（時間就像趕時髦的主人，對臨別的客人只淡淡握一下手）。fashion 本身可追溯到拉丁文 factiō（製作）。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "安放、放置、做"
+      },
+      "la|factiō": {
+        "meaning": "製作"
+      },
+      "fro|façon": {
+        "meaning": "形狀、樣式"
+      }
+    }
+  },
+  "puke": {
+    "gloss": "嘔吐",
+    "story": "As You Like It 裡 Jaques 那段「人生七階段」獨白，開頭就是「the infant, / Mewling and puking in the nurse's arms」（嬰兒，在奶媽懷裡嗚咽吐奶），這是 puke 目前所知的首次亮相。它的來歷不明，可能只是在模仿嘔吐聲。"
+  },
+  "serendipity": {
+    "gloss": "意外撞見好事的本領、機緣巧合的發現",
+    "story": "Horace Walpole 在 1754 年的一封信裡造了這個字，靈感來自波斯童話 The Three Princes of Serendip（Serendip 是 Sri Lanka 的舊稱），故事主角們「總是靠著偶然和機智，發現自己原本沒在找的東西」。它一直很冷僻，直到二十世紀的科學家把它收為己用。",
+    "stages": {
+      "fa|سرندیپ (Sarandīp)": {
+        "meaning": "Sri Lanka"
+      },
+      "en|Serendip": {
+        "meaning": "如 The Three Princes of Serendip 中所用"
+      }
+    }
+  },
+  "nerd": {
+    "gloss": "醉心於學問或技術的人、書呆子；舊指乏味而不善交際的人",
+    "story": "目前所知第一個 nerd，是 Dr. Seuss 的 If I Ran the Zoo（1950 年）裡一隻看起來氣呼呼的小怪物。一年後 Newsweek 報導，在 Detroit，從前會被叫作 drip 或 square（無趣的人）的傢伙，如今叫「a nerd」。這句俚語是否源自 Seuss，沒人知道；但到了 1980 年代，這些 nerd 已經在掌管 Silicon Valley 了。",
+    "stages": {
+      "en|nerd": {
+        "meaning": "Dr. Seuss 的 If I Ran the Zoo 裡的一種生物"
+      },
+      "en|nerd#2": {
+        "meaning": "老古板、無趣的人"
+      },
+      "en|nerd#3": {
+        "meaning": "科技迷"
+      }
+    }
+  },
+  "chortle": {
+    "gloss": "帶著氣音、得意地咯咯笑",
+    "story": "出自 Lewis Carroll 的 Through the Looking-Glass（1871 年）中的「Jabberwocky」一詩：「O frabjous day! Callooh! Callay! / He chortled in his joy.」（他樂得咯咯直笑。）它是 chuckle 和 snort 的混成詞；而 Humpty Dumpty 對這類字的解釋「兩個意思打包進一個字」，則給了我們 portmanteau word 這個術語。"
+  },
+  "galumph": {
+    "gloss": "笨重、笨拙、吵鬧地行走",
+    "story": "同樣出自「Jabberwocky」：主角斬了怪獸之後「went galumphing back」（昂首蹦跳著回去了）。大概是 gallop + triumphant；不過它今天指的是笨手笨腳地拖著步子走，對那份凱旋之情實在不太公平。"
+  },
+  "boycott": {
+    "gloss": "抵制（拒絕與某人、公司或國家往來以示抗議）",
+    "story": "1880 年，County Mayo 的佃農在 Irish Land League 鼓動下，拒絕為 Charles Boycott 上尉幹活、服務，甚至不跟他說話；這位英格蘭籍的土地管理人曾試圖驅逐他們。才幾週，他的名字就成了動詞，此後更傳入法語、德語、日語等幾十種語言。",
+    "stages": {
+      "en|Boycott": {
+        "meaning": "Charles Boycott 上尉"
+      }
+    }
+  },
+  "sandwich": {
+    "gloss": "三明治",
+    "story": "得名自第四代 Sandwich 伯爵 John Montagu。1762 年，歷史學家 Edward Gibbon 看到紳士們晚餐吃著「一點冷肉，或一份 Sandwich」。有位法國遊記作者聲稱，伯爵吃它是為了不必離開賭桌；為伯爵作傳的人則認為，更可能是因為他長時間伏案工作。",
+    "stages": {
+      "ang|Sandwīc": {
+        "meaning": "沙質港灣（Kent 的一座城鎮）"
+      }
+    }
+  },
+  "cardigan": {
+    "gloss": "開襟毛衣",
+    "story": "第七代 Cardigan 伯爵 James Brudenell 在 1854 年率領那場注定失敗的「輕騎兵衝鋒」，而在 Crimea 用來禦寒的針織羊毛背心便冠上了他的名號。他的統帥 Lord Raglan 則把名字給了 raglan sleeve（插肩袖）。"
+  },
+  "silhouette": {
+    "gloss": "剪影、輪廓",
+    "story": "Étienne de Silhouette 在 1759 年當了幾個月的法國財政大臣，他嚴苛的撙節措施讓「à la Silhouette」成了「因陋就簡」的代名詞。那種不用畫、只用黑紙剪出的廉價側面像，大概就是由這個笑話得了他的名字；英語在 1798 年借入此字。",
+    "stages": {
+      "fr|Silhouette": {
+        "meaning": "財政大臣 Étienne de Silhouette"
+      },
+      "fr|silhouette": {
+        "meaning": "剪紙側面像"
+      }
+    }
+  },
+  "quiz": {
+    "gloss": "小測驗、益智問答",
+    "story": "傳說 1791 年，Dublin 的劇院經理 Richard Daly 打賭能在兩天內讓一個無意義的字紅起來，便叫街頭小鬼在全城牆上用粉筆寫滿 QUIZ。故事很動聽，可惜 quiz 在 1791 年之前好些年就有紀錄，而這則軼事要到幾十年後才冒出來。它起初指怪人，後來指嘲弄，到 1860 年代的美國才指測驗。",
+    "stages": {
+      "en|quiz": {
+        "meaning": "古怪的人"
+      },
+      "en|quiz#2": {
+        "meaning": "嘲笑、取笑"
+      },
+      "en|quiz#3": {
+        "meaning": "測驗"
+      }
+    }
+  },
+  "ok": {
+    "gloss": "好的、可以的",
+    "story": "1830 年代的 Boston 報紙風行一種玩笑：把故意拼錯的詞語縮寫起來，例如 O.W. 代表「oll wright」，K.Y. 代表「know yuse」。1839 年 3 月 23 日，Boston Morning Post 印出「o.k. — all correct」；1840 年，總統 Martin Van Buren（綽號「Old Kinderhook」）的支持者又組了 O.K. Clubs。其他玩笑都死了，OK 卻征服了全球。",
+    "stages": {
+      "en|oll korrect": {
+        "meaning": "「all correct」的搞笑拼法"
+      }
+    }
+  },
+  "googol": {
+    "gloss": "數字 1 後面接 100 個 0",
+    "story": "數學家 Edward Kasner 請九歲的外甥 Milton Sirotta 替「1 後面一百個零」這個數取名字，Milton 說：「googol」。Kasner 在 1940 年的著作 Mathematics and the Imagination 裡把它推廣開來；1997 年，兩名 Stanford 學生用它的一個錯誤拼法為自己的搜尋引擎命名。"
+  },
+  "google": {
+    "gloss": "上網搜尋",
+    "story": "Google 創辦人以數字 googol 替公司命名，不到一年左右，人們就開始「googling」了。American Dialect Society 把它選為 2002 年最實用的字，Merriam-Webster 和 Oxford English Dictionary 則雙雙在 2006 年收入這個動詞。",
+    "stages": {
+      "en|googol": {
+        "meaning": "一個龐大的數"
+      },
+      "en|Google": {
+        "meaning": "搜尋引擎"
+      },
+      "en|google": {
+        "meaning": "搜尋網路"
+      }
+    }
+  },
+  "scientist": {
+    "gloss": "科學家",
+    "story": "直到 1830 年代，研究自然的人還叫「自然哲學家」或「科學人」。1833 年 British Association 的年會上，Samuel Taylor Coleridge 反對沿用「哲學家」，William Whewell 便比照 artist 提議用 scientist，並在 1834 年訴諸文字。此後幾十年，很多人都討厭這個字。",
+    "stages": {
+      "la|scientia": {
+        "meaning": "知識"
+      }
+    }
+  },
+  "smog": {
+    "gloss": "霧霾、煙霧",
+    "story": "smoke + fog。倫敦醫師 Henry Antoine Des Voeux 在 1905 年用它形容令人窒息的濃黃霧。1952 年 12 月的倫敦大煙霧奪走數千條人命，加上 Los Angeles 又被汽車廢氣嗆得喘不過氣，它就此成了污染空氣的代稱。"
+  },
+  "brunch": {
+    "gloss": "早午餐",
+    "story": "breakfast + lunch。一般歸功於英國作家 Guy Beringer 1895 年的文章「Brunch: A Plea」，他提議為週六夜裡狂歡的人準備一頓慵懶的週日餐。Punch 雜誌不久便宣告：「如今想要趕時髦，就非得『brunch』不可。」"
+  },
+  "motel": {
+    "gloss": "汽車旅館",
+    "story": "motor + hotel。1925 年，Milestone Mo-Tel 在加州 San Luis Obispo 開幕，位於 Los Angeles 和 San Francisco 的中途，讓駕駛人的房間緊挨著自己的車；這個店名就此催生了一個新字。",
+    "stages": {
+      "la|hospes": {
+        "meaning": "主人、客人"
+      }
+    }
+  },
+  "blurb": {
+    "gloss": "簡短的宣傳文字，尤指書封上的推薦語",
+    "story": "1907 年，美國幽默作家 Gelett Burgess 分送自己的著作 Are You a Bromide?，書衣上畫著一位滔滔不絕誇讚本書的年輕女子「Miss Belinda Blurb」。她的姓從此就代表書封上一切喘不過氣的吹捧。"
+  },
+  "gerrymander": {
+    "gloss": "為圖利某一政黨而重劃選區",
+    "story": "1812 年，Massachusetts 州長 Elbridge Gerry 簽署法案，重劃州參議院選區以幫助自己的政黨。Boston 北邊有個選區扭曲得太離譜，Boston Gazette 上的一幅漫畫乾脆給它添上爪子和翅膀，稱之為「Gerry-mander」：一半是 Gerry，一半是 salamander（蠑螈）。（Gerry 本人的姓是發硬音 G 的。）"
+  },
+  "laser": {
+    "gloss": "雷射",
+    "story": "Light Amplification by Stimulated Emission of Radiation（受激輻射光放大）：物理學家 Gordon Gould 在 1957 年把這個縮寫記在筆記本裡，1960 年見諸印刷，同年 Theodore Maiman 造出第一台能運作的雷射。它承襲 maser（M 代表微波）而來，後來成了日常用字，甚至有了 laser-focused（高度專注）。"
+  },
+  "radar": {
+    "gloss": "雷達",
+    "story": "RAdio Detection And Ranging（無線電偵測與測距），1940 年由美國海軍軍官 Samuel Tucker 和 F. R. Furth 所造。祕密研發出這項技術的英國人原本稱它 RDF，但在 1943 年改用美國的叫法。這個字倒著讀也一樣，正配得上會反彈回來的訊號。"
+  },
+  "scuba": {
+    "gloss": "水肺（水下呼吸裝備）",
+    "story": "Self-Contained Underwater Breathing Apparatus（自給式水下呼吸裝置），是美國醫師 Christian Lambertsen 在 1950 年代初為他的潛水循環呼吸器取的名稱。和 radar、laser 一樣，它很快就卸下了大寫字母。"
+  },
+  "meme": {
+    "gloss": "迷因：靠模仿傳播的觀念或行為；網路上瘋傳的哏",
+    "story": "Richard Dawkins 在 The Selfish Gene（1976 年）裡造了這個字，指靠模仿傳播的文化單位，一如基因靠繁殖傳播；他把希臘語 mimēma 截短，好跟 gene 押韻。網際網路把他的話當真了：如今 meme 是在全世界自我複製的哏。",
+    "stages": {
+      "grc|μίμημα (mímēma)": {
+        "meaning": "模仿出來的東西"
+      },
+      "en|meme": {
+        "meaning": "文化單位"
+      },
+      "en|meme#2": {
+        "meaning": "網路瘋傳的哏"
+      }
+    }
+  },
+  "cyberspace": {
+    "gloss": "網路空間：電腦網路構成的虛擬世界",
+    "story": "科幻作家 William Gibson 在 1982 年的短篇「Burning Chrome」中造出此字，又藉 Neuromancer（1984 年）讓它聞名：「數十億人每天共同體驗的幻覺」。他後來坦承，喜歡這個字是因為它聽起來引人遐想，實際上卻沒什麼意思。",
+    "stages": {
+      "grc|κυβερνήτης (kybernḗtēs)": {
+        "meaning": "舵手"
+      }
+    }
+  },
+  "spam": {
+    "gloss": "垃圾訊息（網路上大量寄發、沒人想要的訊息）",
+    "story": "Hormel 的罐頭肉品在 1937 年透過命名比賽得名，優勝者是 Ken Daigneau；公司從未正式說明這名字代表什麼。1970 年 Monty Python 有齣短劇，小餐館裡的合唱團用「Spam, spam, spam」蓋過所有對話，早期網路使用者因此把氾濫的垃圾訊息叫作 spam。",
+    "stages": {
+      "en|Spam": {
+        "meaning": "一個豬肉罐頭品牌"
+      },
+      "en|spam": {
+        "meaning": "垃圾訊息"
+      }
+    }
+  },
+  "blog": {
+    "gloss": "部落格",
+    "story": "1997 年，Jorn Barger 把自己彙整連結的網路日誌叫作「weblog」。1999 年，Peter Merholz 開玩笑把它拆成「wee-blog」，「簡稱 blog」，這個截短版就紅了。Merriam-Webster 將 blog 選為 2004 年度代表字。"
+  },
+  "podcast": {
+    "gloss": "Podcast：可下載或串流收聽的系列音訊節目",
+    "story": "iPod + broadcast。2004 年 2 月，記者 Ben Hammersley 在 The Guardian 上思索這種可下載的新型廣播節目該叫什麼時，隨口拋出這個字；New Oxford American Dictionary 將它選為 2005 年度代表字。它的壽命遠遠超過了 iPod。"
+  },
+  "hashtag": {
+    "gloss": "主題標籤：以 # 標記詞語，用來歸類社群貼文",
+    "story": "2007 年 8 月 23 日，設計師 Chris Messina 發推文問道：「大家覺得用 #（pound）來分群組如何？」Twitter 使用者立刻玩了起來，幾天之內就有了 hashtag 這個名稱（hash 是英國人對 # 符號的叫法）。Twitter 到 2009 年才開始把它們做成連結。"
+  },
+  "emoticon": {
+    "gloss": "表情符號：用鍵盤字元排成的臉，例如 :-)",
+    "story": "1982 年，有則玩笑被人當真之後，電腦科學家 Scott Fahlman 在 Carnegie Mellon 的電子布告欄上提議打 :-) 來標示笑話。emoticon（emotion + icon）一字大約在 1990 年出現，後來風頭被日語來的 emoji 蓋過；兩者只是看起來像親戚。"
+  },
+  "unfriend": {
+    "gloss": "在社群網站上解除好友",
+    "story": "Facebook 讓它出了名，New Oxford American Dictionary 還把它選為 2009 年度代表字。不過它其實很老：1659 年，歷史學家 Thomas Fuller 寫信給一位論敵說：「先生，我希望我們不致因這番分歧而彼此 Un-friended（絕交）。」",
+    "stages": {
+      "ine-pro|*preyH-": {
+        "meaning": "愛；親愛的"
+      },
+      "en|un-friend": {
+        "meaning": "絕交"
+      },
+      "en|unfriend": {
+        "meaning": "從好友名單移除"
+      }
+    }
+  },
+  "binge-watch": {
+    "gloss": "追劇：一口氣看好幾集",
+    "story": "binge 起初是英格蘭方言，指把東西浸透，後來指狂飲作樂。DVD 套裝和接著興起的串流讓追劇成了全民消遣，Collins 將它選為 2015 年度代表字。",
+    "stages": {
+      "en|binge": {
+        "meaning": "浸泡（方言）；後指狂飲"
+      }
+    }
+  },
+  "doomscrolling": {
+    "gloss": "末日狂滑：不停滑看網路上的壞消息",
+    "story": "doom + scrolling：忍不住一直滑著看各種慘淡新聞的衝動。2018 年它已在 Twitter 上流傳，2020 年春天疫情頭條堆積如山時爆紅，各家辭典趕忙收錄。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "安放、放置、做"
+      }
+    }
+  },
+  "rizz": {
+    "gloss": "魅力、撩人的本事",
+    "story": "charisma 的縮略，而且很少見地取自單字中段，經實況主 Kai Cenat 帶紅。Oxford University Press 將它選為 2023 年度代表字；那一年，演員 Tom Holland 坦承「我一點 rizz 都沒有」的短片瘋傳。",
+    "stages": {
+      "grc|χάρισμα (khárisma)": {
+        "meaning": "恩賜、天賦"
+      }
+    }
+  },
+  "vape": {
+    "gloss": "抽電子菸",
+    "story": "1983 年，作家 Rob Stimpson 在 New Society 雜誌上想像一種無煙香菸，從 vapour 造出了 vape。真正的電子菸二十年後才問世，Oxford Dictionaries 將 vape 選為 2014 年度代表字。",
+    "stages": {
+      "la|vapor": {
+        "meaning": "蒸氣"
+      }
+    }
+  },
+  "mansplain": {
+    "gloss": "（男性）用居高臨下的口氣向女性說教",
+    "story": "它在 2008 年出現於網路上，就在 Rebecca Solnit 發表「Men Explain Things to Me」一文之後不久。文中寫到，派對上有個男人向她大談一本重要的新書，而那本書正是她寫的。這個字不是 Solnit 造的，但她的文章點燃了火花。"
+  },
+  "photobomb": {
+    "gloss": "搶鏡：偷偷闖進別人照片的背景",
+    "story": "2000 年代末照相手機和社群媒體的產物。動物成了其中的明星：2009 年在 Banff，一隻好奇的地松鼠突然竄到一對情侶的鏡頭前，紅遍全球。"
+  },
+  "glamping": {
+    "gloss": "豪華露營",
+    "story": "glamorous + camping：鋪著羽絨床的蒙古包，2000 年代中期最早見於英國。glamour 本身有段魔法身世：它在低地蘇格蘭語裡指魔咒，是 grammar 的變體，因為讀書識字的學問曾被懷疑與巫術有關。"
+  },
+  "hangry": {
+    "gloss": "餓到發脾氣的",
+    "story": "hungry + angry。Oxford English Dictionary 收錄的最早例證出自 1956 年的一份精神分析期刊，但這個字要到 2010 年代才在社群媒體上爆紅；OED 在 2018 年正式收入。"
+  },
+  "yolo": {
+    "gloss": "「人只活一次」，替冒險行為找的理由",
+    "story": "一句格言的首字母縮寫，這格言至少和 Fritz Lang 1937 年的電影 You Only Live Once 一樣老。Drake 2011 年的歌曲「The Motto」讓這四個字母成了青少年的戰呼，而大約兩年之內，它多半就淪為笑柄了。"
+  },
+  "yesteryear": {
+    "gloss": "往昔；去年或過去的歲月",
+    "story": "詩人 Dante Gabriel Rossetti 在 1870 年為翻譯 François Villon 的疊句「Mais où sont les neiges d'antan?」而造出此字：「But where are the snows of yester-year?」（去年的雪如今安在？）法語的 antan 在英語裡找不到對應詞，Rossetti 便仿照 yesterday 造了一個。",
+    "stages": {
+      "ang|ġeostran": {
+        "meaning": "昨天"
+      }
+    }
+  },
+  "pandemonium": {
+    "gloss": "喧鬧大亂、群魔亂舞",
+    "story": "John Milton 在 Paradise Lost（1667 年）裡把地獄的首都命名為 Pandæmonium，即「撒旦及其同黨的崇高首府」，取自希臘語的「所有惡魔」。到十八世紀末，任何喧囂之地都可以叫 pandemonium；到 1860 年代，喧囂本身也這麼叫了。",
+    "stages": {
+      "grc|πᾶν + δαίμων (pân + daímōn)": {
+        "meaning": "所有 + 靈"
+      },
+      "en|Pandæmonium": {
+        "meaning": "地獄的首都"
+      },
+      "en|pandemonium": {
+        "meaning": "喧嚷大亂"
+      }
+    }
+  },
+  "utopia": {
+    "gloss": "烏托邦：想像中的完美之地或社會",
+    "story": "Thomas More 在 1516 年的一本拉丁文著作裡，把他虛構的島嶼共和國命名為 Utopia：希臘語 ou（沒有）+ topos（地方），即「無何有之地」，還俏皮地雙關 eu-topos（「美好之地」）。它的黑暗雙胞胎 dystopia，則是 John Stuart Mill 在 1868 年一場國會演說中推廣開來的。",
+    "stages": {
+      "grc|οὐ + τόπος (ou + tópos)": {
+        "meaning": "不 + 地方"
+      }
+    }
+  },
+  "gobbledygook": {
+    "gloss": "浮誇難懂的官腔術語",
+    "story": "1944 年，受夠了官僚術語的 Texas 州國會眾議員 Maury Maverick 造了這個字；他說靈感來自火雞，總是咯咯叫著，一副荒唐的神氣活現。他的祖父、牧場主 Samuel Maverick，早已給英語添了 maverick（特立獨行者）一字。"
+  },
+  "gaslighting": {
+    "gloss": "煤氣燈操縱：設法讓人懷疑自己的記憶或神智",
+    "story": "出自 Patrick Hamilton 1938 年的舞台劇 Gas Light 及其 1944 年的電影版 Gaslight：丈夫偷偷調暗煤氣燈，再堅稱是妻子胡思亂想，好讓她懷疑自己的心智。Merriam-Webster 將它選為 2022 年度代表字。",
+    "stages": {
+      "en|Gas Light": {
+        "meaning": "Patrick Hamilton 的舞台劇"
+      },
+      "en|Gaslight": {
+        "meaning": "改編電影"
+      }
+    }
+  },
+  "truthiness": {
+    "gloss": "「感覺像真的」：憑直覺認定為真，不管事實如何",
+    "story": "2005 年 10 月，Stephen Colbert 在 The Colbert Report 開播第一集就推出此字，嘲諷憑直覺辦事的政治。American Dialect Society 將它選為 2005 年度代表字，Merriam-Webster 隨後也選為 2006 年度代表字。",
+    "stages": {
+      "ine-pro|*dóru": {
+        "meaning": "樹、木；堅固"
+      }
+    }
+  },
+  "spoonerism": {
+    "gloss": "首音互換的口誤",
+    "story": "得名自 Oxford 大學 New College 院長 William Archibald Spooner，他以「a well-boiled icicle」（煮透的冰柱）代替「a well-oiled bicycle」（上好油的腳踏車）之類的舌頭打結聞名。算在他頭上的妙語大多可能是學生杜撰的，他本人認帳的寥寥無幾。",
+    "stages": {
+      "en|Spooner": {
+        "meaning": "William Archibald Spooner"
+      }
+    }
+  },
+  "malapropism": {
+    "gloss": "誤用音近詞所鬧的笑話",
+    "story": "Richard Brinsley Sheridan 1775 年的喜劇 The Rivals 裡有位 Mrs Malaprop，一心要用高雅大詞，抓到的卻全是錯的：「as headstrong as an allegory on the banks of the Nile」（像尼羅河畔的寓言一樣倔強）。Sheridan 用法語 mal à propos（「不得體」）造出她的名字。",
+    "stages": {
+      "fr|mal à propos": {
+        "meaning": "不合時宜地"
+      }
+    }
+  },
+  "bowdlerize": {
+    "gloss": "刪改文本、去除所謂不雅內容",
+    "story": "Thomas Bowdler 的 Family Shakespeare（1818 年版，以主要出自其妹 Henrietta 之手的 1807 年版為基礎）刪掉了所有「不宜在家中朗讀」的字句。到 1836 年，他的姓已成了動詞，指假正經的刪禁。",
+    "stages": {
+      "en|Bowdler": {
+        "meaning": "Thomas Bowdler"
+      }
+    }
+  },
+  "mesmerize": {
+    "gloss": "使人入迷、目不轉睛；催眠",
+    "story": "在維也納和巴黎行醫的德國醫師 Franz Anton Mesmer，聲稱能靠一種看不見的「動物磁力」治病。1784 年，包括 Benjamin Franklin 在內的皇家委員會查不到任何證據，但他的名字留了下來：mesmerize 就是讓人像中了咒一般。",
+    "stages": {
+      "de|Mesmer": {
+        "meaning": "Franz Anton Mesmer"
+      }
+    }
+  },
+  "teddy-bear": {
+    "gloss": "泰迪熊",
+    "story": "1902 年在 Mississippi 的一次狩獵中，總統 Theodore「Teddy」Roosevelt 拒絕射殺一頭綁在樹上的熊。Washington Post 一幅描繪此事的漫畫，啟發 Brooklyn 店主 Morris Michtom 賣起填充玩偶「Teddy's bears」；到 1906 年，這名字已是無處不在。",
+    "stages": {
+      "en|Teddy": {
+        "meaning": "總統 Theodore Roosevelt"
+      }
+    }
+  },
+  "workaholic": {
+    "gloss": "工作狂",
+    "story": "1968 年由美國牧師兼心理學家 Wayne Oates 所造，並因他 1971 年的著作 Confessions of a Workaholic 而出名。它開啟了 -aholic 字尾（shopaholic 購物狂、chocoholic 巧克力控），不過 alcoholic 本身其實是 alcohol + -ic。"
+  },
+  "brainwashing": {
+    "gloss": "洗腦",
+    "story": "譯自漢語 xǐnǎo（「洗腦」），記者 Edward Hunter 在 1950 年引進英語，用來描述毛澤東時代中國的思想灌輸。韓戰中戰俘遭「洗腦」的報導，讓它傳遍世界。",
+    "stages": {
+      "cmn|洗腦 (xǐnǎo)": {
+        "meaning": "清洗腦子"
+      }
+    }
+  },
+  "quark": {
+    "gloss": "夸克：基本粒子；質子和中子各由三個組成",
+    "story": "1963 年，物理學家 Murray Gell-Mann 心裡替一種新粒子想好了讀音「kwork」，卻沒有拼法。後來他在 James Joyce 的 Finnegans Wake（1939 年）裡撞見「Three quarks for Muster Mark!」，那個「三」字簡直完美：質子和中子各由三個夸克組成。",
+    "stages": {
+      "en|quark": {
+        "meaning": "Finnegans Wake 裡的無意義詞"
+      },
+      "en|quark#2": {
+        "meaning": "次原子粒子"
+      }
+    }
+  },
+  "factoid": {
+    "gloss": "瑣碎的小知識；原指被一再傳述而讓人信以為真的杜撰「事實」",
+    "story": "Norman Mailer 在 1973 年的著作 Marilyn 裡造了此字，指「在雜誌或報紙刊出之前根本不存在的事實」，也就是長得像事實卻不是事實的東西。有線電視新聞那些一口大小的「factoid」把意思翻轉過來：對多數人來說，它現在指一則瑣碎但真確的事實。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "安放、放置、做"
+      },
+      "en|fact + -oid": {
+        "meaning": "類似事實的東西"
+      },
+      "en|factoid": {
+        "meaning": "瑣碎的事實"
+      }
+    }
+  },
+  "catch-22": {
+    "gloss": "第二十二條軍規：被自相矛盾的規定困住、怎麼做都輸的處境",
+    "story": "出自 Joseph Heller 1961 年的小說：轟炸機飛行員若發瘋可以停飛，但主動要求停飛就證明他神智正常。「That's some catch, that Catch-22.」（這個圈套可真絕，這第二十二條。）Heller 原本取名 Catch-18，因為 Leon Uris 的 Mila 18 同時出版，才改了數字。",
+    "stages": {
+      "en|Catch-18": {
+        "meaning": "草稿書名"
+      }
+    }
+  },
+  "scofflaw": {
+    "gloss": "藐視法律的人，尤指無視小法規者",
+    "story": "禁酒令期間，Massachusetts 銀行家 Delcevare King 懸賞 200 美元，徵求一個能羞辱違法飲酒者的字。評審從約 25,000 件投稿中選中 scofflaw，由 Henry Irving Dale 和 Kate L. Butler 分別投稿，時為 1924 年 1 月。"
+  },
+  "muggle": {
+    "gloss": "麻瓜：沒有魔法的人；某項嗜好或技能的門外漢",
+    "story": "J. K. Rowling 筆下對沒有魔法者的稱呼，出自 Harry Potter and the Philosopher's Stone（1997 年）；她說這是用 mug（容易上當的人）造出來的。2003 年收入 Oxford English Dictionary。（另有一個不相干的 muggles，是 1920 年代爵士圈對大麻的俚稱。）",
+    "stages": {
+      "en|mug": {
+        "meaning": "容易受騙的人"
+      }
+    }
+  },
+  "bling": {
+    "gloss": "閃亮浮誇的珠寶、炫富",
+    "story": "出自 New Orleans 饒舌歌手 B.G. 與 Cash Money Millionaires 於 1999 年的暢銷曲「Bling Bling」，模擬想像中鑽石閃光的聲音。不到四年，它就進了 Oxford English Dictionary。"
+  },
+  "zipper": {
+    "gloss": "拉鍊",
+    "story": "B. F. Goodrich 公司在 1925 年把 Zipper 註冊為商標，用於以「無鉤扣件」閉合的橡膠套鞋；zip！正是它發出的聲音。後來這名字從靴子上滑下來，轉到了扣件本身。",
+    "stages": {
+      "en|zip": {
+        "meaning": "颼的一聲"
+      },
+      "en|Zipper": {
+        "meaning": "橡膠靴品牌"
+      }
+    }
+  },
+  "groovy": {
+    "gloss": "時髦刺激的；棒極了",
+    "story": "1930 年代的爵士樂手說樂團演奏得好是「in the groove」（進了溝槽），就像唱針順順地走在唱片紋路上。groovy 在 1960 年代末的嬉皮身上達到巔峰，到 70 年代末已成時代遺物；如今說它多半帶著一個眨眼。",
+    "stages": {
+      "en|in the groove": {
+        "meaning": "演奏得好（爵士）"
+      }
+    }
+  },
+  "swell": {
+    "gloss": "一流的、棒的（過時俚語）",
+    "story": "十八世紀末，swell 指衣著時髦的紳士，也就是自我膨脹得很厲害的人；形容詞起初指時髦。到 1900 年左右，美國人用它形容任何出色的事物，1930、40 年代「Swell!」滿天飛，之後才變成復古腔。",
+    "stages": {
+      "ang|swellan": {
+        "meaning": "變大、膨脹"
+      },
+      "en|swell": {
+        "meaning": "時髦紳士"
+      },
+      "en|swell#2": {
+        "meaning": "時髦的"
+      },
+      "en|swell#3": {
+        "meaning": "極好的"
+      }
+    }
+  },
+  "gnarly": {
+    "gloss": "（俚語）極端的：或危險、或厲害、或噁心",
+    "story": "gnarly 原本只是 gnarled，像老樹一樣盤根錯節。1970 年代加州衝浪客用它形容又大又兇險的浪，到 1980 年代的青少年俚語裡，它擴張到涵蓋一切極端事物，不論是超讚還是超噁。",
+    "stages": {
+      "en|gnarly": {
+        "meaning": "扭曲多節的"
+      },
+      "en|gnarly#2": {
+        "meaning": "（浪）又大又險的"
+      },
+      "en|gnarly#3": {
+        "meaning": "超讚，或超噁"
+      }
+    }
+  },
+  "bodacious": {
+    "gloss": "出色的、令人讚賞的；大膽得驚人的",
+    "story": "美國南方用語，最早見於 1840 年代，大概是 bold 和 audacious 的混成詞（或出自方言 boldacious）。在窮鄉僻壤待了一個世紀後，它在 1980 年代俚語裡轟然歸來，最後安頓成一種復古的趣味。"
+  },
+  "bees-knees": {
+    "gloss": "出類拔萃的人或物",
+    "story": "1920 年代的美國人爭相發明無厘頭詞組來表示「最棒的」：the cat's pyjamas（貓的睡衣）、the snake's hips（蛇的臀部）、the flea's eyebrows（跳蚤的眉毛）、the bee's knees（蜜蜂的膝蓋）。更早以前，a bee's knee 指的是微不足道的東西。如今日常還在用的只剩 the bee's knees。",
+    "stages": {
+      "en|the bee's knee": {
+        "meaning": "極小的東西"
+      },
+      "en|the bee's knees": {
+        "meaning": "最棒的"
+      }
+    }
+  },
+  "cats-pyjamas": {
+    "gloss": "出類拔萃的人或物",
+    "story": "又一個 1920 年代 flapper（摩登女郎）的最高級讚詞，和 the cat's whiskers、the bee's knees 並列。pyjamas 本身那時還是來自印度的時髦新玩意：pāy-jāma，波斯語的「腿部衣物」。",
+    "stages": {
+      "fa|پایجامه (pāy-jāma)": {
+        "meaning": "腿部衣物"
+      }
+    }
+  },
+  "phat": {
+    "gloss": "（俚語）超棒的、很酷的",
+    "story": "刻意拼成 ph 增添風味的 phat，1960 年代出現在非裔美國人俚語中，指迷人的女子，到 1990 年代的嘻哈圈攀上高峰，意為「超棒」。後來有人宣稱它是縮寫，例如「pretty hot and tempting」，那都是事後編出來的。",
+    "stages": {
+      "en|phat": {
+        "meaning": "（女子）迷人的"
+      },
+      "en|phat#2": {
+        "meaning": "超棒的"
+      }
+    }
+  },
+  "rad": {
+    "gloss": "（俚語）超讚的、厲害的",
+    "story": "radical 的縮略；1970 年代的衝浪客和滑板玩家用 radical 形容大膽的招式。rad 是 1980 年代加州俚語的極致，從 Valley girls 到 BMX 車手都掛在嘴邊；而 radical 本身可追溯到拉丁文 rādīx（根），和 radish（蘿蔔）是同一個字。",
+    "stages": {
+      "la|rādīx": {
+        "meaning": "根"
+      },
+      "en|radical": {
+        "meaning": "極端的、大膽的"
+      }
+    }
+  },
+  "far-out": {
+    "gloss": "不落俗套、令人腦洞大開的；棒極了",
+    "story": "1950 年代的爵士俚語，指前衛到老古板耳朵聽不來的音樂；1960 年代的嬉皮則用它形容任何顛覆腦袋的事物。「Far out, man」成了一代人的口頭禪，也成了日後每一齣模仿那代人的搞笑橋段必備台詞。",
+    "stages": {
+      "en|far out": {
+        "meaning": "（爵士）太過前衛的"
+      },
+      "en|far out#2": {
+        "meaning": "超棒的、令人震撼的"
+      }
+    }
+  },
+  "fab": {
+    "gloss": "（口語）超棒的、美妙的",
+    "story": "fabulous 的縮略，而 fabulous 原意是「屬於寓言傳說的」。1950 年代末，fab 已是英國俚語，1963 至 64 年隨著 Beatles（「Fab Four」）一舉爆紅，之後淡去，成了令人懷念的時代風物。",
+    "stages": {
+      "ine-pro|*bʰeh₂-": {
+        "meaning": "說話、述說"
+      },
+      "la|fābulōsus": {
+        "meaning": "傳說中著稱的"
+      },
+      "en|fabulous": {
+        "meaning": "傳說的；驚人的"
+      }
+    }
+  }
+}

@@ -9,13 +9,14 @@ import type { Variants } from 'framer-motion';
 import { formatYear, langColor, langName, langStream } from '../../data';
 import type { StreamId } from '../../data';
 import { href } from '../../lib/router';
+import { isZh, tr } from '../../i18n';
 import { PauseIcon, PlayIcon } from '../../search/icons';
 import { alignGlyphs, freshGlyphs } from './stages';
 import type { Glyph, MorphEntry, MorphStage } from './stages';
 
 interface State { wi: number; si: number; glyphs: Glyph[]; stamp: number }
 
-const yearLabel = (y?: number) => (typeof y === 'number' ? formatYear(y, y <= 1000) : 'Today');
+const yearLabel = (y?: number) => (typeof y === 'number' ? formatYear(y, y <= 1000) : tr('Today', '今日'));
 
 const glyphVariants: Variants = {
   enter: { opacity: 0, y: '0.34em', scale: 0.9, filter: 'blur(14px)' },
@@ -147,7 +148,9 @@ export default function MorphWord({
 
   if (!entry || !stage) return null;
   const first = entry.stages[0];
-  const label = `${entry.word.word}: from ${langName(first.lang)} ${first.text}${first.year !== undefined ? ` (${yearLabel(first.year)})` : ''} to English ${entry.word.word}. Open its story.`;
+  const label = isZh
+    ? `${entry.word.word}：從${langName(first.lang)} ${first.text}${first.year !== undefined ? `（${yearLabel(first.year)}）` : ''}到英語 ${entry.word.word}。打開它的故事。`
+    : `${entry.word.word}: from ${langName(first.lang)} ${first.text}${first.year !== undefined ? ` (${yearLabel(first.year)})` : ''} to English ${entry.word.word}. Open its story.`;
 
   return (
     <div
@@ -157,7 +160,7 @@ export default function MorphWord({
     >
       <div className="hm-eyebrow" aria-hidden>
         <span className="hm-eyebrow__rule" />
-        <span>Tracing</span>
+        <span>{tr('Tracing', '追溯')}</span>
         <AnimatePresence mode="popLayout" initial={false}>
           <motion.em
             key={entry.word.id}
@@ -213,7 +216,7 @@ export default function MorphWord({
               ))}
             </AnimatePresence>
           </span>
-          <span className="hm-open" aria-hidden>Open the story →</span>
+          <span className="hm-open" aria-hidden>{tr('Open the story →', '看它的故事 →')}</span>
         </a>
         <div className="hm-measure" ref={measureRef} aria-hidden>
           {entry.stages.map((s, i) => <span key={i}>{s.text}</span>)}
@@ -235,13 +238,13 @@ export default function MorphWord({
             <span className="hm-label__sep">·</span>
             <span className="hm-label__year">{yearLabel(stage.year)}</span>
             {stage.native && <bdi className="hm-label__native old">{stage.native}</bdi>}
-            {stage.meaning && <span className="hm-label__mean">“{stage.meaning}”</span>}
+            {stage.meaning && <span className="hm-label__mean">{isZh ? `「${stage.meaning}」` : <>“{stage.meaning}”</>}</span>}
           </motion.div>
         </AnimatePresence>
       </div>
 
       <div className="hm-steps">
-        <ol className="hm-dots" aria-label={`Stages of ${entry.word.word}`}>
+        <ol className="hm-dots" aria-label={tr(`Stages of ${entry.word.word}`, `${entry.word.word} 的演變歷程`)}>
           {entry.stages.map((s, i) => (
             <li key={i}>
               <button
@@ -249,7 +252,7 @@ export default function MorphWord({
                 className={`hm-dot${i === st.si ? ' is-on' : ''}${i < st.si ? ' is-past' : ''}`}
                 style={{ '--c': langColor(s.lang) } as React.CSSProperties}
                 onClick={() => goTo(st.wi, i)}
-                aria-label={`${langName(s.lang)}, ${yearLabel(s.year)}: ${s.text}`}
+                aria-label={tr(`${langName(s.lang)}, ${yearLabel(s.year)}: ${s.text}`, `${langName(s.lang)}，${yearLabel(s.year)}：${s.text}`)}
                 aria-current={i === st.si ? 'step' : undefined}
               />
             </li>
@@ -259,13 +262,13 @@ export default function MorphWord({
           type="button"
           className="hm-pause"
           onClick={() => setUserPaused((p) => !p)}
-          aria-label={userPaused ? 'Play the word animation' : 'Pause the word animation'}
+          aria-label={userPaused ? tr('Play the word animation', '播放字形動畫') : tr('Pause the word animation', '暫停字形動畫')}
           aria-pressed={userPaused}
         >
           {userPaused ? <PlayIcon size={13} /> : <PauseIcon size={13} />}
         </button>
-        <button type="button" className="hm-next" onClick={() => goTo((st.wi + 1) % entries.length, 0)} aria-label="Next word">
-          Next word
+        <button type="button" className="hm-next" onClick={() => goTo((st.wi + 1) % entries.length, 0)} aria-label={tr('Next word', '下一個字')}>
+          {tr('Next word', '下一個字')}
         </button>
       </div>
     </div>

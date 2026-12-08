@@ -1,5 +1,6 @@
 import { data, findWord, wordStream } from '../../data';
 import type { Word } from '../../data';
+import { tr } from '../../i18n';
 import { endYear, hasUsage, peakYear, usage, firstUsageYear } from './curves';
 
 /** A ready-made comparison that tells a story. Built from whatever words exist in the data. */
@@ -75,8 +76,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     }
     add({
       id: 'norman',
-      label: 'The Norman takeover',
-      blurb: 'After 1066 the French-speaking lords brought their own words. English kept the farmyard, French took the table: watch each pair cross.',
+      label: tr('The Norman takeover', '諾曼人接管'),
+      blurb: tr('After 1066 the French-speaking lords brought their own words. English kept the farmyard, French took the table: watch each pair cross.', '1066 年後，說法語的領主帶來了自己的詞彙。英語守著農家院子，法語占了餐桌：看每一對詞如何此消彼長。'),
       words: pairs.flat(),
     });
   }
@@ -89,8 +90,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     const pron = hasPair ? named : pool.filter((w) => w.pos === 'pronoun');
     add({
       id: 'thou',
-      label: hasPair ? 'Thou → you' : 'Pronouns on the move',
-      blurb: 'Thou was for friends, children and God; you was the polite plural. Everyone wanted to be polite, and by 1700 thou had all but gone.',
+      label: hasPair ? 'Thou → you' : tr('Pronouns on the move', '代名詞大風吹'),
+      blurb: tr('Thou was for friends, children and God; you was the polite plural. Everyone wanted to be polite, and by 1700 thou had all but gone.', 'thou 用來稱呼朋友、孩子和上帝；you 則是客氣的複數。人人都想有禮貌，到了 1700 年，thou 幾乎不見蹤影。'),
       words: pron,
     });
   }
@@ -102,8 +103,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     if (pick.length >= 2) {
       add({
         id: 'slang',
-        label: `${cap(pick[0].word)} to ${pick[pick.length - 1].word}`,
-        blurb: 'Slang burns bright and fast. Each generation’s coolest word sounds dated to the next.',
+        label: tr(`${cap(pick[0].word)} to ${pick[pick.length - 1].word}`, `從 ${pick[0].word} 到 ${pick[pick.length - 1].word}`),
+        blurb: tr('Slang burns bright and fast. Each generation’s coolest word sounds dated to the next.', '俚語燒得又亮又快。這一代最酷的詞，下一代聽來就過時了。'),
         words: pick,
       });
     }
@@ -115,8 +116,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     const fallback = web.length >= 2 ? web : pool.filter((w) => w.first >= 1990);
     add({
       id: 'online',
-      label: 'Born online',
-      blurb: 'Words the web made. Most are younger than the people using them, and some are already past their peak.',
+      label: tr('Born online', '網路原生'),
+      blurb: tr('Words the web made. Most are younger than the people using them, and some are already past their peak.', '網路造出來的詞。多半比使用它們的人還年輕，有些卻已過了全盛期。'),
       words: fallback.sort(byFeatured).slice(0, MAX).sort((a, b) => a.first - b.first),
     });
   }
@@ -133,8 +134,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     );
     add({
       id: 'fading',
-      label: 'Fading away',
-      blurb: 'Not gone, not yet. These words peaked long ago and have been slipping out of use ever since.',
+      label: tr('Fading away', '漸漸淡出'),
+      blurb: tr('Not gone, not yet. These words peaked long ago and have been slipping out of use ever since.', '還沒消失，只是還沒。這些詞的高峰早已過去，從此越來越少人用。'),
       words: fading,
     });
   }
@@ -144,8 +145,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     const tech = tagged(pool, 'technology', 'invention').filter((w) => w.first >= 1750 && w.first < 1960).sort((a, b) => a.first - b.first);
     add({
       id: 'machines',
-      label: 'The machine age',
-      blurb: 'Telegraph, radio, television. The gadgets arrived with their names, and most of the names faded when the gadgets did.',
+      label: tr('The machine age', '機器時代'),
+      blurb: tr('Telegraph, radio, television. The gadgets arrived with their names, and most of the names faded when the gadgets did.', 'telegraph、radio、television。新玩意兒帶著名字登場，東西退場時，名字多半也跟著淡去。'),
       words: spread(tech),
     });
   }
@@ -159,8 +160,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     );
     add({
       id: 'late',
-      label: 'Late bloomers',
-      blurb: 'Old words that waited centuries for their moment.',
+      label: tr('Late bloomers', '大器晚成'),
+      blurb: tr('Old words that waited centuries for their moment.', '苦等數百年，才等到出頭天的老詞。'),
       words: late,
     });
   }
@@ -174,8 +175,8 @@ export function buildPresets(words: Word[] = data.words): Preset[] {
     );
     add({
       id: 'core',
-      label: 'Built to last',
-      blurb: 'Words that have barely flinched in thirteen centuries: the bedrock of everyday English.',
+      label: tr('Built to last', '歷久不衰'),
+      blurb: tr('Words that have barely flinched in thirteen centuries: the bedrock of everyday English.', '十三個世紀以來幾乎文風不動的詞：日常英語的基石。'),
       words: core,
     });
   }

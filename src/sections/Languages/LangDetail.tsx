@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import type { Language } from '../../data';
 import { data, formatYear, langColor, lineage } from '../../data';
+import { tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { STREAM } from '../../lib/streams';
 import { WordLink } from '../../ui/WordLink';
@@ -53,13 +54,13 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
           {per && <div className="lg-d__per mono">{per}</div>}
         </div>
         {typeof lang.share === 'number' && (
-          <div className="lg-d__share" title="Approximate share of the English vocabulary">
+          <div className="lg-d__share" title={tr('Approximate share of the English vocabulary', '占英語詞彙的大約比例')}>
             <span className="lg-d__share-n">
               <small>≈</small>
               {lang.share}
               <small>%</small>
             </span>
-            <span className="lg-d__share-l">of the dictionary</span>
+            <span className="lg-d__share-l">{tr('of the dictionary', '占詞典詞彙')}</span>
           </div>
         )}
       </div>
@@ -75,7 +76,7 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
 
       {chain.length > 1 && (
         <div className="lg-d__block">
-          <div className="lg-d__label mono">Lineage</div>
+          <div className="lg-d__label mono">{tr('Lineage', '譜系')}</div>
           <ol className="lg-chain">
             {chain.map((l, k) => (
               <li key={l.id} style={{ '--c': langColor(l.id) } as React.CSSProperties}>
@@ -103,11 +104,11 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
 
       <div className="lg-d__block">
         <div className="lg-d__label mono">
-          {lang.id === 'en' ? 'Made in English' : direct ? `Words English took from ${lang.name}` : `Words that passed through ${lang.name}`}
+          {lang.id === 'en' ? tr('Made in English', '英語自造') : direct ? tr(`Words English took from ${lang.name}`, `英語取自${lang.name}的詞`) : tr(`Words that passed through ${lang.name}`, `途經${lang.name}的詞`)}
           <span className="lg-d__count">{wall.length}</span>
         </div>
         {wall.length === 0 ? (
-          <p className="lg-d__empty">No words from {lang.name} in Etymon yet.</p>
+          <p className="lg-d__empty">{tr(`No words from ${lang.name} in Etymon yet.`, `Etymon 尚未收錄來自${lang.name}的詞。`)}</p>
         ) : (
           <div className="lg-wall">
             {groups.map(([c, ws]) => (
@@ -124,7 +125,7 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
             ))}
             {wall.length > CAP && (
               <button type="button" className="lg-more" onClick={() => setAll((v) => !v)}>
-                {all ? 'Show fewer' : `Show all ${wall.length}`}
+                {all ? tr('Show fewer', '收合') : tr(`Show all ${wall.length}`, `顯示全部 ${wall.length} 個`)}
               </button>
             )}
           </div>
@@ -134,7 +135,7 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
       {through.length > 0 && direct && (
         <details className="lg-through">
           <summary>
-            <span className="mono">Also passed through {lang.name}</span>
+            <span className="mono">{tr(`Also passed through ${lang.name}`, `另有途經${lang.name}的詞`)}</span>
             <span className="lg-d__count">{through.length}</span>
           </summary>
           <div className="lg-through__ws">

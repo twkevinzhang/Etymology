@@ -25,11 +25,11 @@
   --blend: multiply;
   --stream-alpha: 0.82;
 
-  --font-display: 'Fraunces', 'Noto Serif', 'Iowan Old Style', Georgia, serif;
-  --font-ui: 'Geist', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-display: 'Fraunces', 'Noto Serif', 'Noto Serif TC', 'Iowan Old Style', Georgia, serif;
+  --font-ui: 'Geist', 'Inter', 'Noto Sans TC', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', 'Noto Sans TC', ui-monospace, 'SF Mono', Menlo, monospace;
   /* For reconstructed / old forms with unusual letters (þ ð ǣ ȝ ʰ ʷ ḱ ə): Noto Serif has them all. */
-  --font-old: 'Noto Serif', 'Fraunces', Georgia, serif;
+  --font-old: 'Noto Serif', 'Fraunces', 'Noto Serif TC', Georgia, serif;
 
   --radius-sm: 10px;
   --radius: 18px;

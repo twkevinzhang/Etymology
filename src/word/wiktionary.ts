@@ -1,4 +1,5 @@
 import type { Stage, WordStatus } from '../data';
+import { data } from '../data';
 import { codeForHeading, headingFor, langInfo, normLang } from './langs';
 
 /**
@@ -161,6 +162,13 @@ function affixParts(t: Tpl): string[] {
   return parts;
 }
 
+/** English name of a language, for rendering Wiktionary's English prose (langInfo is localised). */
+function englishName(code: string): string {
+  const id = normLang(code);
+  const l = data.lang.get(id);
+  return l ? (l.nameEn ?? l.name) : headingFor(id);
+}
+
 const quoteGloss = (g?: string) => (g ? ` (“${clean(g)}”)` : '');
 
 /** The text a template shows on the page (roughly how Wiktionary renders it). */
@@ -168,7 +176,7 @@ export function renderTpl(t: Tpl): string {
   const n = t.name.toLowerCase();
   const P = (k: number) => clean(t.pos[k] ?? '');
   if (ETYM.has(n)) {
-    const lang = langInfo(t.pos[1] ?? '').name;
+    const lang = englishName(t.pos[1] ?? '');
     const term = unq(P(2));
     const alt = unq(P(3));
     const tr = t.named.tr ? ` (${clean(t.named.tr)})` : '';
@@ -187,7 +195,7 @@ export function renderTpl(t: Tpl): string {
   if (COG.has(n)) {
     const term = unq(P(1)) || unq(P(2));
     const tr = t.named.tr ? ` (${clean(t.named.tr)})` : '';
-    return `${langInfo(t.pos[0] ?? '').name}${term ? ` ${term}` : ''}${tr}${quoteGloss(t.named.t ?? t.named.gloss ?? t.pos[3])}`;
+    return `${englishName(t.pos[0] ?? '')}${term ? ` ${term}` : ''}${tr}${quoteGloss(t.named.t ?? t.named.gloss ?? t.pos[3])}`;
   }
   if (AFFIX.has(n)) {
     const parts = affixParts(t);

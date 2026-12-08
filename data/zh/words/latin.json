@@ -1,0 +1,1389 @@
+{
+  "street": {
+    "gloss": "城鎮或村莊裡的道路，兩旁通常有房屋",
+    "story": "羅馬大道叫 viae strātae（「鋪砌的路」）。日耳曼部族早在抵達不列顛之前就借走了 strāta，所以德語有 Straße、荷蘭語有 straat；Anglo-Saxon 人又把這個名稱安在他們發現的羅馬古道上，例如 Watling Street。",
+    "stages": {
+      "ine-pro|*sterh₃-": {
+        "meaning": "鋪展"
+      },
+      "la|strāta (via)": {
+        "meaning": "鋪砌的道路"
+      }
+    }
+  },
+  "wine": {
+    "gloss": "葡萄汁發酵製成的酒",
+    "story": "日耳曼人是從羅馬商人那裡認識葡萄酒的，這個字就跟著雙耳陶罐一起運來：德語 Wein、荷蘭語 wijn、古英語 wīn，都是在 Anglo-Saxon 人渡海到不列顛之前從拉丁文 vīnum 借來的。vine、vintage 和 vinegar（「酸掉的酒」）則晚得多，經由法語才到。"
+  },
+  "cheese": {
+    "gloss": "凝乳壓製而成的食品",
+    "story": "日耳曼農民在羅馬時代借了拉丁文 cāseus，所以 cheese、德語 Käse、荷蘭語 kaas 長得很像。法語和義大利語走了另一條路：fromage 和 formaggio 出自拉丁文 formāticus，也就是「用模子塑形」的乳酪。"
+  },
+  "mile": {
+    "gloss": "長度單位，等於 1,760 碼（約 1.6 公里）",
+    "story": "羅馬的一哩是 mīlle passūs，即軍團行軍時的一千個複步，約 1,480 公尺。英語保留了名稱，長度卻悄悄往上爬：1593 年，一項國會法案把法定哩定為 5,280 英尺。",
+    "stages": {
+      "la|mīlia (passuum)": {
+        "meaning": "一千步"
+      }
+    }
+  },
+  "kitchen": {
+    "gloss": "準備和烹煮食物的房間",
+    "story": "同一個拉丁字兩度抵達英語：一次經由早期與日耳曼人的接觸，成了 Anglo-Saxon 的 cyċene；約 900 年後又以法語 cuisine 之姿再度登門。cook 和 biscuit（「烤兩次」）也是同一字根慢火燉出來的。",
+    "stages": {
+      "ine-pro|*pekʷ-": {
+        "meaning": "烹煮、成熟"
+      }
+    }
+  },
+  "cook": {
+    "gloss": "烹調食物的人",
+    "story": "Anglo-Saxon 人家裡就有 cōc，借自拉丁文 coquus；動詞「to cook」要到 1400 年前後才從名詞造出來。同一個古老字根在希臘語裡熟成為 peptein（「烹煮、消化」），給了我們 peptic。",
+    "stages": {
+      "ine-pro|*pekʷ-": {
+        "meaning": "烹煮、成熟"
+      }
+    }
+  },
+  "candle": {
+    "gloss": "帶燭芯、點燃照明的蠟條",
+    "story": "這是傳教士最早帶來的詞之一：拉丁文 candēla，出自 candēre（「發出白光」），照亮了 Anglo-Saxon 教堂的祭壇。它那些閃閃發光的表親有 candid、incandescent，還有 candidate（羅馬人競選公職時穿的是白得耀眼的長袍）。",
+    "stages": {
+      "ine-pro|*(s)kand-": {
+        "meaning": "照耀"
+      }
+    }
+  },
+  "altar": {
+    "gloss": "舉行宗教儀式、擺放供品的檯桌",
+    "story": "古英語本來有自己的說法 wēofod，源自 wīg-bed（「偶像桌」），但教會的拉丁文 altāre 勝出。這個拉丁字大概出自 adolēre（「焚燒祭品」）。",
+    "stages": {
+      "la|altāre": {
+        "meaning": "祭壇（大概出自 adolēre，焚燒祭品）"
+      }
+    }
+  },
+  "offer": {
+    "gloss": "遞出某物供人接受或拒絕",
+    "story": "這是早期的教會借詞：古英語 offrian 指在祭壇前獻祭。後來法語 offrir 把意思拓寬到遞出任何東西：一份禮物、一個價錢、一隻手。它和 suffer、transfer 以及本土詞 bear 同一字根。",
+    "stages": {
+      "ine-pro|*bʰer-": {
+        "meaning": "攜帶"
+      },
+      "la-ecc|offerre": {
+        "meaning": "呈獻（給上帝）"
+      },
+      "ang|offrian": {
+        "meaning": "獻祭"
+      },
+      "enm|offren": {
+        "note": "受古法語 offrir 強化"
+      },
+      "en|offer": {
+        "meaning": "提出供人接受"
+      }
+    }
+  },
+  "verse": {
+    "gloss": "分行排列、有節奏的文字；詩",
+    "story": "拉丁文 versus 原是農夫犁到田溝盡頭時的掉頭，後來指一行文字，因為寫到底也要折回來。相對地，prose 是 prōsa ōrātiō：「一路直走的話」。",
+    "stages": {
+      "ine-pro|*wert-": {
+        "meaning": "轉"
+      },
+      "la|versus": {
+        "meaning": "犁的掉頭；犁溝；一行文字"
+      },
+      "enm|vers": {
+        "note": "受古法語 vers 強化"
+      }
+    }
+  },
+  "wall": {
+    "gloss": "用石、磚等材料築成、用以圍護或分隔的直立結構",
+    "story": "羅馬的 vallum 是頂上插著木樁柵欄的土壘。日耳曼人遇上羅馬的邊防工事，便借了這個字；古英語 weall 後來泛指任何牆壁。考古學家至今仍把 Hadrian 長城後方的大壕溝稱為 Vallum。",
+    "stages": {
+      "la|vallum": {
+        "meaning": "柵欄、壁壘（出自 vallus，木樁）"
+      }
+    }
+  },
+  "port": {
+    "gloss": "供船隻裝卸貨物的港市",
+    "story": "拉丁文的 portus（港口）和 porta（城門）都是供人通過之處。這個字根生出 opportunity（吹向港口 ob portum 的順風），在日耳曼語這邊生出 ford 和 fare。波特酒（port wine）則繞了一整圈：它得名於葡萄牙的 Porto，意思正是「港口」。",
+    "stages": {
+      "ine-pro|*per-": {
+        "meaning": "引渡、越過"
+      },
+      "la|portus": {
+        "meaning": "港口"
+      }
+    }
+  },
+  "mint": {
+    "gloss": "鑄造錢幣的地方",
+    "story": "羅馬在 Juno Monēta 的神廟鑄幣，monēta 因此兼指鑄幣廠和錢。英語拿到這個字兩次：一次隨 Anglo-Saxon 人而來，作 mynet，也就是今天的 mint；一次隨 Norman 人而來，作 moneie，也就是今天的 money。（香草薄荷的 mint 與此無關。）",
+    "stages": {
+      "la|monēta": {
+        "meaning": "鑄幣廠；錢幣（出自 Juno 的稱號 Monēta）"
+      },
+      "ang|mynet": {
+        "meaning": "硬幣"
+      },
+      "enm|mynt": {
+        "meaning": "錢"
+      },
+      "en|mint": {
+        "meaning": "鑄幣廠"
+      }
+    }
+  },
+  "inch": {
+    "gloss": "長度單位，一英尺的十二分之一（2.54 公分）",
+    "story": "inch 字面上就是十二分之一，一英尺的十二分之一。同一個拉丁字 uncia 後來經法語再度抵達，成了 ounce，即羅馬磅的十二分之一。金衡制的一磅至今仍是十二盎司。",
+    "stages": {
+      "la|uncia": {
+        "meaning": "十二分之一"
+      }
+    }
+  },
+  "pound": {
+    "gloss": "重量單位（約 454 公克）；英國的貨幣單位",
+    "story": "羅馬人說 lībra pondō（「以重量計的一磅」）。日耳曼人借走了 pondō 那一半，於是有了德語 Pfund、英語 pound；而縮寫 lb 和符號 £ 代表的仍是 lībra。ponder（在心裡掂量）出自同一個 pondus。",
+    "stages": {
+      "la|(lībra) pondō": {
+        "meaning": "以重量計（的一磅）"
+      }
+    }
+  },
+  "chalk": {
+    "gloss": "質軟的白色石灰岩；書寫用的粉筆",
+    "story": "拉丁文 calx 指石灰岩。它的指小詞 calculus（小石子）用來在算板上計數，calculate 由此而來。chalk、calcium，還有牙醫口中的 calculus（牙結石），全是同一塊石頭敲下來的碎屑。",
+    "stages": {
+      "la|calx": {
+        "meaning": "石灰岩、石灰"
+      }
+    }
+  },
+  "noon": {
+    "gloss": "中午十二點、正午",
+    "story": "從日出起算，羅馬人的第九時辰大約是下午三點；好幾百年間，noon 指的是午後三時左右，也就是修士舉行 None（午後禱）的時刻。到 1300 年前後，它已往回漂到正午，大概是因為那場禮拜或其後的那頓飯提早了。",
+    "stages": {
+      "la|nōna (hōra)": {
+        "meaning": "第九時辰，約下午三點"
+      },
+      "ang|nōn": {
+        "meaning": "日出後第九個小時，約下午三點"
+      },
+      "enm|none": {
+        "meaning": "正午"
+      }
+    }
+  },
+  "fork": {
+    "gloss": "帶尖齒的餐具；叉乾草的農具",
+    "story": "好幾百年裡，fork 都是農具。餐叉到 1600 年代才從義大利傳入英格蘭，還被譏為裝模作樣；旅行家 Thomas Coryat 在 1611 年讚美餐叉，結果被人取笑叫「Furcifer」，這個拉丁字意為「持叉者」，也有「無賴」之意。",
+    "stages": {
+      "la|furca": {
+        "meaning": "乾草叉"
+      }
+    }
+  },
+  "sickle": {
+    "gloss": "短柄彎刃、用來割穀物的農具",
+    "story": "羅馬農夫把一件更好用的收割工具連同名字借給了日耳曼世界：拉丁文 secula，出自 secāre（「切割」）。同一字根一刀劃過 insect、section、segment，在本土詞裡則劃過 saw。",
+    "stages": {
+      "ine-pro|*sek-": {
+        "meaning": "切割"
+      },
+      "la|secula": {
+        "meaning": "鐮刀（出自 secāre，切割）"
+      }
+    }
+  },
+  "genius": {
+    "gloss": "超凡的智力或創造力；具備此能力的人",
+    "story": "每個羅馬人生來都帶著一位 genius，也就是塑造其性格的守護靈，所以好幾百年間，人是「擁有」genius，而不是「身為」genius。指卓越心智的用法到 1700 年代才出現。genie 是同一個字：Arabian Nights 的法語譯者挑中它，因為聽起來像阿拉伯語 jinnī。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "la|genius": {
+        "meaning": "人或地方的守護靈"
+      },
+      "enm|genius": {
+        "meaning": "守護靈"
+      },
+      "en|genius": {
+        "meaning": "天賦"
+      },
+      "en|genius#2": {
+        "meaning": "天才"
+      }
+    }
+  },
+  "species": {
+    "gloss": "能彼此繁殖的一群生物、物種；種類",
+    "story": "species 字面上是「一個樣貌」：長得像的就是同一類。中世紀拉丁文的 speciēs 也指貨品，尤其是昂貴的香料，於是同一個字取道法語，給了英語 spice。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看、觀察"
+      },
+      "la|speciēs": {
+        "meaning": "景象、外觀；種類"
+      },
+      "en|species": {
+        "meaning": "類（邏輯學）"
+      },
+      "en|species#2": {
+        "meaning": "生物的種"
+      }
+    }
+  },
+  "exit": {
+    "gloss": "出口；離開的動作",
+    "story": "exit 是個拉丁動詞，意思是「他出去了」，印在文藝復興時期劇本的頁邊；exeunt 則是「他們出去了」。Shakespeare 最有名的一句是「Exit, pursued by a bear」（下，被熊追著）。後來這個字才指出口本身。",
+    "stages": {
+      "ine-pro|*h₁ey-": {
+        "meaning": "走"
+      },
+      "la|exit": {
+        "meaning": "他／她出去"
+      },
+      "en|exit": {
+        "meaning": "舞台指示：（演員）下場"
+      },
+      "en|exit#2": {
+        "meaning": "離去"
+      },
+      "en|exit#3": {
+        "meaning": "出口"
+      }
+    }
+  },
+  "ambition": {
+    "gloss": "想有所成就的強烈欲望、抱負",
+    "story": "謀求公職的羅馬政客繞著 Forum 到處握手，拉丁文叫 ambīre（「四處走動」）。ambitiō 就是拜票；進了英語之後，這個字長久帶著一絲貶意：對榮譽的過度渴求。",
+    "stages": {
+      "ine-pro|*h₁ey-": {
+        "meaning": "走"
+      },
+      "la|ambitiō": {
+        "meaning": "四處走動（拉票）"
+      },
+      "enm|ambicioun": {
+        "meaning": "對榮譽的過度渴望"
+      }
+    }
+  },
+  "vacuum": {
+    "gloss": "不含物質的空間、真空；吸塵器",
+    "story": "這是拉丁文的「空的東西」。Aristotle 主張真正的虛空不可能存在，哲學家們附和了好幾百年，直到 1643 年 Evangelista Torricelli 在一根水銀管頂端造出了一個。到了 1903 年，真空已經在替人清地毯了。",
+    "stages": {
+      "ine-pro|*h₁weh₂-": {
+        "meaning": "離開、拋下"
+      },
+      "la|vacuum": {
+        "meaning": "空的空間（出自 vacuus，空的）"
+      },
+      "en|vacuum": {
+        "meaning": "虛空"
+      },
+      "en|vacuum#2": {
+        "meaning": "用吸塵器清潔"
+      }
+    }
+  },
+  "focus": {
+    "gloss": "關注的中心；光線匯聚之點、焦點",
+    "story": "對羅馬人來說，focus 是家裡的爐灶。1604 年，Johannes Kepler 用它指透鏡聚集陽光的那一點，熱得足以點火。同一座爐灶還生出法語 feu（「火」），它的餘燼仍在 curfew 裡悶燒。",
+    "stages": {
+      "la|focus": {
+        "meaning": "爐灶、火爐"
+      },
+      "la-new|focus": {
+        "meaning": "透鏡的燃燒點（Kepler）"
+      },
+      "en|focus#2": {
+        "meaning": "注意力的中心"
+      }
+    }
+  },
+  "agenda": {
+    "gloss": "會議上要討論的事項清單、議程",
+    "story": "在拉丁文裡，agenda 是「必須做的事」。17 世紀的英語用它指行為實踐方面的事，與 credenda（「應當相信的事」）相對。會議室裡那張清單則始於 1880 年代。",
+    "stages": {
+      "ine-pro|*h₂eǵ-": {
+        "meaning": "驅趕"
+      },
+      "la|agenda": {
+        "meaning": "待做之事（出自 agere，做）"
+      },
+      "en|agenda": {
+        "meaning": "實踐事項"
+      },
+      "en|agenda#2": {
+        "meaning": "會議議程"
+      }
+    }
+  },
+  "data": {
+    "gloss": "蒐集來供查考或分析的事實與數字、資料",
+    "story": "data 是「給定之物」：幾何題一開頭就交到你手上的已知條件。data 該算複數還是單數，吵了一百年；把它當成像「information」一樣的不可數名詞，這派已悄悄勝出。它的手足 date（日期）來自羅馬書信上寫的 data（「發出、交付」）一字。",
+    "stages": {
+      "ine-pro|*deh₃-": {
+        "meaning": "給"
+      },
+      "la|data": {
+        "meaning": "給定之物（datum 的複數）"
+      },
+      "en|data": {
+        "meaning": "作為推理基礎的已知事實"
+      },
+      "en|data#2": {
+        "meaning": "電腦儲存與處理的資訊"
+      }
+    }
+  },
+  "virus": {
+    "gloss": "在活細胞內繁殖的微小感染原、病毒；有害的電腦程式",
+    "story": "對羅馬人來說，vīrus 是毒液、黏液或惡臭。醫生長期籠統地用它指任何病因，直到 1898 年 Martinus Beijerinck 證明：菸草嵌紋病的元凶小到能穿過攔得住細菌的濾器。電腦病毒的用法最早見於 1972 年的一本科幻小說。",
+    "stages": {
+      "la|vīrus": {
+        "meaning": "毒、毒液；黏液"
+      },
+      "enm|virus": {
+        "meaning": "有毒物質"
+      },
+      "en|virus": {
+        "meaning": "比細菌更小的感染原"
+      },
+      "en|virus#2": {
+        "meaning": "會自我複製的電腦程式"
+      }
+    }
+  },
+  "alibi": {
+    "gloss": "案發時人在別處的證明；藉口",
+    "story": "在拉丁文裡，它只是個副詞「在別處」。18 世紀的法庭用它指被告當時人在他處的抗辯。到 1912 年，美國人已經拿它指任何藉口了。",
+    "stages": {
+      "ine-pro|*h₂el-": {
+        "meaning": "在彼端、其他"
+      },
+      "la|alibī": {
+        "meaning": "在別處"
+      },
+      "en|alibi": {
+        "meaning": "不在場抗辯"
+      },
+      "en|alibi#2": {
+        "meaning": "藉口"
+      }
+    }
+  },
+  "bonus": {
+    "gloss": "額外的酬勞或好處",
+    "story": "這大概是 18 世紀倫敦股票經紀人的戲謔拉丁文，而且文法不怎麼樣：他們發放的「好東西」本該用中性的 bonum。這個小學生等級的錯誤就此定案。",
+    "stages": {
+      "la|bonus": {
+        "meaning": "好的（陽性）"
+      },
+      "en|bonus": {
+        "meaning": "額外報酬（證券交易所俚語）"
+      }
+    }
+  },
+  "status": {
+    "gloss": "一個人的社會或法律地位；事情的現況",
+    "story": "這是拉丁文的「站立」：你站在什麼位置。英語起初把它用在醫學和法律上，1950 年代造出 status symbol（地位象徵）之後，才用來指社會階層。state 和 estate 是同一個字，在取道法語的路上磨短了。",
+    "stages": {
+      "ine-pro|*steh₂-": {
+        "meaning": "站立"
+      },
+      "la|status": {
+        "meaning": "站姿；狀態（出自 stāre，站）"
+      },
+      "en|status": {
+        "meaning": "病程的危急期"
+      },
+      "en|status#2": {
+        "meaning": "法律身分"
+      },
+      "en|status#3": {
+        "meaning": "社會地位"
+      }
+    }
+  },
+  "ego": {
+    "gloss": "自尊心；有意識的自我",
+    "story": "Freud 寫的是 das Ich，平平實實的德語「那個我」。英譯者替它換上拉丁文外衣，叫 the ego（das Es，「那個它」，則成了 id），沒多久人人都有一個容易受傷的 ego。",
+    "stages": {
+      "ine-pro|*éǵh₂": {
+        "meaning": "我"
+      },
+      "la|ego": {
+        "meaning": "我"
+      },
+      "en|ego": {
+        "meaning": "有意識的思考主體（哲學）"
+      },
+      "en|ego#2": {
+        "meaning": "精神分析中的自我，譯自 Freud 的 das Ich"
+      }
+    }
+  },
+  "ultimate": {
+    "gloss": "最終的；同類中最好或最極端的",
+    "story": "出自 ultimus（「最遠的」），是一個意為「在彼端」的詞的最高級：ultimate 就是你能走到的最遠處。它的表親有 ultra、ulterior，經由法語還有 outrage，這個字跟「out」或「rage」毫無關係。",
+    "stages": {
+      "ine-pro|*h₂el-": {
+        "meaning": "在彼端"
+      },
+      "la|ultimus": {
+        "meaning": "最後的、最遠的"
+      },
+      "la-lat|ultimātus": {
+        "meaning": "最終的"
+      }
+    }
+  },
+  "educate": {
+    "gloss": "教導和訓練，尤指在學校",
+    "story": "常有人說，教育就是把學生的才能「引導出來」。這話只對一半：拉丁文 ēducāre 意為養育、撫養、哺育，可用於孩子、牲畜，甚至植物。它和 dūcere（「引領」）有親緣，而後者生出了 duke。",
+    "stages": {
+      "ine-pro|*dewk-": {
+        "meaning": "引領"
+      },
+      "la|ēducāre": {
+        "meaning": "養育、撫養"
+      },
+      "en|educate": {
+        "meaning": "撫養孩子"
+      },
+      "en|educate#2": {
+        "meaning": "訓練心智"
+      }
+    }
+  },
+  "tradition": {
+    "gloss": "世代相傳的習俗或信念",
+    "story": "tradition 是遞交下來的東西，出自 trādere（trāns + dare，「交過去」）。同一個動詞也可指交給敵人：羅馬迫害時期交出經書的基督徒被稱為 trāditōrēs。所以 tradition 和 traitor、treason 原是一個字，後來分道揚鑣。",
+    "stages": {
+      "ine-pro|*deh₃-": {
+        "meaning": "給"
+      },
+      "la|trāditiō": {
+        "meaning": "交付；交出投降；代代相傳的教導"
+      }
+    }
+  },
+  "veto": {
+    "gloss": "否決決議或提案的權力",
+    "story": "一個拉丁字，威力驚人。羅馬的護民官只要宣告一聲 vetō（「我禁止」），就能擋下一項法律或官員的行動。英語在 1620 年代借入，用來指同樣的阻擋之權。",
+    "stages": {
+      "la|vetō": {
+        "meaning": "我禁止"
+      }
+    }
+  },
+  "quorum": {
+    "gloss": "會議作出有效決定所需的最低出席人數、法定人數",
+    "story": "中世紀任命治安法官的委任狀用拉丁文寫明：某幾位指名的人士屬於「其中」（quōrum）法庭至少必須有一位出席者。這些不可或缺的法官就叫「the quorum」，後來這個字指議事所需的最低出席人數。",
+    "stages": {
+      "la|quōrum": {
+        "meaning": "其中、…之中的"
+      },
+      "enm|quorum": {
+        "meaning": "必須出席的法官"
+      },
+      "en|quorum": {
+        "meaning": "最低出席人數"
+      }
+    }
+  },
+  "subpoena": {
+    "gloss": "命令某人出庭的書面傳票",
+    "story": "subpoena 是用它自帶的威脅來命名的。這紙令狀命你到庭，否則 sub poenā（「受罰」），開頭這兩個字就成了它的名稱。poena 出自希臘語 poinē，也生出了 pain、penalty 和 punish。",
+    "stages": {
+      "la-med|sub poenā": {
+        "meaning": "違者受罰"
+      }
+    }
+  },
+  "ignoramus": {
+    "gloss": "無知或愚蠢的人",
+    "story": "大陪審團若認為證據太薄弱，就在起訴書背面寫上 Ignōrāmus（「我們不知道」）。George Ruggle 在 1615 年的喜劇 Ignoramus 中嘲弄一位同名的糊塗律師，從此這句法律套語就成了罵人話。",
+    "stages": {
+      "ine-pro|*ǵneh₃-": {
+        "meaning": "知道"
+      },
+      "la|ignōrāmus": {
+        "meaning": "我們不知道"
+      },
+      "en|ignoramus": {
+        "meaning": "大陪審團駁回起訴的批註"
+      },
+      "en|ignoramus#2": {
+        "meaning": "無知的人"
+      }
+    }
+  },
+  "formula": {
+    "gloss": "以符號寫成的法則；固定的方法或配方",
+    "story": "這是拉丁文的「小小的形式」。羅馬法律人用 fōrmulae 指訴訟的固定套語，英語最初也用它指固定說法，後來數學家和化學家拿去指用符號寫成的法則，比如 H₂O。",
+    "stages": {
+      "la|fōrmula": {
+        "meaning": "小形式；法律固定套語"
+      },
+      "en|formula": {
+        "meaning": "固定說法"
+      },
+      "en|formula#2": {
+        "meaning": "以符號表示的法則"
+      }
+    }
+  },
+  "nucleus": {
+    "gloss": "原子或細胞的中心部分；核心",
+    "story": "nucleus 是一顆小堅果，也就是殼裡的果仁。天文學家用它指彗星明亮的頭部，植物學家 Robert Brown 在 1831 年用它指細胞的核，Ernest Rutherford 在 1912 年用它指原子的心臟。每個時代都找得到自己的那顆果仁。",
+    "stages": {
+      "la|nucleus": {
+        "meaning": "果仁（出自 nux，堅果）"
+      },
+      "en|nucleus": {
+        "meaning": "彗核"
+      },
+      "en|nucleus#2": {
+        "meaning": "細胞核"
+      },
+      "en|nucleus#3": {
+        "meaning": "原子核"
+      }
+    }
+  },
+  "larva": {
+    "gloss": "昆蟲的無翅幼體，如毛蟲或蛆",
+    "story": "羅馬的 lārvae 是不得安息的鬼魂，larva 也指面具。Linnaeus 把這個字給了毛蟲和蛆，因為他認為幼蟲像面具一樣，遮住了日後成蟲的真面目。",
+    "stages": {
+      "la|lārva": {
+        "meaning": "鬼魂；面具"
+      },
+      "en|larva": {
+        "meaning": "鬼魂、幽靈"
+      },
+      "la-new|larva": {
+        "meaning": "未成熟的昆蟲（Linnaeus）"
+      },
+      "en|larva#2": {
+        "meaning": "昆蟲幼蟲"
+      }
+    }
+  },
+  "insect": {
+    "gloss": "六足、身體分三節的小動物、昆蟲",
+    "story": "Aristotle 因昆蟲身上有刻痕、分節，稱之為 entoma（「切開的東西」），Pliny 再譯成拉丁文 īnsecta。英語在 1601 年一部 Pliny 的譯本中借入。希臘原詞至今仍活在 entomology（昆蟲學）裡。",
+    "stages": {
+      "ine-pro|*sek-": {
+        "meaning": "切割"
+      },
+      "grc|ἔντομον (éntomon)": {
+        "meaning": "切入的"
+      },
+      "la|īnsectum": {
+        "meaning": "切開的（動物）",
+        "note": "Pliny 對希臘語的翻譯"
+      }
+    }
+  },
+  "momentum": {
+    "gloss": "運動物體的衝力、動量；推進的勢頭",
+    "story": "拉丁文 mōmentum 出自 movēre（「移動」），指一個動作，哪怕只是天平那決定輕重的微微一沉；moment 的「瞬間」和「重要性」兩義就是這麼來的。牛頓物理學保留了原意：動量就是運動中的質量。",
+    "stages": {
+      "ine-pro|*mew-": {
+        "meaning": "推開"
+      },
+      "la|mōmentum": {
+        "meaning": "運動；推動力（即 movimentum）"
+      },
+      "la-new|momentum": {
+        "meaning": "運動的量（物理學）"
+      }
+    }
+  },
+  "mob": {
+    "gloss": "一大群失序的人、暴民",
+    "story": "王政復辟時期的才子把躁動的倫敦群眾叫作 mōbile vulgus（「反覆無常的庶民」），接著簡稱「the mobile」，再簡成 mob。1710 年，Jonathan Swift 抱怨這類截短的詞正在敗壞英語。暴民們完全不予理會。",
+    "stages": {
+      "ine-pro|*mew-": {
+        "meaning": "推開、移動"
+      },
+      "la|mōbile vulgus": {
+        "meaning": "反覆無常的庶民"
+      },
+      "en|mobile": {
+        "meaning": "烏合之眾"
+      }
+    }
+  },
+  "veteran": {
+    "gloss": "經驗老到的人，尤指退伍軍人",
+    "story": "一般認為拉丁文 vetus（「老的」）出自一個意為「年」的字根：老兵的身後有許多歲月。同一字根生出古英語 wether（一歲公羊），大概還經由 vitulus（小牛）生出 veal。",
+    "stages": {
+      "ine-pro|*wet-": {
+        "meaning": "年"
+      },
+      "la|veterānus": {
+        "meaning": "年老的；服役多年的（士兵）（出自 vetus，老的）"
+      }
+    }
+  },
+  "pauper": {
+    "gloss": "赤貧的人",
+    "story": "直接取自法律用語：窮到付不起費用的訴訟人可以 in formā pauperis（「以貧民身分」）提告，免繳規費。同一個拉丁字經法語磨損後，早已給了英語 poor 和 poverty。",
+    "stages": {
+      "ine-pro|*peh₂w-": {
+        "meaning": "少、小"
+      },
+      "la|pauper": {
+        "meaning": "貧窮的"
+      },
+      "en|pauper": {
+        "meaning": "貧民（法律用語）"
+      }
+    }
+  },
+  "peculiar": {
+    "gloss": "奇怪古怪的；為某人或某物所獨有的",
+    "story": "財富曾經是用牲口來算的。拉丁文 pecū（「牲畜」）生出 pecūlium，即個人私產，所以 peculiar 的東西原本就是你自己獨有的。「奇怪」是 17 世紀才拐出來的意思；錢的那一面則由 pecuniary 保管。",
+    "stages": {
+      "ine-pro|*peḱu-": {
+        "meaning": "牲畜"
+      },
+      "la|pecūlium": {
+        "meaning": "私人財產（最初以牲口計算）"
+      },
+      "la|pecūliāris": {
+        "meaning": "屬於私產的"
+      },
+      "enm|peculier": {
+        "meaning": "專屬自己的"
+      },
+      "en|peculiar": {
+        "meaning": "奇怪、古怪"
+      }
+    }
+  },
+  "pecuniary": {
+    "gloss": "與金錢有關的",
+    "story": "出自 pecūnia（金錢），而它又來自 pecū（牲畜）：早期羅馬會走路的財富。impecunious（「沒錢的」）在 1590 年代跟著出現。",
+    "stages": {
+      "ine-pro|*peḱu-": {
+        "meaning": "牲畜"
+      },
+      "la|pecūnia": {
+        "meaning": "金錢、財產（出自 pecū，牲畜）"
+      },
+      "la|pecūniārius": {
+        "meaning": "金錢的"
+      }
+    }
+  },
+  "navigate": {
+    "gloss": "規劃並引導船、飛機或人的路線；找到路",
+    "story": "navigate 字面上就是「駕船」（nāvis + agere）。同一個古老的「船」字生出 navy，經由希臘語還生出 nausea（暈船）和 astronaut（「星海水手」）。",
+    "stages": {
+      "ine-pro|*neh₂u-": {
+        "meaning": "船"
+      },
+      "la|nāvigāre": {
+        "meaning": "航行（nāvis，船 + agere，驅動）"
+      },
+      "en|navigate#2": {
+        "meaning": "瀏覽網站、在站內找路"
+      }
+    }
+  },
+  "calculate": {
+    "gloss": "用數學方法算出數目或數量",
+    "story": "羅馬人算帳時在算板上挪動 calculī（小石子），所以計算就是把石子推來推去。在醫學上，calculus 至今仍是石頭，長在腎裡或牙齒上。那些石子是 calx（石灰岩）的碎屑，calx 也給了英語 chalk。",
+    "stages": {
+      "la|calx": {
+        "meaning": "石灰岩；小石子"
+      },
+      "la|calculus": {
+        "meaning": "計數用的小石子"
+      },
+      "la-lat|calculāre": {
+        "meaning": "計算"
+      }
+    }
+  },
+  "candidate": {
+    "gloss": "應徵職位或參加競選的人",
+    "story": "謀求公職的羅馬人用白堊把長袍漂得更白，好在 Forum 裡一眼被看見，人稱 candidātī（「白袍人」）。同一個字生出 candid，原意是白，然後是純潔，再然後是坦率。",
+    "stages": {
+      "ine-pro|*(s)kand-": {
+        "meaning": "照耀"
+      },
+      "la|candidus": {
+        "meaning": "耀眼的白"
+      },
+      "la|candidātus": {
+        "meaning": "身著白衣的；公職候選人"
+      }
+    }
+  },
+  "dictionary": {
+    "gloss": "列出一種語言詞彙及其意義的書",
+    "story": "1220 年前後，巴黎教師 John of Garland 把自己的詞表題為 Dictionarius。早期英國的辭典多是拉丁文詞彙表；第一部純英語辭典是 Robert Cawdrey 在 1604 年的 Table Alphabeticall，解釋了約 2,500 個「難詞」。",
+    "stages": {
+      "ine-pro|*deyḱ-": {
+        "meaning": "指示、指出"
+      },
+      "la|dictiō": {
+        "meaning": "說法；詞"
+      },
+      "la-med|dictiōnārius": {
+        "meaning": "詞語之書",
+        "note": "John of Garland 所造"
+      }
+    }
+  },
+  "fragile": {
+    "gloss": "易碎易損的",
+    "story": "一個借了兩次的詞。古法語早已把拉丁文 fragilis 磨成 fraile，英語在 1300 年前後拿來成了 frail。兩百年後，學者又重新借入拉丁形式，得到 fragile。一個字，兩道門。",
+    "stages": {
+      "ine-pro|*bʰreg-": {
+        "meaning": "打破"
+      },
+      "la|fragilis": {
+        "meaning": "易碎的（出自 frangere，打破）"
+      },
+      "en|fragile": {
+        "meaning": "道德薄弱、易犯罪的"
+      },
+      "en|fragile#2": {
+        "meaning": "易碎的"
+      }
+    }
+  },
+  "regal": {
+    "gloss": "配得上國王或女王的；華貴的",
+    "story": "拉丁文 rēgālis 兩度抵達英語：一次幾乎原樣照搬成 regal，一次在取道法語的路上磨得光滑，成了 royal。這個字根最初意為直線前進，所以統治者就是讓事情保持端正的人。它還生出 right、rule 和梵語 rāja。",
+    "stages": {
+      "ine-pro|*h₃reǵ-": {
+        "meaning": "直線前進；統治"
+      },
+      "la|rēgālis": {
+        "meaning": "國王的（出自 rēx，國王）"
+      }
+    }
+  },
+  "equine": {
+    "gloss": "馬的、似馬的",
+    "story": "古英語原本有自己傳承自古老「馬」詞的後代 eoh，但它消亡了，留下 horse 獨自奔馳。那個老詞如今只活在借來的華服裡：拉丁文系的 equine、equestrian，以及希臘語的 hippo-，如 hippopotamus（「河馬」）。",
+    "stages": {
+      "ine-pro|*h₁éḱwos": {
+        "meaning": "馬"
+      },
+      "la|equus": {
+        "meaning": "馬"
+      },
+      "la|equīnus": {
+        "meaning": "馬的"
+      }
+    }
+  },
+  "lunar": {
+    "gloss": "月亮的",
+    "story": "羅馬人的月亮 lūna 是「發光者」，和 light、lucid 同一字根。lunatic（瘋子）來自古老的信念：瘋病會隨月亮盈虧而起伏。",
+    "stages": {
+      "ine-pro|*lewk-": {
+        "meaning": "光、明亮"
+      },
+      "la|lūna": {
+        "meaning": "月亮（明亮者）"
+      },
+      "la|lūnāris": {
+        "meaning": "月亮的"
+      }
+    }
+  },
+  "lucid": {
+    "gloss": "清楚易懂的；神智清明的",
+    "story": "lucid 最初的意思是發亮。法律人說瘋子有「lucid intervals」，也就是兩次發作之間神智清明的亮堂時段，於是那片光亮就搬進了心智裡。lucid dreaming（清醒夢）是荷蘭精神科醫師 Frederik van Eeden 在 1913 年命名的。",
+    "stages": {
+      "ine-pro|*lewk-": {
+        "meaning": "光"
+      },
+      "la|lūcidus": {
+        "meaning": "明亮、發光的（出自 lūx，光）"
+      },
+      "en|lucid": {
+        "meaning": "明亮、發光"
+      },
+      "en|lucid#2": {
+        "meaning": "思路清晰"
+      }
+    }
+  },
+  "stellar": {
+    "gloss": "星星的；傑出的",
+    "story": "拉丁文 stēlla 和英語 star、希臘語 astēr 出自同一顆古老的星。stellar 原本只指「星的」，到 1880 年代，劇場已把當家演員叫作 star，stellar 的演出也就是光芒蓋過其他人的演出。",
+    "stages": {
+      "ine-pro|*h₂stḗr": {
+        "meaning": "星"
+      },
+      "la|stēlla": {
+        "meaning": "星"
+      },
+      "la-lat|stellāris": {
+        "meaning": "星的"
+      },
+      "en|stellar#2": {
+        "meaning": "出色、傑出"
+      }
+    }
+  },
+  "diary": {
+    "gloss": "記錄每日事件與想法的本子、日記",
+    "story": "羅馬的 diārium 既可以是每日紀錄，也可以是士兵一天的口糧：兩者都是按日分量的。英語世界最有名的日記，是 Samuel Pepys 從 1660 年寫到 1669 年的那一部。",
+    "stages": {
+      "ine-pro|*dyew-": {
+        "meaning": "照耀；天、白晝"
+      },
+      "la|diēs": {
+        "meaning": "日"
+      },
+      "la|diārium": {
+        "meaning": "每日配給；每日紀錄"
+      }
+    }
+  },
+  "matrix": {
+    "gloss": "事物發展的母體環境；數字排成的矩陣",
+    "story": "matrix 原意是「子宮」，出自 māter（母親）：事物成形的地方。印刷匠用它指鑄模，數學家 James Sylvester 在 1850 年用它指孕育出行列式的數字方陣。1999 年的那部電影又把它變成一個模擬世界。",
+    "stages": {
+      "ine-pro|*méh₂tēr": {
+        "meaning": "母親"
+      },
+      "la|mātrīx": {
+        "meaning": "種畜母獸；子宮（出自 māter，母親）"
+      },
+      "enm|matrix": {
+        "meaning": "子宮"
+      },
+      "en|matrix": {
+        "meaning": "鑄模"
+      },
+      "en|matrix#2": {
+        "meaning": "矩陣"
+      }
+    }
+  },
+  "paternal": {
+    "gloss": "父親般的；父系的",
+    "story": "出自拉丁文的父親 pater，它和英語 father、希臘語 patēr、梵語 pitṛ 是表親。它的拉丁子孫有 patron、pattern 和 patriot。",
+    "stages": {
+      "ine-pro|*ph₂tḗr": {
+        "meaning": "父親"
+      },
+      "la|pater": {
+        "meaning": "父親"
+      },
+      "la-med|paternālis": {
+        "meaning": "父親般的"
+      }
+    }
+  },
+  "dual": {
+    "gloss": "由兩部分組成的；雙重的",
+    "story": "dual 進入英語時是個文法術語，指專表「兩個」的詞形。古英語就有這種形式（wit 是「我們倆」，git 是「你們倆」），但到 1300 年前後已經消失。這個字是 two、twin、double 的書卷氣表親。",
+    "stages": {
+      "ine-pro|*dwóh₁": {
+        "meaning": "二"
+      },
+      "la|duālis": {
+        "meaning": "含有二的"
+      },
+      "en|dual": {
+        "meaning": "文法：恰指兩者的（雙數）"
+      },
+      "en|dual#2": {
+        "meaning": "雙重的"
+      }
+    }
+  },
+  "nocturnal": {
+    "gloss": "夜間活動或發生的",
+    "story": "出自拉丁文 nox（夜），和英語 night、德語 Nacht、希臘語 nyx 是同一個古老的詞。夢幻的鋼琴夜曲 nocturne，則是 19 世紀才得名的。",
+    "stages": {
+      "ine-pro|*nókʷts": {
+        "meaning": "夜"
+      },
+      "la|nox, noctis": {
+        "meaning": "夜"
+      },
+      "la-lat|nocturnālis": {
+        "meaning": "夜間的"
+      }
+    }
+  },
+  "equinox": {
+    "gloss": "一年中晝夜等長的兩天之一（春分、秋分）",
+    "story": "一年有兩次晝夜大致相等，羅馬人把這個時刻叫 aequinoctium（「等分之夜」）。Chaucer 在 1391 年的 Treatise on the Astrolabe 中用了這個字，那是他為了教幼子 Lewis 天文學而寫的。",
+    "stages": {
+      "ine-pro|*nókʷts": {
+        "meaning": "夜"
+      },
+      "la|aequinoctium": {
+        "meaning": "相等的夜（aequus + nox）"
+      }
+    }
+  },
+  "canine": {
+    "gloss": "狗的；（牙齒）位於門齒與臼齒之間的尖牙、犬齒",
+    "story": "你的尖牙從 1400 年前後起就用狗來命名了。拉丁文 canis 和英語 hound 出自同一個古詞；它經由法語生出 kennel，經由西班牙語生出 Canary Islands，也就是 Pliny 筆下的「犬之群島」。",
+    "stages": {
+      "ine-pro|*ḱwṓ": {
+        "meaning": "狗"
+      },
+      "la|canis": {
+        "meaning": "狗"
+      },
+      "la|canīnus": {
+        "meaning": "狗的"
+      },
+      "enm|canyne": {
+        "meaning": "犬齒"
+      },
+      "en|canine": {
+        "meaning": "狗的"
+      }
+    }
+  },
+  "bovine": {
+    "gloss": "牛的；遲鈍的",
+    "story": "cow、beef、bovine 是同一個古詞 *gʷṓws 的三個後代：第一個是本土的，第二個來自法語，第三個直接取自拉丁文。到 1850 年代，bovine 又多了遲鈍木然之意，這對牛實在不太公平。",
+    "stages": {
+      "ine-pro|*gʷṓws": {
+        "meaning": "牛"
+      },
+      "la|bōs, bovis": {
+        "meaning": "公牛、母牛"
+      },
+      "la-lat|bovīnus": {
+        "meaning": "牛的"
+      }
+    }
+  },
+  "auction": {
+    "gloss": "由出價最高者得標的公開拍賣",
+    "story": "羅馬的 auctiō 是「靠加價」的買賣，出價節節高升，直到只剩一人。同一字根生出 augment、author（原指創始者，讓事物生長的人），還有因 Augustus（「受尊崇、被增益者」）得名的 August（八月）。",
+    "stages": {
+      "ine-pro|*h₂ewg-": {
+        "meaning": "增加"
+      },
+      "la|augēre": {
+        "meaning": "增加"
+      },
+      "la|auctiō": {
+        "meaning": "增加；公開拍賣"
+      }
+    }
+  },
+  "century": {
+    "gloss": "一百年、世紀",
+    "story": "羅馬的 centuria 是一隊百名士兵，由 centurion（百夫長）統領。在英語裡，century 原可指任何東西的一百個，到 1620 年代才定為一百年。板球員保留了舊義：a century 就是單人拿下一百分。",
+    "stages": {
+      "ine-pro|*ḱm̥tóm": {
+        "meaning": "百"
+      },
+      "la|centuria": {
+        "meaning": "百人隊（士兵或公民）"
+      },
+      "en|century": {
+        "meaning": "一百個一組"
+      },
+      "en|century#2": {
+        "meaning": "一百年"
+      }
+    }
+  },
+  "nominate": {
+    "gloss": "推舉某人擔任職務或角逐獎項",
+    "story": "nominate 就是「點名」。拉丁文 nōmen 和英語 name、希臘語 onoma（見 anonymous、synonym）同祖，也和 noun 同祖，後者在 Norman 法語裡是「名字」的日常說法。",
+    "stages": {
+      "ine-pro|*h₁nómn̥": {
+        "meaning": "名字"
+      },
+      "la|nōmināre": {
+        "meaning": "命名（出自 nōmen）"
+      },
+      "en|nominate": {
+        "meaning": "指名稱呼"
+      },
+      "en|nominate#2": {
+        "meaning": "提名任職"
+      }
+    }
+  },
+  "monitor": {
+    "gloss": "顯示影像的螢幕；監看的人或裝置",
+    "story": "羅馬的 monitor 是提醒和告誡的人。在學校裡，它是被挑出來維持秩序的學生。巨蜥（monitor lizard）得此名，是因為人們相信牠會警告有鱷魚出沒；螢幕在 20 世紀得此名，則是因為用它監看廣播訊號和機器。",
+    "stages": {
+      "ine-pro|*men-": {
+        "meaning": "思考"
+      },
+      "la|monēre": {
+        "meaning": "提醒、警告"
+      },
+      "la|monitor": {
+        "meaning": "提醒者；勸告者"
+      },
+      "en|monitor": {
+        "meaning": "勸告或警示的人"
+      },
+      "en|monitor#2": {
+        "meaning": "巨蜥"
+      },
+      "en|monitor#3": {
+        "meaning": "顯示螢幕"
+      }
+    }
+  },
+  "mental": {
+    "gloss": "心智的、精神的",
+    "story": "出自 mēns（心智），和英語 mind、希臘語 menos（精神）、梵語 mantra 是表親。俚語「you're mental」（你瘋了）始於 1920 年代。",
+    "stages": {
+      "ine-pro|*men-": {
+        "meaning": "思考"
+      },
+      "la|mēns, mentis": {
+        "meaning": "心智"
+      },
+      "la-lat|mentālis": {
+        "meaning": "心智的"
+      }
+    }
+  },
+  "inspect": {
+    "gloss": "仔細察看，尤指檢查",
+    "story": "inspect 就是往裡看，出自拉丁文 specere（「看」）。同一字根生出 spectacle、species 和 despise，經由希臘語 skopos 還有 telescope 和 bishop（episkopos，「監督者」）。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看、觀察"
+      },
+      "la|īnspicere, īnspectāre": {
+        "meaning": "向內察看"
+      }
+    }
+  },
+  "transfer": {
+    "gloss": "把人或物從一處移到另一處",
+    "story": "拉丁文 ferre（「攜帶」）藏在一整家子英語動詞裡：transfer（帶過去）、offer（帶向前）、suffer（從下方扛著），還有 refer、defer 和 prefer。它的日耳曼雙胞胎是 bear。",
+    "stages": {
+      "ine-pro|*bʰer-": {
+        "meaning": "攜帶"
+      },
+      "la|trānsferre": {
+        "meaning": "帶過去"
+      }
+    }
+  },
+  "fact": {
+    "gloss": "已知為真的事",
+    "story": "fact 起初是一樁行為，而且通常是壞事，所以法律上至今仍說「事後」（after the fact）從犯。到 1600 年代，它才指已知為真的事。同一個拉丁字 factum 經法語磨損後，成了 feat（功績）。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "設置、放、做"
+      },
+      "la|factum": {
+        "meaning": "行為、已做之事（出自 facere，做）"
+      },
+      "en|fact": {
+        "meaning": "行為；惡行"
+      },
+      "en|fact#2": {
+        "meaning": "已知為真的事"
+      }
+    }
+  },
+  "dental": {
+    "gloss": "牙齒的",
+    "story": "拉丁文 dēns 和英語 tooth 從同一個古老字根長出。英語詞很早就丟了 n，哥德語 tunþus 倒還留著。dandelion（蒲公英）就是獅子的牙：dent de lion。",
+    "stages": {
+      "ine-pro|*h₃dónts": {
+        "meaning": "牙齒"
+      },
+      "la|dēns, dentis": {
+        "meaning": "牙齒"
+      },
+      "la-med|dentālis": {
+        "meaning": "牙齒的"
+      }
+    }
+  },
+  "native": {
+    "gloss": "生來屬於某地的、本地的",
+    "story": "在中世紀英格蘭，native（拉丁文 nātīvus）是生而不自由的人，也就是綁在出生土地上的農奴。後來這個字才指任何在某地出生的人。它和 nation、nature、naïve 是親戚，全都出自 nāscī（「出生」）。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "la|nātīvus": {
+        "meaning": "出生的；天生的（出自 nāscī，出生）"
+      },
+      "enm|natif": {
+        "meaning": "天然的、天生的"
+      },
+      "enm|native": {
+        "meaning": "生為農奴的人"
+      },
+      "en|native": {
+        "meaning": "在某地出生的"
+      }
+    }
+  },
+  "video": {
+    "gloss": "錄下的動態影像、影片；廣播訊號的畫面部分",
+    "story": "工程師在 1930 年代造出 video，取自拉丁文的「我看」，好和 audio（「我聽」）配成一對。它的古老字根還生出英語 wit、wise（知道就是看過了），以及希臘語的 idea 和 history。",
+    "stages": {
+      "ine-pro|*weyd-": {
+        "meaning": "看見；知道"
+      },
+      "la|videō": {
+        "meaning": "我看"
+      },
+      "en|video": {
+        "meaning": "電視訊號的影像部分"
+      },
+      "en|video#2": {
+        "meaning": "動態影像的錄製品"
+      }
+    }
+  },
+  "album": {
+    "gloss": "收藏照片或郵票的空白冊子；唱片專輯",
+    "story": "羅馬的 album 是官員張貼公告的刷白木板。德國學生帶著 album amicōrum（友人簽名冊）讓朋友題字，英語在 1650 年代借來了這個點子。早期唱片裝在一本像書的封套冊裡販售，所以當一張黑膠長時唱片就能收下整套作品時，便繼承了這個名字。",
+    "stages": {
+      "la|album": {
+        "meaning": "公告用的白板（出自 albus，白）"
+      },
+      "en|album": {
+        "meaning": "收藏簽名與紀念物的空白冊"
+      },
+      "en|album#2": {
+        "meaning": "錄音作品集"
+      }
+    }
+  },
+  "tandem": {
+    "gloss": "一前一後兩人騎乘的協力車",
+    "story": "這大概是大學裡的玩笑。拉丁文 tandem 意為「終於、久久之後」，講的是時間而非長度，但 18 世紀某個愛耍嘴皮的人把它套在馬匹一前一後排列的馬車上，這個雙關就此流傳。雙人腳踏車則在 1880 年代跟上。",
+    "stages": {
+      "la|tandem": {
+        "meaning": "終於、最後"
+      },
+      "en|tandem": {
+        "meaning": "馬匹前後縱列的馬車"
+      },
+      "en|tandem#2": {
+        "meaning": "雙人協力車"
+      }
+    }
+  },
+  "requiem": {
+    "gloss": "追思亡者的彌撒；安魂曲",
+    "story": "追思彌撒以「Requiem aeternam dona eis, Domine」（主啊，賜給他們永遠的安息）開頭，第一個字就成了它的名稱。Mozart 在 1791 年去世時，他的 Requiem 尚未完成。",
+    "stages": {
+      "ine-pro|*kʷyeh₁-": {
+        "meaning": "休息、安靜"
+      },
+      "la|requiēs": {
+        "meaning": "安息"
+      },
+      "la-ecc|requiem": {
+        "meaning": "（永遠的）安息：追思彌撒的首字"
+      },
+      "en|requiem": {
+        "meaning": "追思彌撒的配樂"
+      }
+    }
+  },
+  "senior": {
+    "gloss": "較年長的；位階較高的",
+    "story": "拉丁文 senior（「較年長」）是 senex（「老」）的比較級，senate（長老會議）和 senile 的根源也在此。經法語磨損後，它成了 sire 和 sir，在西班牙語裡是 señor。",
+    "stages": {
+      "ine-pro|*sen-": {
+        "meaning": "老"
+      },
+      "la|senex": {
+        "meaning": "年老的；老人"
+      },
+      "la|senior": {
+        "meaning": "較年長的"
+      }
+    }
+  },
+  "domestic": {
+    "gloss": "家庭的；本國的",
+    "story": "出自拉丁文 domus（「房屋」），它也生出 dome（原指房屋，後來經義大利語 duomo 指上帝之家）和 domicile。透過一家之主 dominus，又有了 dominate、dominion，經由法語還有 danger 和 dungeon。",
+    "stages": {
+      "ine-pro|*dem-": {
+        "meaning": "房屋"
+      },
+      "la|domus": {
+        "meaning": "房屋"
+      },
+      "la|domesticus": {
+        "meaning": "家庭的"
+      }
+    }
+  },
+  "compute": {
+    "gloss": "計算",
+    "story": "compute 和 count 是雙式詞：count 在 1300 年前後經 Norman 法語而來，compute 則在 1630 年代直接取自拉丁文。三百年間，computer 指的是做計算的人；到 1940 年代，機器接手了這份工作，也接手了這個名稱。",
+    "stages": {
+      "la|computāre": {
+        "meaning": "合計（com- + putāre，計算）"
+      }
+    }
+  },
+  "secure": {
+    "gloss": "安全受保護的；牢固的",
+    "story": "對伊莉莎白時代的人來說，secure 常常是大意：明明不安全卻覺得安全。Macbeth 中，Hecate 警告「security / Is mortals' chiefest enemy」（自恃安穩是凡人最大的敵人）。它那個經法語磨損的雙胞胎 sure，早兩百年就到了。",
+    "stages": {
+      "la|sēcūrus": {
+        "meaning": "無憂的（sē-，沒有 + cūra，憂慮）"
+      },
+      "en|secure": {
+        "meaning": "無憂的；過度自信的"
+      },
+      "en|secure#2": {
+        "meaning": "安全、受保護的"
+      }
+    }
+  },
+  "legal": {
+    "gloss": "合法的；法律的",
+    "story": "legal 和 loyal 是同一個拉丁字 lēgālis。loyal 取道法語，在那裡「守法」漸漸染成了「守信」；legal 直接從拉丁文借來，一直待在法庭裡。regal 和 royal 是另一對如出一轍的搭檔。",
+    "stages": {
+      "la|lēgālis": {
+        "meaning": "法律的（出自 lēx，法律）"
+      }
+    }
+  },
+  "decimate": {
+    "gloss": "大量殺死或毀滅",
+    "story": "這原是羅馬的軍中刑罰：嘩變的部隊分成十人一組，每組抽籤選出一人，由同袍處死。從 1660 年代起，decimate 已指毀掉某物的一大部分，講究的人至今仍為此嘀咕。",
+    "stages": {
+      "ine-pro|*déḱm̥": {
+        "meaning": "十"
+      },
+      "la|decimāre": {
+        "meaning": "每十人處死一人（出自 decem，十）"
+      },
+      "en|decimate": {
+        "meaning": "十人殺一"
+      },
+      "en|decimate#2": {
+        "meaning": "摧毀大部分"
+      }
+    }
+  },
+  "ignore": {
+    "gloss": "刻意不理會",
+    "story": "ignore 原本單純是「不知道」，正如拉丁文 ignōrāre 之意。選擇視而不見、故意裝作不知，是 1800 年前後才有的用法。出自同一動詞的 ignorant 則保留了舊義。",
+    "stages": {
+      "ine-pro|*ǵneh₃-": {
+        "meaning": "知道"
+      },
+      "la|ignōrāre": {
+        "meaning": "不知道（in- + gnō-）"
+      },
+      "en|ignore": {
+        "meaning": "不知曉"
+      },
+      "en|ignore#2": {
+        "meaning": "刻意不理會"
+      }
+    }
+  },
+  "cordial": {
+    "gloss": "熱情友善的",
+    "story": "cordial 起初是一帖強心的藥，甜味的 cordial 飲料則被當作補品喝。「cordial welcome」（熱忱歡迎）那股發自內心的暖意就由此長出。它的表親有 courage、record，經由希臘語 kardia 還有 cardiac。",
+    "stages": {
+      "ine-pro|*ḱḗr": {
+        "meaning": "心"
+      },
+      "la|cor, cordis": {
+        "meaning": "心"
+      },
+      "la-med|cordiālis": {
+        "meaning": "心臟的"
+      },
+      "enm|cordial": {
+        "meaning": "心臟的；強心藥"
+      },
+      "en|cordial": {
+        "meaning": "熱情、友善"
+      }
+    }
+  },
+  "prevent": {
+    "gloss": "阻止某事發生",
+    "story": "prevent 原意是先到一步、預先因應。舊版 Book of Common Prayer 祈求上帝「prevent us, O Lord, in all our doings」，意思是請主在凡事上走在前面引導我們，而不是攔阻我們。靠搶先到場來阻止事情，是後來才有的意思。",
+    "stages": {
+      "ine-pro|*gʷem-": {
+        "meaning": "來"
+      },
+      "la|praevenīre": {
+        "meaning": "先到；預先防備"
+      },
+      "enm|preventen": {
+        "meaning": "事先行動"
+      },
+      "en|prevent": {
+        "meaning": "阻止發生"
+      }
+    }
+  },
+  "concrete": {
+    "gloss": "水泥、砂、礫石和水拌成的建材、混凝土；（形容詞）具體的、實在的",
+    "story": "concrete 意為「長在一起」：拉丁文 con- + crēscere（「生長」）。它原本形容任何凝固之物，後來指具體而非抽象的事物。至於那種建材，礫石和水泥「長」成石頭，到 1830 年代才取了這個名字，不過羅馬人早就用混凝土蓋出 Pantheon 的穹頂了。",
+    "stages": {
+      "ine-pro|*ḱreh₁-": {
+        "meaning": "生長"
+      },
+      "la|concrētus": {
+        "meaning": "長在一起的、硬化的（出自 concrēscere）"
+      },
+      "enm|concrete": {
+        "meaning": "凝固的"
+      },
+      "en|concrete": {
+        "meaning": "具體的、非抽象的"
+      },
+      "en|concrete#2": {
+        "meaning": "建材"
+      }
+    }
+  },
+  "vicinity": {
+    "gloss": "某地附近或周圍一帶",
+    "story": "你的 vicinity 就是你的鄰里：拉丁文 vīcīnus（「鄰居」），出自 vīcus（村落）。同一字根生出希臘語 oikos（「房屋」，見 economy、ecology）；古英語從 vīcus 借來的 wīc，則成了 Norwich 和 Greenwich 裡的 -wich。",
+    "stages": {
+      "ine-pro|*weyḱ-": {
+        "meaning": "氏族、聚落"
+      },
+      "la|vīcus": {
+        "meaning": "村落、鄰里"
+      },
+      "la|vīcīnitās": {
+        "meaning": "鄰近"
+      }
+    }
+  }
+}

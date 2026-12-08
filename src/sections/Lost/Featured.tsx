@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
 import { findWord, wordColor } from '../../data';
 import type { Word } from '../../data';
+import { isZh, posLabel, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { prefersReducedMotion } from '../../lib/theme';
 import { WordLink } from '../../ui/WordLink';
@@ -53,7 +54,10 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
     go(j, 90);
   };
   const copy = async () => {
-    const text = `${w.word}${w.pos ? ` (${w.pos})` : ''}: ${w.gloss}. ${lifespan(w)}. Bring it back. ${location.origin}${location.pathname}${href.word(w.id)}`;
+    const url = `${location.origin}${location.pathname}${href.word(w.id)}`;
+    const text = isZh
+      ? `${w.word}${w.pos ? `（${posLabel(w.pos)}）` : ''}：${w.gloss.replace(/。$/, '')}。${lifespan(w)}。讓它重出江湖吧。 ${url}`
+      : `${w.word}${w.pos ? ` (${w.pos})` : ''}: ${w.gloss}. ${lifespan(w)}. Bring it back. ${url}`;
     try { await navigator.clipboard.writeText(text); } catch { /* clipboard blocked: the message still nudges */ }
     setCopied(true);
   };
@@ -82,7 +86,7 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
     >
       <p className="lost-feature__label mono">
         <span className="lost-feature__pulse" aria-hidden="true" />
-        {revived === w.id ? 'Revived' : 'Word of the moment'}
+        {revived === w.id ? tr('Revived', '復活了') : tr('Word of the moment', '此刻一詞')}
       </p>
 
       <h3 ref={wordRef} className={`lost-feature__word ${size}`} aria-live="polite" aria-atomic="true">
@@ -124,21 +128,21 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
                 {old.lang} <span className="old">{old.form}</span>
               </span>
             )}
-            {w.pos && <span className="lost-feature__pos">{w.pos}</span>}
+            {w.pos && <span className="lost-feature__pos">{posLabel(w.pos)}</span>}
           </p>
           <p className="lost-feature__gloss">{w.gloss}</p>
           <div className="lost-feature__life">
             <span className="mono">{lifespan(w)}</span>
             <Lifespan w={w} big />
             <span className="mono lost-feature__lived">
-              {lived !== undefined ? `${lived} years` : statusLabel(w)}
-              {era ? ` · died in ${era.name}` : ''}
+              {lived !== undefined ? tr(`${lived} years`, `${lived} 年`) : statusLabel(w)}
+              {era ? tr(` · died in ${era.name}`, ` · 消亡於${era.name}時期`) : ''}
             </span>
           </div>
           <p className="lost-feature__story">{w.story}</p>
           {by && (
             <p className="lost-feature__by">
-              Replaced by {byWord ? <WordLink word={byWord.id} /> : <em>{by}</em>}
+              {tr('Replaced by', '取代者：')}{isZh ? '' : ' '}{byWord ? <WordLink word={byWord.id} /> : <em>{by}</em>}
             </p>
           )}
         </motion.div>
@@ -150,24 +154,24 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
             <path d="M8 1.5l1.5 4.2 4.2 1.5-4.2 1.5L8 12.9 6.5 8.7 2.3 7.2l4.2-1.5z" fill="currentColor" />
             <circle cx="13" cy="13" r="1.2" fill="currentColor" />
           </svg>
-          Revive a word
+          {tr('Revive a word', '喚醒一個詞')}
         </button>
         <button type="button" className="btn btn--ghost lost-use" onClick={copy}>
-          {copied ? 'Copied. Now use it in a sentence.' : 'Use it today'}
+          {copied ? tr('Copied. Now use it in a sentence.', '已複製，快拿去造句。') : tr('Use it today', '今天就用它')}
         </button>
         {order.length > 1 && (
           <div className="lost-feature__nav">
-            <button type="button" onClick={() => go(i - 1)} aria-label="Previous word">
+            <button type="button" onClick={() => go(i - 1)} aria-label={tr('Previous word', '上一個詞')}>
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
-            <button type="button" onClick={() => { setPaused((p) => !p); setRevived(null); }} aria-label={paused ? 'Resume cycling' : 'Pause cycling'} aria-pressed={paused}>
+            <button type="button" onClick={() => { setPaused((p) => !p); setRevived(null); }} aria-label={paused ? tr('Resume cycling', '繼續輪播') : tr('Pause cycling', '暫停輪播')} aria-pressed={paused}>
               {paused || revived ? (
                 <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 2v10l8-5z" fill="currentColor" /></svg>
               ) : (
                 <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="3" y="2" width="2.6" height="10" rx="1" fill="currentColor" /><rect x="8.4" y="2" width="2.6" height="10" rx="1" fill="currentColor" /></svg>
               )}
             </button>
-            <button type="button" onClick={() => go(i + 1)} aria-label="Next word">
+            <button type="button" onClick={() => go(i + 1)} aria-label={tr('Next word', '下一個詞')}>
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
             <span className="lost-feature__count mono">

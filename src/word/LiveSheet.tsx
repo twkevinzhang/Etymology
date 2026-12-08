@@ -12,6 +12,7 @@ import type { SheetRoot, SheetWord } from './model';
 import { langInfo } from './langs';
 import { SheetBody } from './SheetBody';
 import { IconArrow, IconSearch } from './icons';
+import { isZh, tr } from '../i18n';
 
 const normRoot = (s: string) => s.normalize('NFC').replace(/[*\-\s()]/g, '').toLowerCase();
 
@@ -73,8 +74,8 @@ function AlsoIn({ entry }: { entry: LiveEntry }) {
   const shown = all ? entry.others : entry.others.slice(0, ALSO_MAX);
   const more = entry.others.length - shown.length;
   return (
-    <nav className="ws-also" aria-label={`“${entry.title}” in other languages`}>
-      <span className="ws-also__k">Also a word in</span>
+    <nav className="ws-also" aria-label={tr(`“${entry.title}” in other languages`, `其他語言中的「${entry.title}」`)}>
+      <span className="ws-also__k">{tr('Also a word in', '這些語言也有此字')}</span>
       <ul className="ws-chips ws-also__list">
         {shown.map((o) => (
           <li key={o.code}>
@@ -87,7 +88,7 @@ function AlsoIn({ entry }: { entry: LiveEntry }) {
         {more > 0 && (
           <li>
             <button type="button" className="chip ws-chip ws-also__more" onClick={() => setAll(true)}>
-              +{more} more
+              {tr(`+${more} more`, `還有 ${more} 種`)}
             </button>
           </li>
         )}
@@ -104,7 +105,7 @@ function Loading({ word, titleId }: { word: string; titleId: string }) {
         <div className="ws-hero__eyebrow">
           <span className="ws-badge ws-badge--live">
             <span className="ws-live-dot" />
-            Looking it up on Wiktionary…
+            {tr('Looking it up on Wiktionary…', '正在 Wiktionary 查詢…')}
           </span>
         </div>
         <h1 id={titleId} className="ws-word ws-shimmer" style={{ '--len': Math.max(3, [...word].length) } as React.CSSProperties}>
@@ -147,7 +148,7 @@ function Missing({ word, lang, titleId, error, onRetry }: { word: string; lang?:
         <div className="ws-hero__aura" aria-hidden />
         <motion.div className="ws-hero__eyebrow" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
           <span className="dot" />
-          {error ? 'Wiktionary is out of reach' : 'Not in the dictionary — yet'}
+          {error ? tr('Wiktionary is out of reach', '連不上 Wiktionary') : tr('Not in the dictionary — yet', '詞典裡還沒有')}
         </motion.div>
         <motion.h1
           id={titleId}
@@ -162,7 +163,16 @@ function Missing({ word, lang, titleId, error, onRetry }: { word: string; lang?:
         <motion.div className="ws-missing__body" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}>
           <p className="ws-missing__msg">
             {error ? (
-              <>We couldn’t reach Wiktionary just now, so this word’s story will have to wait. Check your connection and try again.</>
+              tr('We couldn’t reach Wiktionary just now, so this word’s story will have to wait. Check your connection and try again.', '眼下連不上 Wiktionary，這個字的故事得等一等。請檢查網路連線後再試一次。')
+            ) : isZh ? (
+              <>
+                Wiktionary 沒有 <em>「{word}」</em>的{langLabel}條目。
+                {foreign ? (
+                  <>請檢查拼字和附加符號，或<a className="ws-link" href={href.word(word)}>改查任何語言</a>。</>
+                ) : (
+                  '換個拼法試試，或看看這幾個字？'
+                )}
+              </>
             ) : (
               <>
                 Wiktionary has no {langLabel ? `${langLabel} ` : ''}entry for <em>“{word}”</em>.{' '}
@@ -189,15 +199,15 @@ function Missing({ word, lang, titleId, error, onRetry }: { word: string; lang?:
           <div className="ws-missing__actions">
             {error ? (
               <button type="button" className="btn" onClick={onRetry}>
-                Try again
+                {tr('Try again', '再試一次')}
               </button>
             ) : (
               <button type="button" className="btn" onClick={() => openSearch()}>
-                <IconSearch /> Search Etymon
+                <IconSearch /> {tr('Search Etymon', '搜尋 Etymon')}
               </button>
             )}
             <a className="btn btn--ghost" href={`https://en.wiktionary.org/w/index.php?search=${encodeURIComponent(word)}`} target="_blank" rel="noopener noreferrer">
-              Search Wiktionary <IconArrow dir="up-right" />
+              {tr('Search Wiktionary', '搜尋 Wiktionary')} <IconArrow dir="up-right" />
             </a>
           </div>
         </motion.div>

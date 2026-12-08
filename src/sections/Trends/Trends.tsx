@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { data, wordStream } from '../../data';
+import { isZh, tr } from '../../i18n';
 import type { StreamId, Word } from '../../data';
 import UsageChart from './UsageChart';
 import type { Series } from './UsageChart';
@@ -114,22 +115,24 @@ export default function Trends() {
       <section id="trends" className="section trends" aria-labelledby="trends-title">
         <div className="page">
           <motion.header className="section__head" {...rise}>
-            <p className="section__eyebrow">Chapter 4 · Popularity</p>
+            <p className="section__eyebrow">{tr('Chapter 4 · Popularity', '第 4 章 · 熱門程度')}</p>
             <h2 id="trends-title" className="section__title">
-              Words <em>rise</em>. Words fall.
+              {isZh ? <>詞彙<em>興起</em>，詞彙沒落</> : <>Words <em>rise</em>. Words fall.</>}
             </h2>
             <p className="section__lede">
-              Every word has a life: a first appearance, a heyday, and for some a long, slow goodbye. Put a few side by
-              side and watch their fortunes cross over thirteen centuries.
+              {tr(
+                'Every word has a life: a first appearance, a heyday, and for some a long, slow goodbye. Put a few side by side and watch their fortunes cross over thirteen centuries.',
+                '每個詞都有自己的一生：初次登場、風光一時，有些還要經歷漫長的告別。挑幾個擺在一起，看它們的命運在十三個世紀裡此起彼落。',
+              )}
             </p>
           </motion.header>
 
           {pool.length === 0 ? (
-            <p className="muted">Usage curves are on their way.</p>
+            <p className="muted">{tr('Usage curves are on their way.', '使用曲線即將推出。')}</p>
           ) : (
             <>
               {presets.length > 0 && (
-                <motion.div className="tr-presets" role="toolbar" aria-label="Stories to compare" {...rise} transition={{ ...rise.transition, delay: 0.1 }}>
+                <motion.div className="tr-presets" role="toolbar" aria-label={tr('Stories to compare', '可供比較的故事')} {...rise} transition={{ ...rise.transition, delay: 0.1 }}>
                   {presets.map((p) => (
                     <button
                       key={p.id}
@@ -155,10 +158,10 @@ export default function Trends() {
                       exit={{ opacity: 0, y: -6 }}
                       transition={{ duration: 0.3 }}
                     >
-                      {preset ? preset.blurb : 'Your own comparison. Hover the chart to read any year; click a name to open its story.'}
+                      {preset ? preset.blurb : tr('Your own comparison. Hover the chart to read any year; click a name to open its story.', '這是你自訂的比較。游標移到圖上可查看任一年份，點單字名稱可讀它的故事。')}
                     </motion.p>
                   </AnimatePresence>
-                  <div className="tr-legend" aria-label="Words on the chart">
+                  <div className="tr-legend" aria-label={tr('Words on the chart', '圖上的單字')}>
                     <AnimatePresence initial={false} mode="popLayout">
                       {series.map((s) => (
                         <motion.span
@@ -179,7 +182,7 @@ export default function Trends() {
                           <button
                             type="button"
                             onClick={() => remove(s.w.id)}
-                            aria-label={`Remove ${s.w.word}`}
+                            aria-label={tr(`Remove ${s.w.word}`, `移除 ${s.w.word}`)}
                             onFocus={() => setFocusId(s.w.id)}
                             onBlur={() => setFocusId(null)}
                           >
@@ -207,15 +210,17 @@ export default function Trends() {
                 <div className="tr-foot">
                   <p className="tr-note">
                     <span className="tr-note__mark" aria-hidden="true">*</span>
-                    Estimated shape of each word&rsquo;s popularity, relative to its own peak (100). Curves are hand-curated
-                    estimates, not measured frequencies: compare shapes and timing, not heights.
+                    {tr(
+                      'Estimated shape of each word’s popularity, relative to its own peak (100). Curves are hand-curated estimates, not measured frequencies: compare shapes and timing, not heights.',
+                      '各詞熱門程度的估計走勢，以該詞自身的高峰為 100。曲線是人工整理的估計值，並非實測詞頻：請比較走勢與時間點，不要比高低。',
+                    )}
                   </p>
-                  <div className="tr-scale" role="radiogroup" aria-label="Time scale">
+                  <div className="tr-scale" role="radiogroup" aria-label={tr('Time scale', '時間尺度')}>
                     <button type="button" role="radio" aria-checked={k === 1} className={k === 1 ? 'is-on' : ''} onClick={() => setK(1)}>
-                      Recent zoom
+                      {tr('Recent zoom', '放大近代')}
                     </button>
                     <button type="button" role="radio" aria-checked={k === 0} className={k === 0 ? 'is-on' : ''} onClick={() => setK(0)}>
-                      Even years
+                      {tr('Even years', '年份等距')}
                     </button>
                   </div>
                 </div>

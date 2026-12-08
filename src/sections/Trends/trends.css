@@ -507,3 +507,7 @@
   .tm__legend { display: none; }
   .tm__ticks button.is-minor { display: none; }
 }
+
+/* Chinese: no tracked-out small caps, and a touch larger than the Latin micro-type. */
+:lang(zh-Hant) :is(.tr-axis-label, .tr-eras__label) { font-size: 10.5px; letter-spacing: 0.04em; }
+:lang(zh-Hant) :is(.tr-tip__era, .tr-tip li.is-dim b, .tr-movers__head p, .tm__eyebrow, .tm__era, .tm__window) { font-size: 12px; letter-spacing: 0.04em; }

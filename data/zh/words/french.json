@@ -1,0 +1,1825 @@
+{
+  "pork": {
+    "gloss": "豬肉",
+    "story": "在田裡牠叫 swine 或 pig，上了 Norman 領主的餐桌就成了 porc。拉丁文 porcus 和古英語 fearh（小豬）出自同一個祖先；fearh 至今仍以 farrow 之形存在。porpoise（鼠海豚，字面是「豬魚」）也是一家人。",
+    "stages": {
+      "ine-pro|*pórḱos": {
+        "meaning": "小豬"
+      },
+      "la|porcus": {
+        "meaning": "豬"
+      },
+      "fro|porc": {
+        "meaning": "豬"
+      }
+    }
+  },
+  "mutton": {
+    "gloss": "成羊的肉",
+    "story": "古法語 moton 指的是活生生的羊，現代法語 mouton 依然如此，這個字大概源自凱爾特語。到了英語，它只剩下羊肉的意思，活羊 sheep 就留給牧羊人去管。「Mutton dressed as lamb」（老羊肉扮成嫩羔羊）這句話，從 1800 年代初起就一直用來嘲笑裝年輕的人。",
+    "stages": {
+      "la-med|multō": {
+        "meaning": "公羊、閹公羊（大概出自高盧語）"
+      },
+      "fro|moton": {
+        "meaning": "綿羊"
+      },
+      "enm|motoun": {
+        "meaning": "食用的羊肉"
+      }
+    }
+  },
+  "veal": {
+    "gloss": "小牛肉",
+    "story": "Walter Scott 的小說 Ivanhoe（1819）裡，弄臣 Wamba 把話講得很白：「Calf 先生也一樣，搖身變成 Monsieur de Veau；要人伺候照料時，牠是 Saxon 人，等到可以讓人享用了，就改取 Norman 名字。」拉丁文 vitulus 原意大概是「一歲的牲畜」。",
+    "stages": {
+      "ine-pro|*wet-": {
+        "meaning": "年"
+      },
+      "la|vitulus": {
+        "meaning": "小牛、一歲的牲畜"
+      },
+      "la|vitellus": {
+        "meaning": "幼小的牛犢"
+      }
+    }
+  },
+  "venison": {
+    "gloss": "鹿肉",
+    "story": "venison 字面上就是「狩獵」，出自拉丁文 vēnātiō。在中古英語裡，凡是獵來的野獸，肉都叫這個名字，野豬、野兔也算。後來意思才縮小到鹿，也就是 Norman 王室獵場中最尊貴的獵物。至於 deer，從前泛指任何動物。",
+    "stages": {
+      "la|vēnātiō": {
+        "meaning": "狩獵；獵物（出自 vēnārī，打獵）"
+      },
+      "enm|venisoun": {
+        "meaning": "任何獵獲動物的肉"
+      },
+      "en|venison": {
+        "meaning": "鹿肉"
+      }
+    }
+  },
+  "poultry": {
+    "gloss": "雞、鴨、鵝等家禽",
+    "story": "源頭是拉丁文 pullus，指任何幼小的動物，小雞、小馬都算。家禽販子 poulterer 賣的是 pullet（小母雞），他的貨就叫 poultry。表示「小、少」的同一個古老字根，在英語裡生出 few 和 foal，又經由拉丁文 pauper 生出 poor。",
+    "stages": {
+      "ine-pro|*peh₂w-": {
+        "meaning": "少、小"
+      },
+      "la|pullus": {
+        "meaning": "幼獸、小雞"
+      },
+      "fro|poulet": {
+        "meaning": "幼禽"
+      },
+      "fro|pouletrie": {
+        "meaning": "家禽；家禽販賣業"
+      }
+    }
+  },
+  "sausage": {
+    "gloss": "灌進腸衣裡的碎肉",
+    "story": "香腸就是用鹽保存的肉：晚期拉丁文 salsīcia，出自 salsus（「鹽漬的」）。它那些鹹味十足的親戚有 salad、sauce、salsa、salami，還有士兵領的 salary。",
+    "stages": {
+      "ine-pro|*seh₂l-": {
+        "meaning": "鹽"
+      },
+      "la|salsus": {
+        "meaning": "鹽漬的"
+      },
+      "la-lat|salsīcia": {
+        "meaning": "香腸"
+      },
+      "fro|saussiche": {
+        "note": "古法語北部方言"
+      }
+    }
+  },
+  "sauce": {
+    "gloss": "佐餐增味的醬汁",
+    "story": "鹽就是最早的醬料：拉丁文 salsa 原本只是「加了鹽的」。義大利語和西班牙語保留了 salsa 這個字形，法語把它變成 sauce，英語又添了 saucer，起初是盛醬汁的小碟子。",
+    "stages": {
+      "ine-pro|*seh₂l-": {
+        "meaning": "鹽"
+      },
+      "la|salsa": {
+        "meaning": "鹽漬食物（出自 salsus）"
+      }
+    }
+  },
+  "salad": {
+    "gloss": "生菜或葉菜做成的冷盤",
+    "story": "羅馬人用鹽水或鹹味醬汁拌生菜吃，herba salāta（「加鹽的青菜」）就這樣變成了 salad。Shakespeare 筆下的 Cleopatra 回想「my salad days, when I was green in judgment」（我青澀無知的年少歲月），此後 salad days 就一直指少不更事的年紀。",
+    "stages": {
+      "ine-pro|*seh₂l-": {
+        "meaning": "鹽"
+      },
+      "la-vul|*salāta (herba)": {
+        "meaning": "加了鹽的（青菜）"
+      }
+    }
+  },
+  "dinner": {
+    "gloss": "一天中的主餐，通常在晚上吃",
+    "story": "dinner 的原意其實是早餐。它來自古法語動詞 disner，再往上是拉丁文的「解除禁食」；在中世紀英格蘭，這是一天中第一頓正式的飯，將近中午才吃。隨著時髦人士的用餐時間越拖越晚，dinner 一路滑向傍晚；而出自同一個動詞的法語 déjeuner，則變成了午餐。",
+    "stages": {
+      "la-vul|*disiēiūnāre": {
+        "meaning": "結束禁食、吃早餐"
+      },
+      "fro|disner": {
+        "meaning": "用餐；一頓飯"
+      },
+      "enm|diner": {
+        "meaning": "一天中第一頓大餐，近中午時吃"
+      },
+      "en|dinner": {
+        "meaning": "主餐，在中午吃"
+      },
+      "en|dinner#2": {
+        "meaning": "晚餐"
+      }
+    }
+  },
+  "appetite": {
+    "gloss": "想吃東西的本能欲望；愛好",
+    "story": "拉丁文 petere 意為撲向、追求、直奔而去，所以 appetite 是一股飛撲向目標的渴望。petition、compete、repeat 背後都是這個動詞；同一字根還給了英語 feather，給了希臘語 pteron（「翅膀」），也就是 pterodactyl（翼手龍）裡的那一截。",
+    "stages": {
+      "ine-pro|*peth₂-": {
+        "meaning": "衝、飛"
+      },
+      "la|appetītus": {
+        "meaning": "對某物的渴望（出自 appetere，力求得到）"
+      }
+    }
+  },
+  "cuisine": {
+    "gloss": "烹飪風格、菜系",
+    "story": "cuisine 和 kitchen 是同一個拉丁字 coquīna，前後相隔一千年借了兩次。kitchen 跟著 Anglo-Saxons 一起來；cuisine 則是 18 世紀的食客帶進來的，他們希望法國菜聽起來就很法國。",
+    "stages": {
+      "ine-pro|*pekʷ-": {
+        "meaning": "烹煮、成熟"
+      },
+      "la-lat|coquīna": {
+        "meaning": "廚房（出自 coquere，烹煮）"
+      },
+      "fro|cuisine": {
+        "meaning": "廚房"
+      },
+      "fr|cuisine": {
+        "meaning": "廚房；烹飪"
+      },
+      "en|cuisine": {
+        "meaning": "烹飪風格"
+      }
+    }
+  },
+  "restaurant": {
+    "gloss": "付錢坐下來用餐的地方",
+    "story": "restaurant 最早是一道湯。1760 年代的巴黎，restaurant 指滋補元氣的肉湯，賣給身子嬌弱的客人，賣湯的店家便以招牌湯品為名。這個字的意思就是「讓人恢復元氣的」。",
+    "stages": {
+      "ine-pro|*steh₂-": {
+        "meaning": "站立"
+      },
+      "la|restaurāre": {
+        "meaning": "恢復、修復"
+      },
+      "fr|restaurant": {
+        "meaning": "滋補肉湯"
+      },
+      "fr|restaurant#2": {
+        "meaning": "餐館"
+      }
+    }
+  },
+  "chef": {
+    "gloss": "專業廚師，尤指餐廳的主廚",
+    "story": "chef 說穿了就是 chief：廚房的頭兒，是 chef de cuisine 的簡稱。早在五百年前，英語已經借過同一個古法語字，也就是 chief；後來法語的發音變了，英語又借了一次。",
+    "stages": {
+      "la|caput": {
+        "meaning": "頭"
+      },
+      "fro|chief": {
+        "meaning": "首腦、領袖"
+      },
+      "fr|chef de cuisine": {
+        "meaning": "廚房的頭領"
+      }
+    }
+  },
+  "cafe": {
+    "gloss": "供應咖啡和輕食的小餐館",
+    "story": "café 就是法語的「咖啡」，咖啡館乾脆拿自家飲料當店名，就像 restaurant 取名自一道湯。這個字源自阿拉伯語 qahwa，途經土耳其語 kahve 和義大利語 caffè。",
+    "stages": {
+      "ar|قَهْوَة (qahwa)": {
+        "meaning": "咖啡"
+      },
+      "ota|قهوه (kahve)": {
+        "meaning": "咖啡"
+      },
+      "it|caffè": {
+        "meaning": "咖啡"
+      },
+      "fr|café": {
+        "meaning": "咖啡；咖啡館"
+      },
+      "en|café": {
+        "meaning": "咖啡館"
+      }
+    }
+  },
+  "croissant": {
+    "gloss": "酥脆多層的彎月形麵包",
+    "story": "croissant 意為「新月」，也就是漸盈的、正在「長大」的月亮。民間盛傳這是維也納麵包師為了慶祝 1683 年擊退鄂圖曼圍城而發明的，但毫無證據。這款點心其實脫胎自奧地利的 kipferl：1830 年代末起，一家維也納麵包店在巴黎販售它，後來再用法式手法改造而成。",
+    "stages": {
+      "ine-pro|*ḱreh₁-": {
+        "meaning": "生長"
+      },
+      "la|crēscere": {
+        "meaning": "生長"
+      },
+      "fro|creissant": {
+        "meaning": "增長中的；漸盈的月亮"
+      },
+      "fr|croissant": {
+        "meaning": "新月；彎月形麵包捲"
+      }
+    }
+  },
+  "biscuit": {
+    "gloss": "扁平酥脆的小餅乾（在美國則指鬆軟的小麵包）",
+    "story": "bis-cuit 字面上就是「烤兩次」：把又乾又硬的麵包再烤一回，好撐過漫長的航程。英語長年拼作 bisket，後來恢復了法語拼法，卻沒跟著改成法語發音。在美國，biscuit 是鬆軟的；英國人說的 biscuit，美國人叫 cookie。",
+    "stages": {
+      "ine-pro|*pekʷ-": {
+        "meaning": "烹煮"
+      },
+      "la|bis coctus": {
+        "meaning": "烤兩次的"
+      },
+      "enm|bysquyte": {
+        "meaning": "烤過兩次的麵包"
+      }
+    }
+  },
+  "porpoise": {
+    "gloss": "吻部圓鈍的小型齒鯨（鼠海豚）",
+    "story": "porpoise 就是「豬魚」，或許是因為牠身形圓胖、嘴巴鈍鈍的。中世紀拉丁文也叫牠 porcus marīnus（「海豬」），中世紀的廚子則樂得把牠當魚端上桌。",
+    "stages": {
+      "ine-pro|*pórḱos": {
+        "meaning": "小豬"
+      },
+      "la-vul|*porcopiscis": {
+        "meaning": "豬魚（porcus + piscis）"
+      }
+    }
+  },
+  "gourmet": {
+    "gloss": "美食美酒的鑑賞家",
+    "story": "gourmet 出身卑微。古法語 groumet 是僕役，尤其是酒商身邊替存貨試味的幫手。受了 gourmand（「貪吃鬼」）的影響，這名酒僮搖身變成品味高雅的鑑賞家。",
+    "stages": {
+      "fro|groumet": {
+        "meaning": "僕役；酒商的幫手"
+      },
+      "fr|gourmet": {
+        "meaning": "美酒佳餚的鑑賞家"
+      }
+    }
+  },
+  "ballet": {
+    "gloss": "有固定舞步、配樂與服裝的劇場舞蹈藝術",
+    "story": "ballet 是「小小的舞」，源自義大利語 balletto，在法國宮廷裡臻於完美。1653 年，Louis XIV 在 Ballet de la Nuit 中扮演旭日，這個角色讓他得了「太陽王」之名；1661 年他又創立皇家舞蹈學院。芭蕾術語清一色是法語，原因就在這裡。",
+    "stages": {
+      "la-lat|ballāre": {
+        "meaning": "跳舞"
+      },
+      "it|balletto": {
+        "meaning": "小舞"
+      }
+    }
+  },
+  "deja-vu": {
+    "gloss": "眼前此刻似曾經歷過的感覺",
+    "story": "那種「這一刻我好像活過」的詭異感覺，用的是法語的「已經看過」來命名。這個詞據信出自靈異研究者 Émile Boirac，英語在 1900 年代初採用。",
+    "stages": {
+      "ine-pro|*weyd-": {
+        "meaning": "看見"
+      },
+      "la|vidēre": {
+        "meaning": "看見"
+      },
+      "fr|déjà vu": {
+        "meaning": "已經看過"
+      }
+    }
+  },
+  "rendezvous": {
+    "gloss": "約定時間地點的會面",
+    "story": "它先是一道軍令，後來才有了浪漫氣息：rendez-vous 意為「各自報到」，是命令部隊集合的口令。1960 年代起，它也指兩艘太空船在軌道上會合。至於 rendre，則出自拉丁文 reddere（「歸還」）。",
+    "stages": {
+      "ine-pro|*deh₃-": {
+        "meaning": "給"
+      },
+      "la|reddere": {
+        "meaning": "歸還（re- + dare）"
+      },
+      "fro|rendre": {
+        "meaning": "歸還、交出"
+      },
+      "frm|rendez-vous": {
+        "meaning": "全體報到！"
+      },
+      "en|rendezvous": {
+        "meaning": "部隊集結地點"
+      },
+      "en|rendezvous#2": {
+        "meaning": "約會、會面"
+      }
+    }
+  },
+  "entrepreneur": {
+    "gloss": "創辦並經營事業、承擔財務風險的人",
+    "story": "entrepreneur 就是「接下」一樁事業的人，同一個法語動詞也生出了 enterprise。它在 1820 年代最早的英語意思是音樂會或戲劇的主辦人。至於經濟學家口中勇於冒險的創業者（Richard Cantillon 在 1700 年代便已描述過），要到 1850 年前後才登場。",
+    "stages": {
+      "ine-pro|*gʰend-": {
+        "meaning": "抓取、拿取"
+      },
+      "la|prehendere": {
+        "meaning": "抓住"
+      },
+      "fro|entreprendre": {
+        "meaning": "著手進行"
+      },
+      "fr|entrepreneur": {
+        "meaning": "承辦事情的人"
+      },
+      "en|entrepreneur": {
+        "meaning": "音樂會與表演的主辦人"
+      },
+      "en|entrepreneur#2": {
+        "meaning": "創業家"
+      }
+    }
+  },
+  "souvenir": {
+    "gloss": "紀念某地或某事的物品",
+    "story": "souvenir 在法語裡是「記得」，字面上是「從底下浮上來」，浮到心頭。紀念品就是一段可以帶回家的回憶。它的拉丁字根還生出了 venue、event、adventure，在英語本土則是 come。",
+    "stages": {
+      "ine-pro|*gʷem-": {
+        "meaning": "來"
+      },
+      "la|subvenīre": {
+        "meaning": "浮現；浮上心頭"
+      },
+      "fro|sovenir": {
+        "meaning": "記得"
+      },
+      "fr|souvenir": {
+        "meaning": "回憶；紀念品"
+      },
+      "en|souvenir": {
+        "meaning": "紀念、追憶"
+      },
+      "en|souvenir#2": {
+        "meaning": "紀念品"
+      }
+    }
+  },
+  "bus": {
+    "gloss": "行駛固定路線的大型載客車輛",
+    "story": "1820 年代，Nantes 開始有一種公共馬車，叫作 voitures omnibus，意思是「大家的車」。一般的說法是，名字來自終點站旁一家帽店，店主 Monsieur Omnès 在招牌上玩了個雙關：「Omnès Omnibus」。倫敦在 1829 年有了 omnibus，到 1832 年就被砍成 bus：一個拉丁文的格位字尾，就這麼獨立成了單字。",
+    "stages": {
+      "la|omnibus": {
+        "meaning": "給所有人（omnis 的複數與格）"
+      },
+      "fr|voiture omnibus": {
+        "meaning": "大眾公用的馬車"
+      }
+    }
+  },
+  "judge": {
+    "gloss": "在法庭上裁決案件的官員",
+    "story": "拉丁文 iūdex 是「宣說法律的人」：iūs（法）加上 dīcere（說）。「說」的那一半生出 verdict 和 dictionary；「法」的那一半生出 justice、jury 和 injury（原指違法加諸他人的不義）。",
+    "stages": {
+      "ine-pro|*deyḱ-": {
+        "meaning": "指示、指出"
+      },
+      "la|iūdex": {
+        "meaning": "法官（iūs，法 + dīcere，說）"
+      }
+    }
+  },
+  "jury": {
+    "gloss": "宣誓後對案件作出裁決的一群人",
+    "story": "jury 是一群宣過誓的人：盎格魯-諾曼語 juree，出自拉丁文 iūrāre（「發誓」），perjury（偽證）也由此而來。jury-rigged 則是另一個字：水手口中的「jury masts」（應急桅杆）來源不明。",
+    "stages": {
+      "la|iūrāre": {
+        "meaning": "發誓（出自 iūs，法）"
+      },
+      "la-med|iūrāta": {
+        "meaning": "宣誓過的團體"
+      },
+      "fro|juree": {
+        "meaning": "誓言；調查"
+      }
+    }
+  },
+  "court": {
+    "gloss": "審理案件的場所；君主的宮廷",
+    "story": "拉丁文 cohors 原是農家院子、一塊圍起來的地；後來指駐紮其中的部隊，再指任何隨從。國王的宮廷、執行正義的法庭，都是從那方院子裡長出來的。同一字根給了英語 yard 和 garden，還有拉丁文 hortus，也就是 horticulture 裡的那一截。",
+    "stages": {
+      "ine-pro|*gʰer-": {
+        "meaning": "抓握、圍住"
+      },
+      "la|cohors, cohortis": {
+        "meaning": "圍起的院子；隨從"
+      }
+    }
+  },
+  "courtesy": {
+    "gloss": "禮貌體貼的舉止",
+    "story": "courtesy 原是宮廷裡的行為規範，也就是宮廷中人該有的風度。屈膝禮 curtsy 其實是同一個字，到 1500 年代已在口語裡磨成那副模樣。",
+    "stages": {
+      "ine-pro|*gʰer-": {
+        "meaning": "圍住"
+      },
+      "la|cohors": {
+        "meaning": "圍起的院子；隨從"
+      },
+      "fro|corteisie": {
+        "meaning": "宮廷禮儀"
+      }
+    }
+  },
+  "crime": {
+    "gloss": "違法行為",
+    "story": "拉丁文 crīmen 起初是指控，是別人加在你頭上的罪名，後來才指那樁行為本身。早期英語用 crime 泛指罪惡；「觸犯法律」的法律意義到 1300 年代才定型。",
+    "stages": {
+      "la|crīmen": {
+        "meaning": "指控、罪狀；過失"
+      },
+      "enm|crime": {
+        "meaning": "罪惡"
+      },
+      "en|crime": {
+        "meaning": "依法應受懲罰的行為"
+      }
+    }
+  },
+  "justice": {
+    "gloss": "公平對待；司法",
+    "story": "這是最早進入英語的法語詞之一，1140 年前後就有紀錄，比大部分隨 Norman 人湧入的詞早了一個世代。起初它既指正義本身，也指執掌司法的官員。它的拉丁字根 iūs 還生出 just、jury、judge 和 injury。",
+    "stages": {
+      "la|iūstitia": {
+        "meaning": "正直、公道（出自 iūs，法）"
+      },
+      "enm|justise": {
+        "meaning": "司法官員；司法"
+      }
+    }
+  },
+  "parliament": {
+    "gloss": "制定國家法律的民選議會",
+    "story": "parliament 就是「一場談話」，來自法語 parler（「說話」），再往上可追到希臘語 parabolē（比喻、寓言）。Chaucer 的 Parlement of Foules（約 1382 年）寫群鳥在聖瓦倫丁節擇偶的一場辯論，是最早把情人節和愛情連在一起的文字之一。",
+    "stages": {
+      "grc|παραβολή (parabolḗ)": {
+        "meaning": "比喻"
+      },
+      "la-lat|parabola": {
+        "meaning": "言談、寓言"
+      },
+      "fro|parler": {
+        "meaning": "說話"
+      },
+      "fro|parlement": {
+        "meaning": "談話；會議"
+      },
+      "en|parliament": {
+        "note": "拼法依循中世紀拉丁文 parliamentum"
+      }
+    }
+  },
+  "government": {
+    "gloss": "治理國家或州邦的一群人",
+    "story": "治理原本就是掌舵：希臘語 kybernan 指駕船領航，拉丁文借去成了 gubernāre。1948 年，Norbert Wiener 回頭取用同一個希臘字，把一門學問命名為 cybernetics（控制論），所以每個 cyber- 開頭的字都是 government 的表親。",
+    "stages": {
+      "grc|κυβερνάω (kubernáō)": {
+        "meaning": "掌舵駕船"
+      },
+      "la|gubernāre": {
+        "meaning": "掌舵；統治"
+      },
+      "fro|governer": {
+        "meaning": "治理"
+      },
+      "enm|governement": {
+        "meaning": "治理的行為"
+      }
+    }
+  },
+  "prison": {
+    "gloss": "關押罪犯的建築",
+    "story": "prison 起初指逮人這個動作（拉丁文 prehēnsiō，「抓住」），後來才指那棟建築。同一個「抓」的字根還生出 comprehend（抓住一個概念）、apprentice 和 entrepreneur，經由古諾斯語則生出 get。",
+    "stages": {
+      "ine-pro|*gʰend-": {
+        "meaning": "抓取、拿取"
+      },
+      "la|prehēnsiō": {
+        "meaning": "抓捕、逮捕"
+      },
+      "fro|prisun": {
+        "meaning": "囚禁狀態"
+      },
+      "enm|prisun": {
+        "meaning": "監禁"
+      },
+      "enm|prisoun": {
+        "meaning": "監獄"
+      }
+    }
+  },
+  "sovereign": {
+    "gloss": "最高統治者，尤指君主",
+    "story": "sovereign 裡頭根本沒有「reign」。它來自通俗拉丁文 *superānus（「在上位者」），那個 -g- 是偷偷混進來的，因為人們想當然耳地認為君主一定要 reign（在位）。義大利語把同一個字變成了 soprano，也就是最高的聲部。",
+    "stages": {
+      "la|super": {
+        "meaning": "在上"
+      },
+      "la-vul|*superānus": {
+        "meaning": "首要的、主要的"
+      }
+    }
+  },
+  "duke": {
+    "gloss": "地位僅次於親王的最高爵位貴族",
+    "story": "拉丁文 dux 就是領頭的人，尤指將軍。英格蘭自己還沒有公爵之前，英語早就用 duke 稱呼外國君侯了：第一位英格蘭公爵是黑太子 Edward，1337 年受封為 Cornwall 公爵。Mussolini 的頭銜 Il Duce 也是同一個字。",
+    "stages": {
+      "ine-pro|*dewk-": {
+        "meaning": "引領"
+      },
+      "la|dux, ducis": {
+        "meaning": "領袖、將軍"
+      }
+    }
+  },
+  "verdict": {
+    "gloss": "法庭案件中對事實爭點的裁定",
+    "story": "verdict 是陪審團的「真話」：盎格魯-諾曼語 verdit，出自中世紀拉丁文 vērēdictum。1500 年前後，學者把拉丁文的 c 塞了回去，verdit 便成了 verdict。",
+    "stages": {
+      "ine-pro|*deyḱ-": {
+        "meaning": "指示；宣告"
+      },
+      "la-med|vērēdictum": {
+        "meaning": "真實的話（vērē，確實地 + dictum，所說的）"
+      },
+      "en|verdict": {
+        "note": "拼法重新拉丁化"
+      }
+    }
+  },
+  "mortgage": {
+    "gloss": "以房產作擔保的購屋貸款",
+    "story": "mortgage 是一紙「死亡抵押」。17 世紀法學家 Sir Edward Coke 的經典解釋是：不論結局如何，這筆交易都會「死去」，要嘛債務還清而告終，要嘛借款人還不出錢，土地從此永遠失去。",
+    "stages": {
+      "ine-pro|*mer-": {
+        "meaning": "死"
+      },
+      "la|mortuus": {
+        "meaning": "死的"
+      },
+      "fro|mort gage": {
+        "meaning": "死的抵押"
+      }
+    }
+  },
+  "danger": {
+    "gloss": "受到傷害的可能",
+    "story": "danger 從前的意思是權力：領主對領地內人民的支配權。「in someone's danger」就是任人宰割，意思再往前一滑，便成了危險本身。它大概可以追溯到拉丁文 dominus（一家之主）。",
+    "stages": {
+      "ine-pro|*dem-": {
+        "meaning": "房屋"
+      },
+      "la|dominus": {
+        "meaning": "一家之主、領主"
+      },
+      "la-vul|*dominiārium": {
+        "meaning": "領主權、權力"
+      },
+      "fro|dangier": {
+        "meaning": "權力、支配；加害的權力"
+      },
+      "enm|daunger": {
+        "meaning": "權力、控制"
+      },
+      "en|danger": {
+        "meaning": "蒙受傷害的可能"
+      }
+    }
+  },
+  "dungeon": {
+    "gloss": "城堡裡陰暗的地下牢房",
+    "story": "dungeon 原是領主的高塔，也就是城堡中心的主樓，出自中世紀拉丁文 domniō（「領主權」）。囚犯被關在塔的深處，這個名字也就跟著沉到地底。法語 donjon 至今仍指城堡主樓。",
+    "stages": {
+      "ine-pro|*dem-": {
+        "meaning": "房屋"
+      },
+      "la|dominus": {
+        "meaning": "領主"
+      },
+      "la-med|domniō": {
+        "meaning": "領主之塔"
+      },
+      "fro|donjon": {
+        "meaning": "城堡的大塔、主樓"
+      },
+      "enm|donjoun": {
+        "meaning": "城堡主樓"
+      },
+      "en|dungeon": {
+        "meaning": "地下囚室"
+      }
+    }
+  },
+  "sir": {
+    "gloss": "對男子的敬稱；騎士的頭銜",
+    "story": "sir 是拉丁文 senior（「較年長的」）被幾百年的客套話磨出來的模樣：senior 變成古法語 sire，sire 在英語裡的弱讀形式就成了 sir。西班牙語 señor、義大利語 signor、法語 monsieur，全都是同一位受人尊敬的「長者」。",
+    "stages": {
+      "ine-pro|*sen-": {
+        "meaning": "老"
+      },
+      "la|senior": {
+        "meaning": "較年長的"
+      },
+      "fro|sire": {
+        "meaning": "主君"
+      },
+      "enm|sir": {
+        "meaning": "（sire 的弱讀形式）"
+      }
+    }
+  },
+  "treason": {
+    "gloss": "背叛國家或君主的罪行",
+    "story": "treason 和 tradition 是同一個拉丁字 trāditiō（「交出去」）。tradition 是把珍貴的東西傳下去；treason 是把自己的主君交到敵人手上。",
+    "stages": {
+      "ine-pro|*deh₃-": {
+        "meaning": "給"
+      },
+      "la|trāditiō": {
+        "meaning": "交付"
+      }
+    }
+  },
+  "noble": {
+    "gloss": "貴族的；品格高尚的",
+    "story": "noble 原意是「可被認識的」（古拉丁文 gnōbilis），引申為有名望：人人都認得的那種人。反義詞 ignōbilis 就是沒沒無聞的平民。脫落的那個 g，在表親 know 和 ignore 身上還看得到。",
+    "stages": {
+      "ine-pro|*ǵneh₃-": {
+        "meaning": "知道"
+      },
+      "la|nōbilis": {
+        "meaning": "可認識的；知名的；出身高貴的（古拉丁文 gnōbilis）"
+      }
+    }
+  },
+  "quaint": {
+    "gloss": "別緻有趣或古色古香的",
+    "story": "quaint 來自拉丁文 cognitus（「已知的」），和 cognition 是同一個字，最初的意思是聰明、有智慧或狡猾。它一路晃過「精巧」和「奇特」，直到 1790 年代才在「古雅可愛」上落腳。",
+    "stages": {
+      "ine-pro|*ǵneh₃-": {
+        "meaning": "知道"
+      },
+      "la|cognitus": {
+        "meaning": "已知的"
+      },
+      "fro|cointe": {
+        "meaning": "聰明、有智慧；優雅"
+      },
+      "enm|queynte": {
+        "meaning": "狡猾、聰明"
+      },
+      "en|quaint": {
+        "meaning": "精巧、別出心裁"
+      },
+      "en|quaint#2": {
+        "meaning": "古雅可愛"
+      }
+    }
+  },
+  "royal": {
+    "gloss": "國王或女王的、王室的",
+    "story": "royal 和 regal 是雙胞胎，都出自拉丁文 rēgālis。royal 取道法語繞了遠路，半途把 g 弄丟了；regal 幾乎是直接從拉丁文過來的。loyal 和 legal 的遭遇一模一樣。",
+    "stages": {
+      "ine-pro|*h₃reǵ-": {
+        "meaning": "直線前進；統治"
+      },
+      "la|rēgālis": {
+        "meaning": "國王的"
+      }
+    }
+  },
+  "reign": {
+    "gloss": "君主在位期間",
+    "story": "來自拉丁文 rēgnum（王權），和 rēx（國王）、regal 一樣建立在 rēg- 之上。別把它和 rein（韁繩）搞混，後者出自拉丁文 retinēre（「勒住」）：給人「free rein」（放任自由）是騎馬的比喻，跟王權無關。",
+    "stages": {
+      "ine-pro|*h₃reǵ-": {
+        "meaning": "統治"
+      },
+      "la|rēgnum": {
+        "meaning": "王權、王國"
+      }
+    }
+  },
+  "realm": {
+    "gloss": "王國；活動或興趣的領域",
+    "story": "realm 來自拉丁文 regimen（「統治」，與 regime、regiment 是表親），在古法語中又受 reial（「王室的」）影響而改了模樣。凡是君主統治所及，就是他的 realm。",
+    "stages": {
+      "ine-pro|*h₃reǵ-": {
+        "meaning": "統治"
+      },
+      "la|regimen": {
+        "meaning": "統治、治理"
+      },
+      "fro|realme, reaume": {
+        "note": "受 reial（王室的）影響而改形"
+      }
+    }
+  },
+  "rule": {
+    "gloss": "規範行為的準則；控制或統治",
+    "story": "拉丁文 rēgula 是畫線用的直棍，修道院的 rule（會規）就是一條筆直的生活之路。所以 ruler 既是君主，也是尺。",
+    "stages": {
+      "ine-pro|*h₃reǵ-": {
+        "meaning": "直線前進"
+      },
+      "la|rēgula": {
+        "meaning": "直棍、尺；模範"
+      },
+      "enm|reule": {
+        "meaning": "修會的會規"
+      }
+    }
+  },
+  "loyal": {
+    "gloss": "堅定不移地支持的、忠誠的",
+    "story": "loyal 就是換上法國衣裳的 legal。兩者都出自拉丁文 lēgālis（「法律的」），但 loyal 在途經古法語時轉為「忠實」之意：像受法律約束一樣信守諾言。英語更早之前已經借過一次，成了 leal，至今仍活在低地蘇格蘭語裡。",
+    "stages": {
+      "la|lēgālis": {
+        "meaning": "法律的（出自 lēx，法律）"
+      },
+      "fro|loial": {
+        "meaning": "忠實的"
+      }
+    }
+  },
+  "sure": {
+    "gloss": "有信心的；確定的",
+    "story": "sure 和 secure 是拉丁文 sēcūrus（「無憂無慮」）的雙式詞。sure 走法語那條路，一路磨短了；secure 則是兩百年後直接從拉丁文新借來的。",
+    "stages": {
+      "la|sēcūrus": {
+        "meaning": "無憂的"
+      }
+    }
+  },
+  "count": {
+    "gloss": "計算總數；依序數數",
+    "story": "count 和 compute 是同一個拉丁動詞 computāre：一個被法語磨得光滑，一個在 1630 年代直接從拉丁文借來。法語 conter 兼有「計數」和「講故事」（conte）兩義，recount 由此而來。至於貴族頭銜的 count（伯爵）是另一個字，出自拉丁文 comes（「同伴」）。",
+    "stages": {
+      "la|computāre": {
+        "meaning": "合計"
+      },
+      "fro|conter": {
+        "meaning": "加總；講故事"
+      }
+    }
+  },
+  "ransom": {
+    "gloss": "贖回俘虜所索取的金錢",
+    "story": "ransom 和 redemption 是同一個拉丁字 redēmptiō（「買回來」）：一個取道法語，一個直接來自拉丁文。對獅心王 Richard 來說，「國王的贖金」可不是什麼修辭：1194 年他從德國的囚禁中獲釋，英格蘭付出了十萬馬克白銀的沉重代價。",
+    "stages": {
+      "la|redēmptiō": {
+        "meaning": "買回"
+      }
+    }
+  },
+  "army": {
+    "gloss": "有組織的陸上作戰武力",
+    "story": "army 起初是中世紀拉丁文 armāta（「武裝的（部隊）」），和西班牙語 armada 是同一個字，而英語用 armada 指戰艦艦隊。拉丁文 arma（「裝備、配件」）出自一個意為「拼合」的字根，art、arm 和 harmony 也由此而來。",
+    "stages": {
+      "ine-pro|*h₂er-": {
+        "meaning": "拼合"
+      },
+      "la|arma": {
+        "meaning": "武器、裝備"
+      },
+      "la-med|armāta": {
+        "meaning": "武裝部隊"
+      },
+      "fro|armee": {
+        "meaning": "武裝遠征"
+      },
+      "en|army": {
+        "meaning": "有組織的陸軍"
+      }
+    }
+  },
+  "navy": {
+    "gloss": "一國的戰艦與海軍官兵",
+    "story": "在 Chaucer 的年代，navy 指任何船隊，商船也算在內。到了 1500 年代，常備的王家艦隊日益壯大，它才專指國家的海上武力。navy blue（海軍藍）是 1840 年代依英國海軍制服的深藍色命名的。",
+    "stages": {
+      "ine-pro|*neh₂u-": {
+        "meaning": "船"
+      },
+      "la|nāvis": {
+        "meaning": "船"
+      },
+      "la-vul|*nāvia": {
+        "meaning": "船隊"
+      },
+      "fro|navie": {
+        "meaning": "船隊、船舶"
+      },
+      "enm|navie": {
+        "meaning": "任何船隊"
+      },
+      "en|navy": {
+        "meaning": "一國的戰艦"
+      }
+    }
+  },
+  "soldier": {
+    "gloss": "在軍隊中服役的人",
+    "story": "soldier 是拿錢打仗的人，圖的是一枚 solidus，也就是羅馬帝國晚期那種扎實的金幣。這枚金幣的名字至今仍活在義大利語 soldo（「錢」）裡，也活在英國先令的舊縮寫 s 上。",
+    "stages": {
+      "ine-pro|*solh₂-": {
+        "meaning": "完整的"
+      },
+      "la-lat|solidus": {
+        "meaning": "實心金幣"
+      },
+      "fro|soudier": {
+        "meaning": "受雇當兵的人"
+      }
+    }
+  },
+  "battle": {
+    "gloss": "武裝部隊之間的戰鬥",
+    "story": "追根究柢，battle 就是一頓敲打。晚期拉丁文 battuālia 指士兵和角鬥士的操練，出自 battuere（「擊打」），後者可能是高盧語詞。combat、debate、batter、battery、battalion 敲的都是同一面鼓。",
+    "stages": {
+      "la|battuere": {
+        "meaning": "擊打（可能出自高盧語）"
+      },
+      "la-lat|battuālia": {
+        "meaning": "格鬥與劍術操練"
+      }
+    }
+  },
+  "enemy": {
+    "gloss": "敵視他人的人；敵軍",
+    "story": "enemy 不過就是「非朋友」：拉丁文 inimīcus，由 in- 加 amīcus 組成。amicable、amiable 和 amateur（因熱愛而做某事的人）則站在家族裡友善的那一邊。",
+    "stages": {
+      "la|inimīcus": {
+        "meaning": "敵對的；敵人（in-，不 + amīcus，朋友）"
+      }
+    }
+  },
+  "dainty": {
+    "gloss": "小巧精緻的",
+    "story": "dainty 就是帶著 Norman 腔的 dignity。拉丁文 dignitās（「價值」）變成古法語 deintié，指珍貴的東西，尤其是一口上好的佳餚；後來形容詞的意思就成了嬌小、細緻、講究。",
+    "stages": {
+      "la|dignitās": {
+        "meaning": "有價值、價值"
+      },
+      "fro|deintié": {
+        "meaning": "價值；珍饈"
+      },
+      "enm|deinte": {
+        "meaning": "敬重；美味佳餚"
+      },
+      "en|dainty": {
+        "meaning": "細緻、秀麗"
+      }
+    }
+  },
+  "poison": {
+    "gloss": "進入體內會造成傷害或死亡的物質",
+    "story": "poison 從前只是「飲料」的文雅說法：拉丁文 pōtiō，potion 和 potable 也由此而來。下毒者的那些飲料壞了它的名聲，等到 1200 年前後進入英語時，它指的已經是一杯致命的藥水。",
+    "stages": {
+      "la|pōtiō": {
+        "meaning": "飲料"
+      },
+      "fro|poison": {
+        "meaning": "飲料；藥水；毒飲"
+      },
+      "enm|poisoun": {
+        "meaning": "致命的藥水"
+      }
+    }
+  },
+  "curfew": {
+    "gloss": "規定某一時刻後必須留在室內的禁令",
+    "story": "curfew 意為「蓋上火」。中世紀城鎮每晚敲鐘，提醒大家把爐火封好或蓋住過夜；在木屋櫛比的街巷裡，這是很明智的防範。流傳甚廣的說法是征服者 William 為了壓制 Saxon 人才實施宵禁，這一點很可疑。",
+    "stages": {
+      "la|cooperīre + focus": {
+        "meaning": "覆蓋 + 爐灶"
+      },
+      "fro|covrefeu": {
+        "meaning": "蓋火！"
+      },
+      "enm|curfeu": {
+        "meaning": "晚間封火的信號"
+      },
+      "en|curfew": {
+        "meaning": "禁止外出令"
+      }
+    }
+  },
+  "kerchief": {
+    "gloss": "包頭或圍頸的方巾",
+    "story": "kerchief 就是「蓋頭巾」：古法語 couvrechief。人們開始在手裡拿一條小的之後，它就成了 handkerchief，字面上是「手持的蓋頭巾」。",
+    "stages": {
+      "la|caput": {
+        "meaning": "頭"
+      },
+      "fro|couvrechief": {
+        "meaning": "頭巾（covrir，覆蓋 + chief，頭）"
+      },
+      "en|handkerchief": {
+        "meaning": "拿在手上的方巾"
+      }
+    }
+  },
+  "chief": {
+    "gloss": "首領或統治者；組織的首腦",
+    "story": "chief 就是被法語磨舊了的 caput（「頭」）：一群人的頭頭。achieve 是把事情帶到「頂頭」，mischief 則是沒好下場。chef 是同一個字，五百年後又借了一次。",
+    "stages": {
+      "la|caput": {
+        "meaning": "頭"
+      },
+      "la-vul|*capum": {
+        "meaning": "頭"
+      },
+      "fro|chief": {
+        "meaning": "頭；首領"
+      }
+    }
+  },
+  "cattle": {
+    "gloss": "農場飼養的牛",
+    "story": "cattle、chattel、capital 本是同一個字：中世紀拉丁文 capitāle（「財產」），因為農人的財富是按「頭」數的。Norman 形式生出 cattle，巴黎形式生出 chattel，拉丁文形式生出 capital。直到 1500 年前後，cattle 才縮小到專指牛。",
+    "stages": {
+      "la|caput": {
+        "meaning": "頭"
+      },
+      "la-med|capitāle": {
+        "meaning": "財產、財富"
+      },
+      "fro|chatel": {
+        "meaning": "財產",
+        "note": "法語中部方言形式"
+      },
+      "xno|catel": {
+        "meaning": "財產",
+        "note": "Norman 法語形式"
+      },
+      "enm|catel": {
+        "meaning": "財產、財富"
+      },
+      "en|cattle": {
+        "meaning": "牛、牲口"
+      }
+    }
+  },
+  "sirloin": {
+    "gloss": "牛腰肉中最上等的部位",
+    "story": "sirloin 不過是「腰肉上方」那一塊（法語 sur）。拼成「sir」是後來的事，傳說也跟著來了：某位英格蘭國王（Henry VIII、James I、Charles II 都有人點名）太愛某塊牛肉，乾脆冊封它為「Sir Loin」。這純屬虛構。",
+    "stages": {
+      "la|super + lumbus": {
+        "meaning": "在上 + 腰"
+      },
+      "fro|surlonge": {
+        "meaning": "腰肉上部"
+      }
+    }
+  },
+  "pedigree": {
+    "gloss": "血統世系；動物的血統紀錄",
+    "story": "pedigree 原來是鶴的腳爪。中世紀的譜系學家用三道從一點岔出的弧線畫家族世系，模樣就像鶴留下的足印，法語叫 pied de grue。",
+    "stages": {
+      "ine-pro|*pṓds": {
+        "meaning": "腳"
+      },
+      "la|pēs, pedis": {
+        "meaning": "腳"
+      },
+      "fro|pié de grue": {
+        "meaning": "鶴足"
+      }
+    }
+  },
+  "budget": {
+    "gloss": "收支計畫、預算",
+    "story": "budget 原是一只小皮袋。1733 年，一本嘲諷首相 Robert Walpole 的小冊子 The Budget Opened，把他畫成打開百寶袋的江湖郎中，從此英國財政大臣提出預算就叫「open the budget」。bulge（鼓起）也出自同一只高盧皮袋。",
+    "stages": {
+      "cel-gau|*bulga": {
+        "meaning": "皮袋"
+      },
+      "la|bulga": {
+        "meaning": "皮袋"
+      },
+      "frm|bougette": {
+        "meaning": "小皮袋、錢包"
+      },
+      "enm|bowgette": {
+        "meaning": "小囊袋"
+      },
+      "en|budget": {
+        "meaning": "財政部的年度報告"
+      }
+    }
+  },
+  "jeopardy": {
+    "gloss": "蒙受損失、傷害或失敗的危險",
+    "story": "jeopardy 原是一局勝負各半的遊戲：古法語 jeu parti。早期英語用它指一道棋局難題，而從「機會對半」到危險，只有一步之遙。拉丁文 iocus（「玩笑」）還生出 joke 和 juggler。",
+    "stages": {
+      "la|iocus + partītus": {
+        "meaning": "遊戲 + 分開的"
+      },
+      "fro|jeu parti": {
+        "meaning": "均分的遊戲；勝負各半"
+      },
+      "enm|iuparti": {
+        "meaning": "棋局難題；勝負未定"
+      },
+      "en|jeopardy": {
+        "meaning": "危險、風險"
+      }
+    }
+  },
+  "petty": {
+    "gloss": "無足輕重的；心胸狹窄的",
+    "story": "petty 就是穿上英語拼法的法語 petit（「小」）。法律上用它指較輕的事物（petty larceny、petty sessions、petty jury），到 1500 年代又能形容人小心眼。petite 是同一個字，帶著原封不動的法式優雅又借了一次。",
+    "stages": {
+      "fro|petit": {
+        "meaning": "小"
+      },
+      "enm|petit": {
+        "meaning": "小"
+      },
+      "en|petty": {
+        "meaning": "次要的、瑣碎的"
+      }
+    }
+  },
+  "villain": {
+    "gloss": "惡人；故事裡的反派",
+    "story": "villain 原是在羅馬 villa（莊園）幹活的長工，也就是農民。勢利的 Norman 領主認定鄉下人粗鄙又邪惡，這個字便跟著他們的偏見一起沉淪。中世紀農奴 villein 就是同一個字的舊拼法。",
+    "stages": {
+      "ine-pro|*weyḱ-": {
+        "meaning": "氏族、聚落"
+      },
+      "la|villa": {
+        "meaning": "鄉間宅邸、農莊"
+      },
+      "la-med|villānus": {
+        "meaning": "農場工人"
+      },
+      "enm|vilein": {
+        "meaning": "農民、農奴；粗鄙之人"
+      },
+      "en|villain": {
+        "meaning": "惡人"
+      }
+    }
+  },
+  "outrage": {
+    "gloss": "義憤與震驚；駭人的行徑",
+    "story": "outrage 和「out」或「rage」毫無關係。它是古法語 outrage（「過度」），出自拉丁文 ultrā（「超過」）：做得太超過。說英語的人聽成 out + rage，詞義也就順勢往「憤怒」漂去。",
+    "stages": {
+      "ine-pro|*h₂el-": {
+        "meaning": "在彼端"
+      },
+      "la|ultrā": {
+        "meaning": "超過"
+      },
+      "la-vul|*ultrāticum": {
+        "meaning": "過度"
+      },
+      "fro|outrage": {
+        "meaning": "過分；傲慢無禮"
+      },
+      "enm|outrage": {
+        "meaning": "過度、奢侈"
+      },
+      "en|outrage": {
+        "meaning": "暴行；盛怒"
+      }
+    }
+  },
+  "fashion": {
+    "gloss": "流行的服裝、行為或設計樣式",
+    "story": "fashion 和 faction 是同一個拉丁字 factiō（「製作」）。Norman 版本指形狀，也就是東西做成的樣子，到 1500 年代成了服裝與舉止的時興樣式。後來直接從拉丁文借來的 faction，則保留了「一起行動的一幫人」之意。",
+    "stages": {
+      "ine-pro|*dʰeh₁-": {
+        "meaning": "設置、放、做"
+      },
+      "la|factiō": {
+        "meaning": "製作；結黨行事的團體"
+      },
+      "fro|façon": {
+        "meaning": "形狀、樣式"
+      },
+      "enm|facioun": {
+        "meaning": "形狀、外觀"
+      },
+      "en|fashion": {
+        "meaning": "流行風尚"
+      }
+    }
+  },
+  "courage": {
+    "gloss": "敢做可怕之事的能力；勇氣",
+    "story": "courage 就是心：古法語 corage，出自拉丁文 cor。在 Chaucer 筆下，它可以指心中任何強烈的感情。Canterbury Tales 裡春天鳥兒啼唱，是因為「so priketh hem nature in hir corages」：大自然撩動了牠們的心。",
+    "stages": {
+      "ine-pro|*ḱḗr": {
+        "meaning": "心"
+      },
+      "la|cor": {
+        "meaning": "心"
+      },
+      "fro|corage": {
+        "meaning": "心、內心深處的情感"
+      },
+      "enm|corage": {
+        "meaning": "心、精神、渴望"
+      },
+      "en|courage": {
+        "meaning": "勇敢"
+      }
+    }
+  },
+  "record": {
+    "gloss": "寫下，或錄下聲音影像供日後使用",
+    "story": "record 原意是記在心裡，來自拉丁文 recordārī，核心是 cor（「心」）。木笛 recorder 的名字出自這個動詞的一個舊義：練習曲調，就像鳥兒練唱那樣。",
+    "stages": {
+      "ine-pro|*ḱḗr": {
+        "meaning": "心"
+      },
+      "la|recordārī": {
+        "meaning": "記起、想起（re- + cor）"
+      },
+      "fro|recorder": {
+        "meaning": "反覆唸誦；記得"
+      },
+      "enm|recorden": {
+        "meaning": "複誦；背熟"
+      },
+      "en|record": {
+        "meaning": "寫下記載"
+      }
+    }
+  },
+  "dentist": {
+    "gloss": "治療牙齒的人",
+    "story": "法語 dentiste 因 Pierre Fauchard 而流行，他 1728 年的著作 Le Chirurgien Dentiste 奠定了現代牙醫學。這個字 1759 年傳到英語時，跟老老實實的 tooth-drawer（拔牙匠）一比，顯得很做作。",
+    "stages": {
+      "ine-pro|*h₃dónts": {
+        "meaning": "牙齒"
+      },
+      "la|dēns, dentis": {
+        "meaning": "牙齒"
+      }
+    }
+  },
+  "dandelion": {
+    "gloss": "開黃花、葉緣鋸齒狀的野生植物",
+    "story": "鋸齒狀的葉子看起來像獅子的牙：dent de lion。現代法語早已改口叫它 pissenlit（「尿床」），因為它以利尿聞名。",
+    "stages": {
+      "ine-pro|*h₃dónts": {
+        "meaning": "牙齒"
+      },
+      "la-med|dēns leōnis": {
+        "meaning": "獅子的牙"
+      },
+      "frm|dent de lion": {
+        "meaning": "獅子的牙"
+      }
+    }
+  },
+  "nation": {
+    "gloss": "共享國土、文化或歷史的一大群人",
+    "story": "nation 追到根上是「出生」：拉丁文 nātiō，出自 nāscī（「出生」），指因共同血脈而相連的人。中世紀大學按學生的出身地把他們分成各個「nations」，這項習俗在 Uppsala 和 Lund 至今猶存。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "la|nātiō": {
+        "meaning": "出生；民族、部族（出自 nāscī，出生）"
+      }
+    }
+  },
+  "nature": {
+    "gloss": "物質世界與生物；事物的本質",
+    "story": "拉丁文 nātūra 意為出生，引申為與生俱來的性格，「human nature」（人性）裡還保留著這層意思。指戶外大自然是較晚的用法，始於 1600 年代。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "la|nātūra": {
+        "meaning": "出生；天性；事物的常理"
+      },
+      "enm|nature": {
+        "meaning": "天性"
+      },
+      "en|nature": {
+        "meaning": "物質世界"
+      }
+    }
+  },
+  "engine": {
+    "gloss": "把能量轉為動力的機器",
+    "story": "engine 從前是一種才能，而不是機器：拉丁文 ingenium，天生的機巧，ingenious 背後就是它。中世紀的 engine 是詭計、陷阱和攻城器械；早在有人設計火車頭的好幾百年前，engineer 就在造投石機了。",
+    "stages": {
+      "ine-pro|*ǵenh₁-": {
+        "meaning": "生育"
+      },
+      "la|ingenium": {
+        "meaning": "天賦、機智"
+      },
+      "fro|engin": {
+        "meaning": "技巧；詭計；裝置"
+      },
+      "enm|engin": {
+        "meaning": "巧思；詭計；戰爭器械"
+      },
+      "en|engine": {
+        "meaning": "燃料驅動的機器"
+      }
+    }
+  },
+  "spice": {
+    "gloss": "用來調味的乾燥種子、樹皮或根",
+    "story": "spice 和 species 是同一個字。拉丁文 speciēs（「種類」）後來指特定種類的貨品，尤其是名貴的香料，古法語 espice 再把它們一路運到英語。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看"
+      },
+      "la|speciēs": {
+        "meaning": "外觀；種類"
+      },
+      "la-lat|speciēs": {
+        "meaning": "貨物；香料"
+      }
+    }
+  },
+  "envy": {
+    "gloss": "眼紅他人所有而生的怨妒",
+    "story": "envy 是一種看人的方式。拉丁文 invidēre 意為用「邪眼」盯著人。它名列七宗罪，和 vision、video 是表親。",
+    "stages": {
+      "ine-pro|*weyd-": {
+        "meaning": "看見"
+      },
+      "la|invidia": {
+        "meaning": "嫉妒、惡意（出自 invidēre，惡狠狠地看）"
+      }
+    }
+  },
+  "despise": {
+    "gloss": "鄙視",
+    "story": "鄙視一個人，字面上就是往下看他。despicable 保住了拉丁文的 c；despise 則在法語裡把它弄丟了。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看"
+      },
+      "la|dēspicere": {
+        "meaning": "俯視、看不起（dē，向下 + specere，看）"
+      }
+    }
+  },
+  "vision": {
+    "gloss": "視力；心中的景象；遠見",
+    "story": "英語裡最早的 vision 是超自然的，是在夢中或恍惚中見到的異象；平常的視力是後來才有的意思。字根 *weyd- 兼指「看」與「知」，在日耳曼語這一支生出了 wit 和 wise。",
+    "stages": {
+      "ine-pro|*weyd-": {
+        "meaning": "看見；知道"
+      },
+      "la|vīsiō": {
+        "meaning": "觀看、景象（出自 vidēre）"
+      },
+      "enm|visioun": {
+        "meaning": "夢中或恍惚中所見的異象"
+      },
+      "en|vision": {
+        "meaning": "視力"
+      }
+    }
+  },
+  "convert": {
+    "gloss": "改變形式或用途；使人改變信仰",
+    "story": "convert 就是轉過身來。1300 年前後在英語裡，它指讓靈魂轉向上帝；此後我們轉換過貨幣、轉換過檔案，橄欖球場上還有追加射門的轉換。",
+    "stages": {
+      "ine-pro|*wert-": {
+        "meaning": "轉"
+      },
+      "la|convertere": {
+        "meaning": "轉過來、轉變"
+      },
+      "enm|converten": {
+        "meaning": "使（靈魂）歸向上帝"
+      }
+    }
+  },
+  "prose": {
+    "gloss": "非韻文的日常書面語言",
+    "story": "prose 是一路直走的言語：拉丁文 prōsa，prōversa（「向前轉」）的縮略。verse 出自 versus（「轉折」），每到行尾就折回頭。Molière 筆下的 Monsieur Jourdain 得知自己講了一輩子散文，樂不可支。",
+    "stages": {
+      "ine-pro|*wert-": {
+        "meaning": "轉"
+      },
+      "la|prōsa (ōrātiō)": {
+        "meaning": "直截了當的話（出自 prōversus，轉向前）"
+      }
+    }
+  },
+  "mortal": {
+    "gloss": "終有一死的；致命的",
+    "story": "mortal 意為注定要死，來自拉丁文 mors（死亡）。它的字根還經由日耳曼語生出 murder，經由希臘語生出 ambrosia，也就是 ambrotoi（「不死的」眾神）享用的食物。",
+    "stages": {
+      "ine-pro|*mer-": {
+        "meaning": "死"
+      },
+      "la|mortālis": {
+        "meaning": "終有一死的（出自 mors，死亡）"
+      }
+    }
+  },
+  "measure": {
+    "gloss": "大小或數量的單位與標準；措施",
+    "story": "在早期英語裡，measure 先是一種美德：節制、懂得適可而止，然後才是一個數量。同一字根還生出 moon 和 month：月亮是古人量度時間的尺。",
+    "stages": {
+      "ine-pro|*meh₁-": {
+        "meaning": "量度"
+      },
+      "la|mēnsūra": {
+        "meaning": "測量（出自 mētīrī，量）"
+      },
+      "enm|mesure": {
+        "meaning": "節制"
+      }
+    }
+  },
+  "station": {
+    "gloss": "火車或公車的停靠站；某項服務的據點",
+    "story": "station 是供人站立之處：哨兵的崗位、苦路的一站、羅馬大道上的歇腳點。鐵路在 1830 年代拿來用，隨後又有了電台、電視台和太空站。",
+    "stages": {
+      "ine-pro|*steh₂-": {
+        "meaning": "站立"
+      },
+      "la|statiō": {
+        "meaning": "站立；崗位；停歇處"
+      },
+      "enm|stacioun": {
+        "meaning": "立足處；崗位"
+      },
+      "en|station": {
+        "meaning": "火車站"
+      }
+    }
+  },
+  "state": {
+    "gloss": "狀態；擁有自己政府的國家或地區",
+    "story": "state 是穿上法國衣裳的 status，由古法語 estat 截短而來，estate 也出自它。政治上的意義在 1500 年代從拉丁文 status reī pūblicae（「共和國的狀況」）這類說法中長出來。",
+    "stages": {
+      "ine-pro|*steh₂-": {
+        "meaning": "站立"
+      },
+      "la|status": {
+        "meaning": "站姿；狀態"
+      },
+      "enm|stat": {
+        "meaning": "狀態；地位"
+      },
+      "en|state": {
+        "meaning": "政治體、國家"
+      }
+    }
+  },
+  "jovial": {
+    "gloss": "開朗和善的",
+    "story": "jovial 就是生在 Jupiter（木星）照命之下。占星家認為 Jove 這顆行星讓人開朗好脾氣，正如土星讓人 saturnine（陰沉）、水星讓人 mercurial（善變）。",
+    "stages": {
+      "ine-pro|*dyew-": {
+        "meaning": "照耀；天、神"
+      },
+      "la|Iovis": {
+        "meaning": "Jupiter（屬格 Iovis）"
+      },
+      "la-lat|ioviālis": {
+        "meaning": "屬於 Jupiter 的"
+      }
+    }
+  },
+  "journal": {
+    "gloss": "報紙或雜誌；日誌",
+    "story": "journal 意為「每日的」。它在英語裡起初是每日祈禱書，後來成了日誌，再後來是日報。journey 是它的手足，指一天的路程或一天的工作，所以 journeyman（熟練工）是按日計酬的。",
+    "stages": {
+      "ine-pro|*dyew-": {
+        "meaning": "照耀；天、白晝"
+      },
+      "la-lat|diurnālis": {
+        "meaning": "每日的（出自 diēs，日）"
+      },
+      "fro|jornal": {
+        "meaning": "每日的；一天的工作"
+      },
+      "enm|journal": {
+        "meaning": "每日禮拜用書"
+      },
+      "en|journal": {
+        "meaning": "日誌"
+      },
+      "en|journal#2": {
+        "meaning": "日報"
+      }
+    }
+  },
+  "matter": {
+    "gloss": "物質；事情、情況",
+    "story": "拉丁文 māteria 是建造用的材料，尤指樹幹裡堅硬的心材，大概出自 māter（「母親」）：萬物所由生的源頭。material 和西班牙語 madera（「木頭」）是它的手足。",
+    "stages": {
+      "ine-pro|*méh₂tēr": {
+        "meaning": "母親"
+      },
+      "la|māteria": {
+        "meaning": "建材、木料；物質（大概出自 māter）"
+      }
+    }
+  },
+  "patron": {
+    "gloss": "資助藝術家或某項事業的人；顧客",
+    "story": "羅馬的 patrōnus 是父親般的角色：有權勢的人庇護門客，換取他們的效忠。這個字生出了主保聖人（patron saint）、藝術贊助人，另一條支脈上還長出 pattern。",
+    "stages": {
+      "ine-pro|*ph₂tḗr": {
+        "meaning": "父親"
+      },
+      "la|patrōnus": {
+        "meaning": "庇護門客的人（出自 pater，父親）"
+      }
+    }
+  },
+  "pattern": {
+    "gloss": "重複的花樣；供人仿造的樣本",
+    "story": "pattern 就是換了口音的 patron。patron 是值得效法的人，引申為可供依樣畫葫蘆的範例；到 1500 年代，「pattern」這個讀音分了出來，約 1700 年時兩者已是不同的字。",
+    "stages": {
+      "ine-pro|*ph₂tḗr": {
+        "meaning": "父親"
+      },
+      "la|patrōnus": {
+        "meaning": "庇護者"
+      },
+      "fro|patron": {
+        "meaning": "庇護人；典範、範例"
+      },
+      "enm|patron": {
+        "meaning": "供仿造的樣本"
+      },
+      "en|pattern": {
+        "meaning": "樣本、花樣"
+      }
+    }
+  },
+  "double": {
+    "gloss": "兩倍的；由兩部分組成的",
+    "story": "來自拉丁文 duplus（「雙重的」），duplicate 和 duplex 也出自它。two、twin、twelve、twice 是它的日耳曼表親；德語則借了同一個字造出 Doppelgänger，那個陰森的「分身行者」。",
+    "stages": {
+      "ine-pro|*dwóh₁": {
+        "meaning": "二"
+      },
+      "la|duplus": {
+        "meaning": "雙重的"
+      }
+    }
+  },
+  "dozen": {
+    "gloss": "十二個一組、一打",
+    "story": "dozen 就是「二加十」：拉丁文 duodecim。baker's dozen（麵包師的一打）是十三個，傳統解釋是中世紀麵包師會多塞一條，免得觸犯嚴禁短斤少兩的法律。",
+    "stages": {
+      "ine-pro|*dwóh₁": {
+        "meaning": "二"
+      },
+      "la|duodecim": {
+        "meaning": "十二（duo + decem）"
+      },
+      "fro|dozaine": {
+        "meaning": "十二個一組"
+      }
+    }
+  },
+  "canary": {
+    "gloss": "黃色的小鳴禽、金絲雀",
+    "story": "一隻以狗命名的鳥。Pliny 寫道，加那利群島中有一座島以島上眾多的大狗得名，拉丁文 canis。英語先用群島之名稱呼當地產的一種酒，再稱呼黃色小雀，最後連顏色也叫這個名字。",
+    "stages": {
+      "ine-pro|*ḱwṓ": {
+        "meaning": "狗"
+      },
+      "la|Canāria īnsula": {
+        "meaning": "犬島（Pliny）"
+      },
+      "en|canary": {
+        "meaning": "加那利群島產的一種酒"
+      },
+      "en|canary#2": {
+        "meaning": "加那利群島的鳴禽"
+      }
+    }
+  },
+  "author": {
+    "gloss": "書籍或其他作品的作者",
+    "story": "author 是「讓事物生長的人」：拉丁文 auctor，創始者。這個字原本從來沒有 h。16 世紀的作家模仿看似希臘語的詞硬加了一個，久而久之，人們竟照著拼法唸了起來。",
+    "stages": {
+      "ine-pro|*h₂ewg-": {
+        "meaning": "增加"
+      },
+      "la|auctor": {
+        "meaning": "創始者、奠基者（出自 augēre，增加）"
+      },
+      "enm|autour": {
+        "meaning": "父親、創造者"
+      },
+      "en|author": {
+        "note": "因錯誤聯想而添上 -th-"
+      }
+    }
+  },
+  "human": {
+    "gloss": "人的、人類的",
+    "story": "追本溯源，人類就是「地上的生物」：拉丁文 homō 和 hūmānus 與 humus（泥土）建立在同一字根上，以別於天上的神祇。不帶 e 的 human 這個拼法，要到 1700 年代 humane 獨立成另一個字時才確定下來。",
+    "stages": {
+      "ine-pro|*dʰéǵʰōm": {
+        "meaning": "大地"
+      },
+      "la|hūmānus": {
+        "meaning": "人的；仁慈的（與 humus，泥土相關）"
+      }
+    }
+  },
+  "noun": {
+    "gloss": "指稱人、地、事物的詞、名詞",
+    "story": "noun 不過就是「名字」。在盎格魯-諾曼語裡，noun 是「名字」的日常說法，出自拉丁文 nōmen；英語其他地方早已改用別的字，文法學家卻一直留著它。",
+    "stages": {
+      "ine-pro|*h₁nómn̥": {
+        "meaning": "名字"
+      },
+      "la|nōmen": {
+        "meaning": "名字"
+      },
+      "xno|noun": {
+        "meaning": "名字"
+      }
+    }
+  },
+  "habit": {
+    "gloss": "習慣；修士或修女的會服",
+    "story": "habit 是你「持」身的方式：拉丁文 habitus，出自 habēre（「持有」）。它先指衣著（修女的 habit 即是），再指身體狀態，最後指那些你天天「穿」在身上、早已渾然不覺的行為。",
+    "stages": {
+      "ine-pro|*gʰeh₁bʰ-": {
+        "meaning": "給予或接受"
+      },
+      "la|habitus": {
+        "meaning": "狀態、外表、服裝（出自 habēre，持有）"
+      },
+      "fro|abit": {
+        "meaning": "衣服、服裝"
+      },
+      "enm|abit": {
+        "meaning": "修道服"
+      },
+      "en|habit": {
+        "meaning": "習慣性的行為"
+      }
+    }
+  },
+  "suit": {
+    "gloss": "成套的衣服；訴訟；撲克牌的一種花色",
+    "story": "suit 起初是一支跟班隊伍：領主的隨從，全都穿著同款制服。由此衍生出一套衣服、撲克牌的花色，以及訴訟，也就是帶著主張一路「跟」到法庭。suite 是同一個字的現代法語拼法。",
+    "stages": {
+      "ine-pro|*sekʷ-": {
+        "meaning": "跟隨"
+      },
+      "la-vul|*sequita": {
+        "meaning": "跟隨行列（出自 sequī，跟隨）"
+      },
+      "xno|siute": {
+        "meaning": "出庭義務；隨從"
+      },
+      "enm|sute": {
+        "meaning": "隨從；隨從的制服"
+      },
+      "en|suit": {
+        "meaning": "一套衣服；訴訟"
+      }
+    }
+  },
+  "hospital": {
+    "gloss": "治療病人或傷者的機構",
+    "story": "中世紀的 hospital 是修會經營的客舍，收容朝聖者、窮人和老人。到 1500 年代，這個字才定下來專指照護病患。hostel 和 hotel 是同一個拉丁字，只是被法語磨短了。",
+    "stages": {
+      "ine-pro|*gʰóstis": {
+        "meaning": "陌生人、客人"
+      },
+      "la|hospes, hospitis": {
+        "meaning": "客人；主人"
+      },
+      "la-med|hospitāle": {
+        "meaning": "客舍、旅店"
+      },
+      "enm|hospital": {
+        "meaning": "朝聖者客舍；濟貧院"
+      },
+      "en|hospital": {
+        "meaning": "收治病人的機構"
+      }
+    }
+  },
+  "hotel": {
+    "gloss": "旅人付費食宿的建築",
+    "story": "hotel 就是法語丟掉 s 之後的 hostel；hôtel 上的長音符號正標示著它原本的位置。在法國，hôtel 至今仍可指豪華私邸或公共建築：hôtel de ville 是市政廳，可不是讓人過夜的地方。",
+    "stages": {
+      "ine-pro|*gʰóstis": {
+        "meaning": "陌生人、客人"
+      },
+      "la-med|hospitāle": {
+        "meaning": "客舍"
+      },
+      "fro|hostel": {
+        "meaning": "旅店"
+      },
+      "fr|hôtel": {
+        "meaning": "豪華宅邸；公共建築；旅店"
+      },
+      "en|hotel": {
+        "meaning": "豪華宅邸"
+      },
+      "en|hotel#2": {
+        "meaning": "高級旅店"
+      }
+    }
+  },
+  "host": {
+    "gloss": "接待或款待賓客的人",
+    "story": "在拉丁文裡，hospes 既是主人也是客人：陌生人之間古老的待客之道，本來就是一體兩面。它的日耳曼表親是 guest。聖經中指大軍的那個「host」，則出自姊妹詞 hostis（「敵人」），也就是危險的那種陌生人。",
+    "stages": {
+      "ine-pro|*gʰóstis": {
+        "meaning": "陌生人、客人、主人"
+      },
+      "la|hospes, hospitis": {
+        "meaning": "主人；客人；陌生人"
+      }
+    }
+  },
+  "hostile": {
+    "gloss": "不友善的；敵對的",
+    "story": "陌生人可能是客，也可能是禍，拉丁文索性一分為二：hospes 成了主人，原本只指「陌生人」的 hostis 則變成敵人。hostile 就是好客之道裡提防戒備的那一面。",
+    "stages": {
+      "ine-pro|*gʰóstis": {
+        "meaning": "陌生人"
+      },
+      "la|hostis": {
+        "meaning": "陌生人；敵人"
+      },
+      "la|hostīlis": {
+        "meaning": "敵人的"
+      }
+    }
+  },
+  "frail": {
+    "gloss": "虛弱嬌嫩的",
+    "story": "frail 就是在法語裡磨了一千年的 fragile：拉丁文 fragilis 丟了 g，成了 fraile。後來學者又直接借入 fragilis，於是英語兩者兼備，外加日耳曼表親 break 生出的 breakable。",
+    "stages": {
+      "ine-pro|*bʰreg-": {
+        "meaning": "打破"
+      },
+      "la|fragilis": {
+        "meaning": "易碎的"
+      }
+    }
+  },
+  "vacation": {
+    "gloss": "假期；停工停課的休息時間",
+    "story": "vacation 是一段「清空」：拉丁文 vacāre（「空著、閒著」）。大學和法院講他們的休假期，美國人則把它當成假期的通稱。英國人大多仍說「holiday」，也就是聖日。",
+    "stages": {
+      "ine-pro|*h₁weh₂-": {
+        "meaning": "離開、拋下"
+      },
+      "la|vacātiō": {
+        "meaning": "自由、豁免（出自 vacāre，空閒）"
+      },
+      "enm|vacacioun": {
+        "meaning": "免除職務"
+      },
+      "en|vacation": {
+        "meaning": "度假旅行"
+      }
+    }
+  },
+  "quit": {
+    "gloss": "離開；停止做某事",
+    "story": "quit 原是兩不相欠、一身輕：了結債務、卸下責任、脫身某地。它來自拉丁文 quiētus（「安息的」），quiet、quite 和 acquit 也出自它。跟人「quits」，就是彼此互不虧欠。",
+    "stages": {
+      "ine-pro|*kʷyeh₁-": {
+        "meaning": "休息"
+      },
+      "la|quiētus": {
+        "meaning": "安靜的；自由的"
+      },
+      "la-med|quittus": {
+        "meaning": "清償了的、無債的"
+      },
+      "fro|quite": {
+        "meaning": "自由、清白的"
+      },
+      "enm|quiten": {
+        "meaning": "釋放；償還"
+      },
+      "en|quit": {
+        "meaning": "停止、離開"
+      }
+    }
+  },
+  "destroy": {
+    "gloss": "嚴重毀壞，使之不復存在",
+    "story": "destroy 就是「反建造」：拉丁文 dē-struere，是 construere（「建造」）的反面。structure 和 instruct（在腦中逐步築起）也來自同一堆建材。",
+    "stages": {
+      "ine-pro|*sterh₃-": {
+        "meaning": "鋪展"
+      },
+      "la|dēstruere": {
+        "meaning": "拆除、推倒（dē- + struere，堆築）"
+      }
+    }
+  },
+  "dean": {
+    "gloss": "大學院長或主教座堂的主任牧師",
+    "story": "dean 原是「十人之長」：晚期拉丁文 decānus，指統領十名士兵的軍官，後來指管理十名同修的修士。主教座堂和學院沿用了這個頭銜，那個「十」就被忘得一乾二淨。",
+    "stages": {
+      "ine-pro|*déḱm̥": {
+        "meaning": "十"
+      },
+      "la-lat|decānus": {
+        "meaning": "十人長（士兵或修士）"
+      }
+    }
+  },
+  "opportunity": {
+    "gloss": "讓某事得以實行的時機",
+    "story": "opportunity 是一陣把你吹向港口的風：拉丁文 ob portum，形容順風。它的反面 importune，起初意為「不合時宜」，放眼望去不見港口。",
+    "stages": {
+      "ine-pro|*per-": {
+        "meaning": "引渡、越過"
+      },
+      "la|opportūnus": {
+        "meaning": "方便的（ob portum，朝向港口）"
+      }
+    }
+  },
+  "safe": {
+    "gloss": "免於危險或傷害的",
+    "story": "平安就是完整：拉丁文 salvus（「未受傷的」）。同一字根生出 save、salvation、salute（祝人健康）、solid 和 soldier。作名詞指保險箱的 safe，可上溯到 1400 年代。",
+    "stages": {
+      "ine-pro|*solh₂-": {
+        "meaning": "完整的"
+      },
+      "la|salvus": {
+        "meaning": "無恙的、完好的"
+      }
+    }
+  },
+  "art": {
+    "gloss": "繪畫、雕塑、音樂等創作；技藝",
+    "story": "art 最初指任何技藝：兵法（the art of war）、博雅教育（liberal arts）、烹飪之道。專指繪畫雕塑的狹義用法，要到 1600 年代才站穩。它的字根意為「拼合」，所以藝術就是把事物拼得恰到好處，而 army 是它的表親。",
+    "stages": {
+      "ine-pro|*h₂er-": {
+        "meaning": "拼合"
+      },
+      "la|ars, artis": {
+        "meaning": "技藝、手藝"
+      },
+      "enm|art": {
+        "meaning": "學習得來的技能；手藝"
+      },
+      "en|art": {
+        "meaning": "繪畫、雕塑之類"
+      }
+    }
+  },
+  "repeat": {
+    "gloss": "再說一次、再做一次",
+    "story": "repeat 就是「再尋一次」：拉丁文 re- + petere。petere 是個活潑的動詞，可以指攻擊、瞄準或索求，所以它的家族裡有 petition、compete（一起爭取）、impetus 和 appetite。",
+    "stages": {
+      "ine-pro|*peth₂-": {
+        "meaning": "衝、飛"
+      },
+      "la|repetere": {
+        "meaning": "再次尋求；重述（re- + petere，直奔、尋求）"
+      }
+    }
+  }
+}

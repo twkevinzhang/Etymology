@@ -178,3 +178,7 @@
   .foot__stream { animation: none; }
   .foot__caret { animation: none; }
 }
+
+/* ── Chinese ── */
+:lang(zh-Hant) .foot__title { line-height: 1.2; letter-spacing: 0; }
+:lang(zh-Hant) :is(.foot__eyebrow, .foot__col h3) { font-size: 13px; letter-spacing: 0.1em; }

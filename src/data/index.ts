@@ -1,6 +1,7 @@
 import { loadDataset } from './load';
 import type { Language, Root, StreamId, Word } from './types';
 import { STREAM } from '../lib/streams';
+import { isZh } from '../i18n';
 
 export type { Dataset, Era, HistoryEvent, Influx, Language, Root, Stage, StreamId, Word, WordStatus } from './types';
 
@@ -107,6 +108,7 @@ export function usageAt(w: Word, year: number): number {
 
 /** "1066", "500 BCE", "c. 4000 BCE" style labels. */
 export function formatYear(y: number, approx = false): string {
-  const s = y < 0 ? `${Math.abs(y).toLocaleString('en-US')} BCE` : String(y);
-  return approx ? `c. ${s}` : s;
+  const n = Math.abs(y).toLocaleString('en-US');
+  const s = y < 0 ? (isZh ? `西元前 ${n}` : `${n} BCE`) : String(y);
+  return approx ? (isZh ? `約 ${s}` : `c. ${s}`) : s;
 }

@@ -12,6 +12,7 @@ import { clearRecent, isApple, takePendingQuery, useRecent } from './recent';
 import { CloseIcon, SearchIcon } from './icons';
 import { lookupLangName, useLookupLang } from './lang';
 import { LangPicker } from './LangPicker';
+import { isZh, tr } from '../i18n';
 import './search.css';
 
 let isOpenNow = false;
@@ -116,6 +117,8 @@ function Palette() {
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
+    // Keys that belong to an input method (picking Chinese characters) are not ours.
+    if (e.nativeEvent.isComposing || e.keyCode === 229) return;
     if (e.key === 'ArrowDown' || (e.key === 'n' && e.ctrlKey)) { e.preventDefault(); move(1); }
     else if (e.key === 'ArrowUp' || (e.key === 'p' && e.ctrlKey)) { e.preventDefault(); move(-1); }
     else if (e.key === 'Enter') { e.preventDefault(); pick(flat[act]); }
@@ -134,9 +137,11 @@ function Palette() {
   const counts = groups.filter((g) => g.id === 'words' || g.id === 'roots' || g.id === 'langs');
   const summary = q.trim()
     ? counts.length
-      ? `${counts.map((g) => `${g.items.length} ${g.label.toLowerCase()}`).join(', ')}.`
-      : `No curated matches for ${q.trim()}. Press Enter to look it up live.`
-    : 'Type to search words, old forms, roots and languages.';
+      ? isZh
+        ? `${counts.map((g) => `${g.label} ${g.items.length} 筆`).join('、')}。`
+        : `${counts.map((g) => `${g.items.length} ${g.label.toLowerCase()}`).join(', ')}.`
+      : tr(`No curated matches for ${q.trim()}. Press Enter to look it up live.`, `精選館藏中沒有符合「${q.trim()}」的結果。按 Enter 即時查詢。`)
+    : tr('Type to search words, old forms, roots and languages.', '輸入文字即可搜尋單字、古字形、字根與語言。');
 
   let n = -1;
   const panelMotion = reduce
@@ -160,7 +165,7 @@ function Palette() {
           className="sp-panel"
           role="dialog"
           aria-modal="true"
-          aria-label="Search Etymon"
+          aria-label={tr('Search Etymon', '搜尋 Etymon')}
           {...panelMotion}
           transition={{ type: 'spring', stiffness: 420, damping: 34, mass: 0.8 }}
         >
@@ -172,8 +177,8 @@ function Palette() {
               value={q}
               onChange={(e) => setQ(e.target.value)}
               onKeyDown={onKeyDown}
-              placeholder={lang === 'auto' || lang === 'en' ? 'Search a word, an old form, a root…' : `Look up a word in ${lookupLangName(lang)}…`}
-              aria-label="Search words, roots and languages"
+              placeholder={lang === 'auto' || lang === 'en' ? tr('Search a word, an old form, a root…', '搜尋單字、古字形、字根…') : tr(`Look up a word in ${lookupLangName(lang)}…`, `查詢${lookupLangName(lang)}單字…`)}
+              aria-label={tr('Search words, roots and languages', '搜尋單字、字根與語言')}
               role="combobox"
               aria-expanded="true"
               aria-controls={`${uid}-list`}
@@ -186,24 +191,24 @@ function Palette() {
               enterKeyHint="search"
             />
             {q && (
-              <button type="button" className="sp-clear" onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label="Clear search">
+              <button type="button" className="sp-clear" onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label={tr('Clear search', '清除搜尋')}>
                 <CloseIcon size={15} />
               </button>
             )}
             <LangPicker className="sp-lang" />
-            <button type="button" className="sp-esc" onClick={() => closeSearch()} aria-label="Close search">
+            <button type="button" className="sp-esc" onClick={() => closeSearch()} aria-label={tr('Close search', '關閉搜尋')}>
               <kbd className="sp-esc__kbd">esc</kbd>
-              <span className="sp-esc__txt">Cancel</span>
+              <span className="sp-esc__txt">{tr('Cancel', '取消')}</span>
             </button>
           </div>
 
-          <div className="sp-list" id={`${uid}-list`} role="listbox" aria-label="Results">
+          <div className="sp-list" id={`${uid}-list`} role="listbox" aria-label={tr('Results', '搜尋結果')}>
             {groups.map((g) => (
               <div className="sp-group" key={g.id} role="group" aria-labelledby={`${uid}-g-${g.id}`}>
                 <div className="sp-group__head">
                   <span id={`${uid}-g-${g.id}`}>{g.label}</span>
                   {g.action === 'clear-recent' && (
-                    <button type="button" className="sp-group__act" onMouseDown={(e) => e.preventDefault()} onClick={() => clearRecent()}>Clear</button>
+                    <button type="button" className="sp-group__act" onMouseDown={(e) => e.preventDefault()} onClick={() => clearRecent()}>{tr('Clear', '清除')}</button>
                   )}
                 </div>
                 {g.items.map((item) => {
@@ -236,15 +241,21 @@ function Palette() {
               </div>
             ))}
             {q.trim() && counts.length === 0 && (lang === 'auto' || lang === 'en') && (
-              <p className="sp-empty">No curated story for <strong>“{q.trim()}”</strong> yet. Wiktionary may know where it came from.</p>
+              <p className="sp-empty">
+                {isZh ? (
+                  <><strong>「{q.trim()}」</strong>還沒有精選故事，Wiktionary 或許知道它的來歷。</>
+                ) : (
+                  <>No curated story for <strong>“{q.trim()}”</strong> yet. Wiktionary may know where it came from.</>
+                )}
+              </p>
             )}
           </div>
 
           <div className="sp-foot" aria-hidden>
-            <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
-            <span><kbd>↵</kbd> open</span>
-            <span><kbd>esc</kbd> close</span>
-            <span className="sp-foot__end"><kbd>{isApple() ? '⌘' : 'Ctrl'}</kbd><kbd>K</kbd> from anywhere</span>
+            <span><kbd>↑</kbd><kbd>↓</kbd> {tr('navigate', '移動')}</span>
+            <span><kbd>↵</kbd> {tr('open', '開啟')}</span>
+            <span><kbd>esc</kbd> {tr('close', '關閉')}</span>
+            <span className="sp-foot__end"><kbd>{isApple() ? '⌘' : 'Ctrl'}</kbd><kbd>K</kbd> {tr('from anywhere', '隨處可用')}</span>
           </div>
           <div className="sr-only" aria-live="polite" aria-atomic="true">{summary}</div>
         </motion.div>

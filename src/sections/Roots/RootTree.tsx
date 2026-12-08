@@ -4,6 +4,7 @@ import { cluster, hierarchy, type HierarchyPointNode } from 'd3-hierarchy';
 import { linkHorizontal } from 'd3-shape';
 import type { Root } from '../../data';
 import { formatYear, langColor, langName, wordColor } from '../../data';
+import { posLabel, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { WordLink } from '../../ui/WordLink';
 import { displayForm, type FNode } from './tree';
@@ -194,7 +195,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
             return (
               <div key={p.key} className="rt-rootlabel" style={{ left: p.x - 24, top: p.y }}>
                 <motion.div initial={{ opacity: 0, x: 10 }} animate={play ? { opacity: 1, x: 0 } : { opacity: 0, x: 10 }} transition={{ duration: reduced ? 0 : 0.6, ease: [0.16, 1, 0.3, 1] }}>
-                  <span className="rt-rootlabel__lang mono">{langName(root.lang) === 'Proto-Indo-European' ? 'PIE root' : langName(root.lang)}</span>
+                  <span className="rt-rootlabel__lang mono">{root.lang === 'ine-pro' ? tr('PIE root', '印歐字根') : langName(root.lang)}</span>
                   <span className="rt-rootlabel__form old">{root.form}</span>
                 </motion.div>
               </div>
@@ -213,7 +214,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
             );
           }
           if (p.label === 'none') {
-            return <a key={p.key} className="rt-hit" href={href.lang(p.n.data.lang)} aria-label={`${langName(p.n.data.lang)}: ${p.n.data.forms.map((f) => f.form).join(', ')}`} style={{ left: p.x, top: p.y }} onMouseEnter={() => setHover(p.key)} onFocus={() => setHover(p.key)} onBlur={() => setHover(null)} />;
+            return <a key={p.key} className="rt-hit" href={href.lang(p.n.data.lang)} aria-label={`${langName(p.n.data.lang)}${tr(': ', '：')}${p.n.data.forms.map((f) => f.form).join(tr(', ', '、'))}`} style={{ left: p.x, top: p.y }} onMouseEnter={() => setHover(p.key)} onFocus={() => setHover(p.key)} onBlur={() => setHover(null)} />;
           }
           const fs = p.n.data.forms;
           const shown = fs.slice(0, 1).map((f) => displayForm(f.form));
@@ -280,16 +281,17 @@ function Tip({ p, width, H, reduced }: { p: Placed; width: number; H: number; re
         <>
           <div className="rt-tip__head">
             <span className="rt-tip__word">{w.word}</span>
-            {w.pos && <span className="rt-tip__pos">{w.pos}</span>}
+            {w.pos && <span className="rt-tip__pos">{posLabel(w.pos)}</span>}
           </div>
           <p className="rt-tip__gloss">{w.gloss}</p>
           <div className="rt-tip__meta mono">
             <span className="dot" />
-            {typeof w.first === 'number' && <>first recorded {formatYear(w.first, w.first < 1500)}</>}
+            {typeof w.first === 'number' && <>{tr('first recorded ', '最早紀錄：')}{formatYear(w.first, w.first < 1500)}</>}
           </div>
           <div className="rt-tip__via">
-            from <b>{langName(w.origin === 'en' && via ? via : w.origin)}</b>
-            {w.origin === 'en' && ' · coined in English'}
+            {tr('from ', '源自')}
+            <b>{langName(w.origin === 'en' && via ? via : w.origin)}</b>
+            {w.origin === 'en' && tr(' · coined in English', ' · 英語自造')}
           </div>
         </>
       ) : (
@@ -305,14 +307,14 @@ function Tip({ p, width, H, reduced }: { p: Placed; width: number; H: number; re
                 <li key={f.form}>
                   <span className="old">{df.native ?? df.label}</span>
                   {df.native && <span className="rt-tip__tr"> {df.label}</span>}
-                  {f.meaning && <span className="rt-tip__mean"> “{f.meaning}”</span>}
+                  {f.meaning && <span className="rt-tip__mean"> {tr(`“${f.meaning}”`, `「${f.meaning}」`)}</span>}
                 </li>
               );
             })}
-            {p.n.data.forms.length > 5 && <li className="muted">+{p.n.data.forms.length - 5} more forms</li>}
+            {p.n.data.forms.length > 5 && <li className="muted">{tr(`+${p.n.data.forms.length - 5} more forms`, `另有 ${p.n.data.forms.length - 5} 個詞形`)}</li>}
           </ul>
           <div className="rt-tip__meta mono">
-            {p.n.data.leaves} English {p.n.data.leaves === 1 ? 'word' : 'words'} came through here
+            {tr(`${p.n.data.leaves} English ${p.n.data.leaves === 1 ? 'word' : 'words'} came through here`, `${p.n.data.leaves} 個英語單字途經這裡`)}
           </div>
         </>
       )}

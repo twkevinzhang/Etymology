@@ -7,6 +7,7 @@ import { STREAM } from '../../lib/streams';
 import { go, href } from '../../lib/router';
 import { prefersReducedMotion, useTheme } from '../../lib/theme';
 import { WordLink } from '../../ui/WordLink';
+import { isZh, posLabel, tr } from '../../i18n';
 import {
   ORDER, buildGeometry, eraBands, layoutLabels, makeFlow, makePins, makeTicks, placeWords, toXY,
   type Box, type Frame, type Geometry, type Pin, type Spot,
@@ -39,8 +40,8 @@ function measure(text: string, font: string): number {
   measureCtx.font = font;
   return measureCtx.measureText(text).width;
 }
-const WORD_FONT = "400 13.5px Fraunces, 'Noto Serif', Georgia, serif";
-const NAME_FONT = (px: number) => `italic 400 ${px}px Fraunces, 'Noto Serif', Georgia, serif`;
+const WORD_FONT = "400 13.5px Fraunces, 'Noto Serif', 'Noto Serif TC', Georgia, serif";
+const NAME_FONT = (px: number) => `italic 400 ${px}px Fraunces, 'Noto Serif', 'Noto Serif TC', Georgia, serif`;
 
 // ── stream names, set along each stream like river names on a map ───────────────────
 interface StreamName { k: number; s: StreamId; text: string; x: number; y: number; angle: number; size: number; box: Box; u: number }
@@ -52,7 +53,7 @@ function streamNames(g: Geometry): StreamName[] {
   for (const k of order) {
     const s = ORDER[k];
     if (!LIVE.has(s) || g.peakTh[k] < 24) continue;
-    const text = s === 'native' ? 'Old English' : s === 'english' ? 'Made in English' : STREAM[s].short;
+    const text = s === 'native' ? tr('Old English', '古英語') : s === 'english' ? tr('Made in English', '英語自造') : STREAM[s].short;
     let best = -1;
     let bestScore = 0;
     let bestSize = 13;
@@ -125,6 +126,8 @@ function examples(s: StreamId, n = 6): Word[] {
 
 const pct = (x: number) => (x >= 0.095 ? `${Math.round(x * 100)}%` : x >= 0.005 ? `${(x * 100).toFixed(1)}%` : '<1%');
 const roundYear = (y: number) => Math.round(y / 25) * 25;
+/** A share as it reads inside a Chinese sentence. */
+const zhShare = (x: number) => (x < 0.005 ? '不到 1%' : `約 ${pct(x)}`);
 const eraAt = (year: number) => data.eras.find((e) => year >= e.start && year < e.end);
 
 function composition(year: number) {
@@ -298,25 +301,28 @@ export default function River() {
     <section id="river" className="section river" aria-labelledby="river-title">
       <div className="page">
         <header className="section__head river-head">
-          <div className="section__eyebrow">Chapter 1 · 1,500 years in one river</div>
-          <h2 id="river-title" className="section__title">Every word is a <em>tributary</em></h2>
+          <div className="section__eyebrow">{tr('Chapter 1 · 1,500 years in one river', '第 1 章 · 一條長河，1,500 年')}</div>
+          <h2 id="river-title" className="section__title">
+            {isZh ? <>每個詞，都是一條<em>支流</em></> : <>Every word is a <em>tributary</em></>}
+          </h2>
           <p className="section__lede">
-            English began as a trickle of Germanic dialects. Then Vikings, Norman lords, monks, scientists, sailors and the
-            whole wide world poured in. Each ribbon is a source of new words, as wide as the flood it sent. Every glint is a
-            real word, landing in the year it was first written down.
+            {tr(
+              'English began as a trickle of Germanic dialects. Then Vikings, Norman lords, monks, scientists, sailors and the whole wide world poured in. Each ribbon is a source of new words, as wide as the flood it sent. Every glint is a real word, landing in the year it was first written down.',
+              '英語起初只是幾股日耳曼方言匯成的細流。後來，Vikings、諾曼領主、修士、科學家、水手，乃至整個大千世界，紛紛湧了進來。每一道彩帶都是一個新詞的來源，送來的詞潮有多大，帶子就有多寬。每一點閃光都是一個真實的單字，落在它最早見於文字的那一年。',
+            )}
           </p>
         </header>
         {isV && <Legend locked={locked} setLocked={setLocked} setHover={setLegendHover} compact />}
         {!isV && f && (
           <div className="river-toolbar">
             <p className="river-toolbar__hint">
-              <span>Hover the river to read any moment</span>
-              <span>Click a glint to open its word</span>
+              <span>{tr('Hover the river to read any moment', '滑鼠移到河上，讀任一時刻')}</span>
+              <span>{tr('Click a glint to open its word', '點一下閃光，打開那個單字')}</span>
             </p>
             {!reduced && (
               <button type="button" className="river-play" onClick={togglePlay} aria-pressed={playing}>
                 <span className="river-play__icon" aria-hidden="true">{playing ? <StopIcon /> : <PlayIcon />}</span>
-                {playing ? 'Stop' : 'Play 1,500 years'}
+                {playing ? tr('Stop', '停止') : tr('Play 1,500 years', '播放 1,500 年')}
               </button>
             )}
           </div>
@@ -332,8 +338,8 @@ export default function River() {
             data-focus={focusKey || undefined}
             tabIndex={0}
             role="group"
-            aria-roledescription="interactive streamgraph"
-            aria-label="The River of English: new words entering English from each source, 450 to today. Use the arrow keys to move through time."
+            aria-roledescription={tr('interactive streamgraph', '互動式河流圖')}
+            aria-label={tr('The River of English: new words entering English from each source, 450 to today. Use the arrow keys to move through time.', '英語長河：450 年至今，各個來源進入英語的新詞。用方向鍵在時間中移動。')}
             onKeyDown={(e) => {
               const fwd = isV ? 'ArrowDown' : 'ArrowRight';
               const bwd = isV ? 'ArrowUp' : 'ArrowLeft';
@@ -400,9 +406,11 @@ export default function River() {
           </div>
         )}
         <p className="river-note">
-          <span className="river-note__label">About the widths</span>
-          {data.influx.note} Time runs {isV ? 'top to bottom' : 'left to right'}, gently stretched toward the present so the
-          crowded recent centuries have room.
+          <span className="river-note__label">{tr('About the widths', '關於寬度')}</span>
+          {data.influx.note}
+          {isZh
+            ? `時間${isV ? '由上往下' : '由左往右'}流動，愈靠近現代，刻度愈略微拉寬，好讓擁擠的近幾個世紀有空間。`
+            : ` Time runs ${isV ? 'top to bottom' : 'left to right'}, gently stretched toward the present so the crowded recent centuries have room.`}
         </p>
       </div>
 
@@ -427,13 +435,14 @@ const Eras = memo(function Eras({ bands, frame, engine }: { bands: ReturnType<ty
         const style: CSSProperties = isV ? { top: b.a, height: b.b - b.a } : { left: b.a, width: b.b - b.a };
         const wide = b.b - b.a;
         const name = !isV && wide < measure(b.era.name.toUpperCase(), '500 10.5px Geist Mono, monospace') * 1.2 + 20
-          ? b.era.name.replace(/ English$/, '')
+          // Chinese names drop the trailing 英語, but never down to a single character (古英語).
+          ? b.era.name.replace(isZh ? /(?<=..)英語$/ : / English$/, '')
           : b.era.name;
         return (
           <div key={b.era.id} className={`river-era${b.i % 2 ? ' is-alt' : ''}`} style={style}>
             <div className="river-era__label river-reveal" ref={(el) => { if (el) return engine.track(el, b.a); }}>
               <span className="river-era__name">{name}</span>
-              <span className="river-era__years">{formatYear(b.era.start)}–{b.era.end >= 2025 ? 'now' : formatYear(b.era.end)}</span>
+              <span className="river-era__years">{formatYear(b.era.start)}–{b.era.end >= 2025 ? tr('now', '今') : formatYear(b.era.end)}</span>
             </div>
           </div>
         );
@@ -512,7 +521,7 @@ const Axis = memo(function Axis({ ticks, frame, engine }: { ticks: ReturnType<ty
         style={isV ? { top: frame.u1 } : { left: frame.u1 }}
         ref={(el) => { if (el) return engine.track(el, frame.u1); }}
       >
-        <span>today</span>
+        <span>{tr('today', '今天')}</span>
       </div>
     </div>
   );
@@ -538,7 +547,7 @@ function Pins({ pins, geo, engine, active, onOpen, onClose }: {
             <button
               type="button"
               className="river-pin__btn"
-              aria-label={`${formatYear(p.ev.year)}: ${p.ev.title}`}
+              aria-label={`${formatYear(p.ev.year)}${tr(': ', '：')}${p.ev.title}`}
               aria-expanded={isOn}
               onPointerEnter={(e) => { if (e.pointerType === 'mouse') onOpen(p.idx, false); }}
               onPointerLeave={(e) => { if (e.pointerType === 'mouse') onClose(p.idx); }}
@@ -589,7 +598,7 @@ function EventCard({ ev, pin, geo, onClose }: { ev: HistoryEvent; pin?: Pin; geo
           ))}
         </div>
       )}
-      {hoverNone && <button type="button" className="river-event__close" onClick={onClose} aria-label="Close">×</button>}
+      {hoverNone && <button type="button" className="river-event__close" onClick={onClose} aria-label={tr('Close', '關閉')}>×</button>}
     </motion.div>
   );
 }
@@ -630,7 +639,7 @@ function WordTip({ spot, frame }: { spot: Spot; frame: Frame }) {
         </span>
         <span className="river-tip__word">{w.word}</span>
         <span className="river-tip__gloss">
-          {w.pos && <em>{w.pos}. </em>}
+          {w.pos && <em>{isZh ? `（${posLabel(w.pos)}）` : `${w.pos}. `}</em>}
           {w.gloss}
         </span>
         {preview.length > 1 && (
@@ -643,7 +652,7 @@ function WordTip({ spot, frame }: { spot: Spot; frame: Frame }) {
             ))}
           </span>
         )}
-        <span className="river-tip__cta">{hoverNone ? 'Tap to open its story →' : 'Click to open its story'}</span>
+        <span className="river-tip__cta">{hoverNone ? tr('Tap to open its story →', '輕觸打開它的故事 →') : tr('Click to open its story', '點一下打開它的故事')}</span>
       </a>
     </motion.div>
   );
@@ -715,10 +724,12 @@ function MobileReadout({ engine, locked, onUnlock }: { engine: RiverEngine; lock
           <div className="river-mread__row">
             <span className="dot" />
             <strong>{STREAM[locked].label}</strong>
-            <button type="button" className="river-mread__x" onClick={onUnlock} aria-label="Show all streams">×</button>
+            <button type="button" className="river-mread__x" onClick={onUnlock} aria-label={tr('Show all streams', '顯示所有支流')}>×</button>
           </div>
           <p>
-            {STREAM[locked].blurb} <span className="river-mread__share">About {pct(flow.share[locked])} of the river.</span>
+            {STREAM[locked].blurb} <span className="river-mread__share">
+              {isZh ? `占整條長河${zhShare(flow.share[locked])}。` : `About ${pct(flow.share[locked])} of the river.`}
+            </span>
           </p>
           <div className="river-mread__words">
             {examples(locked, 4).map((w) => <WordLink key={w.id} word={w.id} />)}
@@ -748,9 +759,10 @@ function MobileReadout({ engine, locked, onUnlock }: { engine: RiverEngine; lock
 
 function KeyboardAnnouncer({ engine, active }: { engine: RiverEngine; active: boolean }) {
   const cur = useCursor(engine);
-  const text = active && cur
-    ? `Around ${cur.bucket * 5}: ${composition(cur.year).slice(0, 3).map((c) => `${STREAM[c.s].label} ${pct(c.p)}`).join(', ')}.`
+  const top = active && cur
+    ? composition(cur.year).slice(0, 3).map((c) => `${STREAM[c.s].label} ${pct(c.p)}`).join(tr(', ', '、'))
     : '';
+  const text = active && cur ? tr(`Around ${cur.bucket * 5}: ${top}.`, `${cur.bucket * 5} 年前後：${top}。`) : '';
   return <div className="sr-only" aria-live="polite">{text}</div>;
 }
 
@@ -762,7 +774,7 @@ function Legend({ locked, setLocked, setHover, compact = false }: {
 }) {
   const streams = useMemo(() => [...flow.streams].sort((a, b) => flow.share[b] - flow.share[a]), []);
   return (
-    <div className={`river-legend${compact ? ' river-legend--compact' : ''}`} role="group" aria-label="Streams of the river: choose one to isolate it">
+    <div className={`river-legend${compact ? ' river-legend--compact' : ''}`} role="group" aria-label={tr('Streams of the river: choose one to isolate it', '長河的支流：選一道單獨檢視')}>
       {streams.map((s) => (
         <button
           key={s}
@@ -800,13 +812,13 @@ function Detail({ stream }: { stream: StreamId | null }) {
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.2, ease: [0.2, 0.8, 0.2, 1] }}
           >
-            <div className="river-detail__eyebrow"><span className="dot" /> Stream</div>
+            <div className="river-detail__eyebrow"><span className="dot" /> {tr('Stream', '支流')}</div>
             <h3 className="river-detail__title">{STREAM[stream].label}</h3>
             <p className="river-detail__blurb">{STREAM[stream].blurb}</p>
             <dl className="river-detail__stats">
-              <div><dt>Share of the river</dt><dd>{pct(flow.share[stream])}</dd></div>
-              <div><dt>Strongest</dt><dd>c. {roundYear(flow.peak[stream])}</dd></div>
-              <div><dt>Words here</dt><dd>{(data.wordsByStream.get(stream) ?? []).length}</dd></div>
+              <div><dt>{tr('Share of the river', '占全河比例')}</dt><dd>{pct(flow.share[stream])}</dd></div>
+              <div><dt>{tr('Strongest', '最盛期')}</dt><dd>{tr(`c. ${roundYear(flow.peak[stream])}`, `約 ${roundYear(flow.peak[stream])} 年`)}</dd></div>
+              <div><dt>{tr('Words here', '收錄單字')}</dt><dd>{(data.wordsByStream.get(stream) ?? []).length}</dd></div>
             </dl>
             {ex.length > 0 && (
               <div className="river-detail__words">
@@ -823,12 +835,16 @@ function Detail({ stream }: { stream: StreamId | null }) {
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.2, ease: [0.2, 0.8, 0.2, 1] }}
           >
-            <div className="river-detail__eyebrow">How to read the river</div>
-            <h3 className="river-detail__title">{flow.streams.length} streams, <em>one</em> river</h3>
+            <div className="river-detail__eyebrow">{tr('How to read the river', '怎麼讀這條河')}</div>
+            <h3 className="river-detail__title">
+              {isZh
+                ? <>{flow.streams.length} 道支流，匯成<em>一</em>條河</>
+                : <>{flow.streams.length} streams, <em>one</em> river</>}
+            </h3>
             <ul className="river-detail__how">
-              <li><span className="river-how river-how--width" aria-hidden="true" />Width shows how many new words a source was sending at the time.</li>
-              <li><span className="river-how river-how--glint" aria-hidden="true" />Each glint is a word, placed at the year it was first recorded. Hover to meet it; click to read its story.</li>
-              <li><span className="river-how river-how--pin" aria-hidden="true" />Pins mark the moments that changed the flow.</li>
+              <li><span className="river-how river-how--width" aria-hidden="true" />{tr('Width shows how many new words a source was sending at the time.', '寬度代表某個來源在當時送進多少新詞。')}</li>
+              <li><span className="river-how river-how--glint" aria-hidden="true" />{tr('Each glint is a word, placed at the year it was first recorded. Hover to meet it; click to read its story.', '每一點閃光是一個單字，位置是它最早有文獻記載的年份。滑鼠移上去認識它，點一下讀它的故事。')}</li>
+              <li><span className="river-how river-how--pin" aria-hidden="true" />{tr('Pins mark the moments that changed the flow.', '圖釘標出改變水流的時刻。')}</li>
             </ul>
           </motion.div>
         )}
@@ -840,21 +856,23 @@ function Detail({ stream }: { stream: StreamId | null }) {
 function A11yFallback() {
   return (
     <div className="sr-only">
-      <h3>The streams of English, from largest to smallest</h3>
+      <h3>{tr('The streams of English, from largest to smallest', '英語的各道支流，由大到小')}</h3>
       <ul>
         {[...flow.streams].sort((a, b) => flow.share[b] - flow.share[a]).map((s) => {
           const ex = examples(s, 5);
           return (
             <li key={s}>
-              {STREAM[s].label}: about {pct(flow.share[s])} of new words, strongest around {roundYear(flow.peak[s])}. {STREAM[s].blurb}{' '}
-              {ex.length > 0 && <>Examples: {ex.map((w, i) => <span key={w.id}>{i > 0 && ', '}<a href={href.word(w.id)}>{w.word}</a></span>)}.</>}
+              {isZh
+                ? `${STREAM[s].label}：占新詞${zhShare(flow.share[s])}，${roundYear(flow.peak[s])} 年前後最盛。${STREAM[s].blurb}`
+                : <>{STREAM[s].label}: about {pct(flow.share[s])} of new words, strongest around {roundYear(flow.peak[s])}. {STREAM[s].blurb}{' '}</>}
+              {ex.length > 0 && <>{tr('Examples: ', '例如：')}{ex.map((w, i) => <span key={w.id}>{i > 0 && tr(', ', '、')}<a href={href.word(w.id)}>{w.word}</a></span>)}{tr('.', '。')}</>}
             </li>
           );
         })}
       </ul>
-      <h3>Moments that changed the flow</h3>
+      <h3>{tr('Moments that changed the flow', '改變水流的時刻')}</h3>
       <ol>
-        {data.events.map((e, i) => <li key={i}>{formatYear(e.year)}: {e.title}. {e.blurb}</li>)}
+        {data.events.map((e, i) => <li key={i}>{formatYear(e.year)}{tr(': ', '：')}{e.title}{tr('. ', '。')}{e.blurb}</li>)}
       </ol>
     </div>
   );

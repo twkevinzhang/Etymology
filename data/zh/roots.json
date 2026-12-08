@@ -1,0 +1,402 @@
+{
+  "bher-carry": {
+    "meaning": "攜帶；生育",
+    "blurb": "一個字根，兩段壯遊：走日耳曼路線，它成了 bear、birth 和 burden；走拉丁文和希臘語路線，它成了 fertile、transfer、offer 和 metaphor。"
+  },
+  "wed-water": {
+    "meaning": "水",
+    "blurb": "原始印歐語的「水」一路流進 water 和 wet、俄語 vodka、希臘語 hydro-，以及拉丁文 unda（波浪），後者又生出 redundant 和 abundance。"
+  },
+  "gno-know": {
+    "meaning": "知道",
+    "blurb": "日耳曼這邊有 know、can 和 cunning；經拉丁文和希臘語傳來的有 noble、ignore、notice 和 diagnosis。"
+  },
+  "ped-foot": {
+    "meaning": "腳",
+    "blurb": "foot 和 fetter；拉丁文 pes 生出 pedal、pedestrian 和 impede；希臘語 pous 生出 octopus 和 podium。"
+  },
+  "me-measure": {
+    "meaning": "測量",
+    "blurb": "月亮是時間的量尺：moon、month、measure、meter、dimension。"
+  },
+  "dhe-put": {
+    "meaning": "安置、放、做",
+    "blurb": "日耳曼語支有 do 和 deed；拉丁文有 facere（fact、factory、affect、perfect），希臘語有 thesis 和 theme。"
+  },
+  "ster-star": {
+    "meaning": "星",
+    "blurb": "star、astronomy、asterisk、stellar，還有 disaster，字面意思是「凶星」。"
+  },
+  "gene-beget": {
+    "meaning": "生育、繁衍",
+    "blurb": "kin、kind 和 king；gene、genius、nature、nation、native 和 pregnant。"
+  },
+  "leuk-light": {
+    "meaning": "光、明亮",
+    "blurb": "light、lunar、lucid、illuminate、lux，還有 lynx（眼睛發亮的貓）。"
+  },
+  "wert-turn": {
+    "meaning": "轉動",
+    "blurb": "-ward、worth 和 weird；拉丁文 vertere 生出 verse、version、convert、prose 和 vertebra。"
+  },
+  "dyew-sky": {
+    "meaning": "照耀；天空、神",
+    "blurb": "光明的天神：Tuesday、Zeus、Jupiter、divine、deity、diary 和 journal。"
+  },
+  "weid-see": {
+    "meaning": "看見；知道",
+    "blurb": "wit、wise 和 wisdom；vision、video、evidence；希臘語的 idea 和 history；凱爾特的 druid。"
+  },
+  "kerd-heart": {
+    "meaning": "心",
+    "blurb": "heart；拉丁文 cor 生出 cordial、courage 和 record；希臘語 kardia 生出 cardiac。"
+  },
+  "mehter-mother": {
+    "meaning": "母親",
+    "blurb": "mother、maternal、matrix、matter 和 metropolis。"
+  },
+  "pehter-father": {
+    "meaning": "父親",
+    "blurb": "father；拉丁文 pater 生出 paternal、patron、pattern 和 patriot。"
+  },
+  "dwoh-two": {
+    "meaning": "二",
+    "blurb": "two、twin、twelve、between；dual、double、dozen、diploma。"
+  },
+  "newo-new": {
+    "meaning": "新的",
+    "blurb": "new、novel、novice、renovate、neon。"
+  },
+  "nekwt-night": {
+    "meaning": "夜",
+    "blurb": "night、nocturnal、equinox。"
+  },
+  "kwon-dog": {
+    "meaning": "狗",
+    "blurb": "日耳曼語支的 hound；經拉丁文而來的 canine、kennel 和 canary；經希臘語而來的 cynic（像狗一樣的哲學家）。"
+  },
+  "ekwo-horse": {
+    "meaning": "馬",
+    "blurb": "古英語 eoh 早已消亡，字根卻活在 equine、equestrian 和 hippopotamus（河馬）裡。"
+  },
+  "ghosti-guest": {
+    "meaning": "陌生人、客人、主人",
+    "blurb": "陌生人可能是客，也可能是敵：guest、host、hostile、hospital、hotel、hostage。"
+  },
+  "sal-salt": {
+    "meaning": "鹽",
+    "blurb": "salt；salary、salad、sauce、sausage、salsa、saline。"
+  },
+  "ker-horn": {
+    "meaning": "角、頭",
+    "blurb": "horn、hart；unicorn 和 cornea；希臘語 keras 生出 rhinoceros 和 carrot。"
+  },
+  "sta-stand": {
+    "meaning": "站立",
+    "blurb": "stand、stead、stool；state、station、stable、obstacle；希臘語的 system 和 ecstasy。"
+  },
+  "hreg-straight": {
+    "meaning": "直線前進；統治",
+    "blurb": "right 和 rich；regal、reign、rule、direct、realm；梵語 raja。"
+  },
+  "gwow-cow": {
+    "meaning": "牛",
+    "blurb": "日耳曼語支的 cow；經法語來的 beef；經拉丁文來的 bovine；經希臘語來的 butter 和 bucolic。"
+  },
+  "dent-tooth": {
+    "meaning": "牙齒",
+    "blurb": "tooth；dental、dentist、dandelion（獅子的牙齒）；orthodontist。"
+  },
+  "hewg-increase": {
+    "meaning": "增加",
+    "blurb": "eke 和 nickname；auction、augment、author 和 August。"
+  },
+  "mer-die": {
+    "meaning": "死亡、消失",
+    "blurb": "murder；mortal、mortgage（死亡抵押）和 ambrosia（不死者的食物）。"
+  },
+  "spek-observe": {
+    "meaning": "看、觀察",
+    "blurb": "spy；spectacle、inspect、despise；希臘語 skopos 生出 telescope、sceptic 和 bishop。"
+  },
+  "pleu-flow": {
+    "meaning": "流動、漂浮",
+    "blurb": "漂浮就是讓流水載著走：日耳曼語支有 fly、float 和 fleet；拉丁文 pluvia（雨）為 plover 命了名；希臘語 pleúmōn（會浮起來的肺）則藏在 pneumonia 背後。"
+  },
+  "leg-gather": {
+    "meaning": "收集；說話",
+    "blurb": "把字詞收攏起來，就是說話：lecture、legend、logic、lexicon、catalogue，還有每一個 -logy。"
+  },
+  "dhghem-earth": {
+    "meaning": "土地",
+    "blurb": "human、humble、humus；希臘語的 chameleon（地上的獅子）；還有 bridegroom 裡的 groom。"
+  },
+  "swesor-sister": {
+    "meaning": "姊妹",
+    "blurb": "sister；sorority；cousin。"
+  },
+  "nomn-name": {
+    "meaning": "名字",
+    "blurb": "name；noun、nominate、renown；希臘語 onoma 生出 anonymous 和 synonym。"
+  },
+  "wlkwo-wolf": {
+    "meaning": "狼",
+    "blurb": "wolf；希臘語 lykos 生出 lycanthrope；拉丁文 lupus 生出 lupine。"
+  },
+  "ghel-shine": {
+    "meaning": "閃耀；黃、綠",
+    "blurb": "yellow、gold、gleam、glass、glow；希臘語的 chlorine（淡綠色）。"
+  },
+  "bhreg-break": {
+    "meaning": "打破",
+    "blurb": "break、breach；fraction、fragile、fracture。"
+  },
+  "tre-three": {
+    "meaning": "三",
+    "blurb": "three、thrice、third；trio、trinity、tripod。"
+  },
+  "kmtom-hundred": {
+    "meaning": "百",
+    "blurb": "hundred；cent、century、percent；希臘語 hekaton；梵語 śata。"
+  },
+  "men-think": {
+    "meaning": "思考",
+    "blurb": "mind；mental、mention、monitor；希臘語的 mania、mentor；梵語 mantra。"
+  },
+  "ag-drive": {
+    "meaning": "驅趕、牽引",
+    "blurb": "act、agent、agile；希臘語的 agony、protagonist；acre。"
+  },
+  "kel-cover": {
+    "meaning": "覆蓋、隱藏",
+    "blurb": "hell、hall、helmet、hole；cell、conceal、color；希臘語的 apocalypse。"
+  },
+  "wegh-carry": {
+    "meaning": "用車載運",
+    "blurb": "way、weigh、wagon、wiggle；vehicle、vector、convey、vex。"
+  },
+  "ghabh-take": {
+    "meaning": "給予或接受",
+    "blurb": "give、gift；habit、able、exhibit、prohibit。"
+  },
+  "bheid-split": {
+    "meaning": "劈開",
+    "blurb": "日耳曼語支有 bite、bit 和 bitter，古諾斯語帶來 bait；拉丁文 findere（劈開）生出 fissure 和 fission。"
+  },
+  "sekw-follow": {
+    "meaning": "跟隨",
+    "blurb": "second、sequence、sect、consequence、pursue、suit。"
+  },
+  "wers-rub": {
+    "meaning": "攪亂、混淆",
+    "blurb": "worse、war（經法蘭克語 werra）、guerrilla。"
+  },
+  "bhrater-brother": {
+    "meaning": "兄弟",
+    "blurb": "日耳曼語支的 brother；拉丁文 frāter 生出 fraternal 和 fraternity，法語 frère 生出 friar，也就是名副其實以「兄弟」相稱的修士。"
+  },
+  "sehwl-sun": {
+    "meaning": "太陽",
+    "blurb": "sun 和 Sunday 從它帶 n 的形式長出來；拉丁文 sōl 生出 solar、solstice 和 parasol；希臘語 hḗlios 生出 helium，這個元素最早是在日光中發現的。"
+  },
+  "pehwr-fire": {
+    "meaning": "火（作為物質，而非有生命的力量）",
+    "blurb": "日耳曼語支有 fire 和 bonfire；希臘語 pûr 生出 pyre、pyrotechnics 和 pyromania。"
+  },
+  "hweh-blow": {
+    "meaning": "吹",
+    "blurb": "wind、weather 和 window（古諾斯語的「風眼」）；拉丁文 ventus 生出 vent 和 ventilate；梵語 nirvāṇa 就是火焰的「吹熄」。"
+  },
+  "deru-tree": {
+    "meaning": "樹、木；堅實",
+    "blurb": "tree、true、trust 和 truce：都像橡樹一樣牢靠。希臘語 drûs（橡樹）生出 dryad；凱爾特的 druid 大概就是「識橡樹者」。"
+  },
+  "wihro-man": {
+    "meaning": "男人",
+    "blurb": "古英語 wer 還活在 werewolf 和 world（「人的時代」）裡；拉丁文 vir 生出 virile、virtue 和 virtuoso。"
+  },
+  "yeher-year": {
+    "meaning": "年、季節",
+    "blurb": "日耳曼語支的 year；希臘語 hṓrā（季節、時辰）生出 hour、horoscope 和 horology。"
+  },
+  "hrewdh-red": {
+    "meaning": "紅",
+    "blurb": "red、ruddy 和 rust；拉丁文 ruber 生出 ruby、rubric 和 rubella；法語 rouge；希臘語 eruthrós 生出 erythrocyte（紅血球）。"
+  },
+  "nas-nose": {
+    "meaning": "鼻",
+    "blurb": "nose 和 nostril；拉丁文 nāsus 生出 nasal 和 nasturtium（「扭鼻子草」）。"
+  },
+  "preyh-dear": {
+    "meaning": "愛；親愛的",
+    "blurb": "friend（「愛人者」）、free（原指「親愛的、自家人」）和 Friday（Frigg 之日）；梵語 priyá（親愛的）。"
+  },
+  "leubh-love": {
+    "meaning": "愛、關懷",
+    "blurb": "日耳曼語支有 love、lief 和 believe；拉丁文 libīdō（慾望）；俄語 lyubov'（愛）。"
+  },
+  "werdh-word": {
+    "meaning": "字詞",
+    "blurb": "日耳曼語支的 word；拉丁文 verbum 生出 verb、verbal、verbose、adverb 和 proverb。"
+  },
+  "reh-reason": {
+    "meaning": "推理、計算",
+    "blurb": "日耳曼語支有 read、riddle 和 rede（忠告）；拉丁文 rērī（估算）生出 reason、ratio、ration 和 rate。"
+  },
+  "hews-dawn": {
+    "meaning": "黎明；照耀",
+    "blurb": "east、Easter 和 Austria（Österreich，「東方之國」）；拉丁文 aurōra 和希臘語 Ēṓs 都是黎明。"
+  },
+  "mus-mouse": {
+    "meaning": "老鼠",
+    "blurb": "日耳曼語支的 mouse；拉丁文 mūsculus（小老鼠）生出 muscle 和 mussel。"
+  },
+  "peisk-fish": {
+    "meaning": "魚",
+    "blurb": "日耳曼語支的 fish；拉丁文 piscis 生出 Pisces、piscine 和 porpoise（「豬魚」）。"
+  },
+  "porko-pig": {
+    "meaning": "小豬",
+    "blurb": "英語的 farrow（一窩小豬）；拉丁文 porcus 生出 pork、porcupine（「帶刺的豬」）和 porpoise（「豬魚」）；荷蘭語 varken 生出 aardvark（「土豬」）。"
+  },
+  "kaput-head": {
+    "meaning": "頭",
+    "blurb": "拉丁文 caput（頭）生出 chief、chef、captain、capital、cattle 和 kerchief（蓋頭巾）；英語 head 大概是它的日耳曼親戚。"
+  },
+  "deik-show": {
+    "meaning": "展示、指出；宣告",
+    "blurb": "拉丁文 dīcere（說）生出 verdict、dictionary、judge（宣說法律的人）和 indicate；日耳曼語支有 teach 和 token；希臘語 deiknynai（展示）。"
+  },
+  "wet-year": {
+    "meaning": "年",
+    "blurb": "古英語 wether（滿一歲的公羊）；拉丁文 vetus（老的）生出 veteran 和 inveterate；vitulus（一歲小牛）大概生出了 veal 和 vellum。"
+  },
+  "pau-little": {
+    "meaning": "少、小",
+    "blurb": "日耳曼語支有 few 和 foal；拉丁文 pauper 和 pullus 生出 poor、poverty、pauper 和 poultry。"
+  },
+  "gher-enclose": {
+    "meaning": "抓握、圍起",
+    "blurb": "日耳曼語支有 yard、garden 和 girdle；拉丁文 hortus 和 cohors 生出 horticulture、cohort、court 和 courtesy。"
+  },
+  "ar-fit": {
+    "meaning": "接合",
+    "blurb": "日耳曼語支的 arm；拉丁文 ars 和 arma 生出 art、army、armada 和 alarm；希臘語 harmonia 生出 harmony。"
+  },
+  "nau-boat": {
+    "meaning": "船",
+    "blurb": "拉丁文 nāvis 生出 navy、naval、nave 和 navigate；希臘語 naus 生出 nautical、nausea（暈船）和 astronaut。"
+  },
+  "sol-whole": {
+    "meaning": "完整、保全",
+    "blurb": "拉丁文 salvus、solidus 和 salūs 生出 safe、save、salute、solid 和 soldier（為一枚 solidus 金幣效力的人）。"
+  },
+  "pet-fly": {
+    "meaning": "急衝、飛",
+    "blurb": "日耳曼語支的 feather；拉丁文 petere（尋求）生出 appetite、petition、compete 和 repeat；希臘語 pteron（翅膀）生出 helicopter 和 pterodactyl。"
+  },
+  "pekw-cook": {
+    "meaning": "烹煮、成熟",
+    "blurb": "拉丁文 coquere 生出 cook、kitchen、cuisine、biscuit（烤兩次的）和 precocious（早熟的）；希臘語 peptein 生出 peptic。"
+  },
+  "ker-grow": {
+    "meaning": "生長",
+    "blurb": "拉丁文 crēscere 和 creāre 生出 crescent、croissant、increase、create、concrete 和 recruit；穀物女神 Ceres 則帶來了 cereal。"
+  },
+  "ghend-seize": {
+    "meaning": "抓住、拿取",
+    "blurb": "get 和 forget 經古諾斯語傳來；拉丁文 prehendere 生出 prison、comprehend、apprentice、enterprise 和 entrepreneur。"
+  },
+  "gwem-come": {
+    "meaning": "來",
+    "blurb": "日耳曼語支的 come；拉丁文 venīre 生出 adventure、avenue、convent、event、prevent、revenue 和 souvenir。"
+  },
+  "weik-settlement": {
+    "meaning": "氏族、聚落",
+    "blurb": "拉丁文 villa 和 vīcus 生出 village、villain、vicinity，以及（經由古英語 wīc）Norwich 的 -wich；希臘語 oikos（房屋）生出 economy 和 ecology。"
+  },
+  "peku-cattle": {
+    "meaning": "牛羊、牲畜",
+    "blurb": "長著腳的財富：古英語 feoh（fee）；拉丁文 pecū 生出 pecūnia（金錢），進而有 pecuniary、impecunious，還有 peculiar。"
+  },
+  "deh-give": {
+    "meaning": "給予",
+    "blurb": "拉丁文 dare 和 dōnum 生出 data、date、donate、pardon、render、tradition、treason 和 rendezvous；希臘語 dōron（禮物）生出 Dorothy 和 Theodore。"
+  },
+  "al-beyond": {
+    "meaning": "在彼方、其他的",
+    "blurb": "日耳曼語支的 else；拉丁文 alius、alter 和 ultrā 生出 alien、alias、alibi、alter、ultimate 和 outrage；希臘語 allos 生出 allegory。"
+  },
+  "deuk-lead": {
+    "meaning": "引領、拉",
+    "blurb": "日耳曼語支有 tug、tow 和 team；拉丁文 dūcere 和 dux 生出 duke、duct、educate、conduct、produce 和 seduce。"
+  },
+  "kand-shine": {
+    "meaning": "照耀、發光",
+    "blurb": "拉丁文 candēre（發出白光）生出 candle、candid、candidate、chandelier、incandescent 和 incense。"
+  },
+  "ei-go": {
+    "meaning": "走、去",
+    "blurb": "拉丁文 īre（去）生出 exit、issue、ambition、itinerary、transit、initial 和 perish；還有古英語 ēode（「去了」）。"
+  },
+  "eue-empty": {
+    "meaning": "離開、捨棄；空的",
+    "blurb": "日耳曼語支有 wane 和 want；拉丁文 vacuus 和 vānus 生出 vacuum、vacation、vacant、vain、vanish 和 void。"
+  },
+  "meue-push": {
+    "meaning": "推開、移動",
+    "blurb": "拉丁文 movēre 生出 move、motion、motor、emotion、moment、momentum、mobile 和 mob。"
+  },
+  "kweie-rest": {
+    "meaning": "休息、安靜",
+    "blurb": "日耳曼語支的 while；拉丁文 quiēs 生出 quiet、quit、quite、coy、acquit、tranquil 和 requiem。"
+  },
+  "sen-old": {
+    "meaning": "年老的",
+    "blurb": "拉丁文 senex 和 senior 生出 senate、senile、senior、sire、sir 和 surly（原作「sirly」，擺老爺架子的）；愛爾蘭語 sean（老的）。"
+  },
+  "dem-house": {
+    "meaning": "房屋、家戶",
+    "blurb": "日耳曼語支的 timber（原指建築物）；拉丁文 domus 和 dominus 生出 domestic、dome、dominion、danger 和 dungeon；希臘語 despotēs 生出 despot。"
+  },
+  "stere-spread": {
+    "meaning": "鋪開、撒布",
+    "blurb": "日耳曼語支有 strew 和 straw；拉丁文 sternere 和 struere 生出 street、stratum、structure、construct、destroy 和 instrument。"
+  },
+  "dekm-ten": {
+    "meaning": "十",
+    "blurb": "日耳曼語支的 ten；拉丁文 decem 生出 December、decimal、decimate、dean 和 dime；希臘語 deka 生出 decade。"
+  },
+  "sek-cut": {
+    "meaning": "切割",
+    "blurb": "日耳曼語支有 saw、scythe 和 sedge；拉丁文 secāre 生出 section、segment、sector、insect、dissect 和 sickle。"
+  },
+  "per-pass": {
+    "meaning": "引渡、通過",
+    "blurb": "日耳曼語支有 ford、fare 和 fjord；拉丁文 portus 和 porta 生出 port、portal、porch、opportunity 和 importune。"
+  },
+  "yewg-join": {
+    "meaning": "連接、套軛",
+    "blurb": "日耳曼語支的 yoke；拉丁文 iungere 生出 join、junction、conjugal 和 jugular；梵語 yoga 是身心的「套軛」。"
+  },
+  "gwerh-heavy": {
+    "meaning": "重的",
+    "blurb": "拉丁文 gravis 生出 grave、gravity 和 grief；希臘語 barys 生出 baritone 和 barometer；梵語 guru 是「有分量的」老師。"
+  },
+  "kers-run": {
+    "meaning": "奔跑",
+    "blurb": "拉丁文 currere 生出 current、course、courier 和 occur；高盧語 karros（貨車）一路滾成了 car、carry、cargo、career 和 charge。"
+  },
+  "dheigh-form": {
+    "meaning": "揉捏陶土；塑造、築牆",
+    "blurb": "dough 和 lady（「揉麵包的人」）；拉丁文 fingere 生出 figure、fiction 和 feign；伊朗人的圍牆花園則成了 paradise。"
+  },
+  "gwen-woman": {
+    "meaning": "女人",
+    "blurb": "日耳曼語支的 queen；希臘語 gynē 生出 gynaecology 和 misogyny；愛爾蘭語 bean 帶來 banshee，「仙丘的女子」。"
+  },
+  "bheh-speak": {
+    "meaning": "說、講",
+    "blurb": "拉丁文 fari 生出 fame、fable、fate 和 infant（「還不會說話的」）；希臘語 phōnē 生出 phone、symphony 和 telephone，phēmē 生出 euphemism 和 blasphemy。"
+  }
+}

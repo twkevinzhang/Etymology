@@ -4,6 +4,7 @@ import { area, curveMonotoneX, line } from 'd3-shape';
 import { scaleLinear } from 'd3-scale';
 import { formatYear } from '../data';
 import type { SheetWord } from './model';
+import { isZh, tr } from '../i18n';
 
 // ── Datamuse: occurrences per million words (Google Books Ngram) ───────────────
 
@@ -54,12 +55,12 @@ function oneIn(f: number): string {
 }
 
 const BANDS: [number, string][] = [
-  [1000, 'one of the commonest words in English'],
-  [100, 'an everyday word'],
-  [10, 'a common word'],
-  [1, 'a familiar word'],
-  [0.1, 'an uncommon word'],
-  [0, 'a rare word'],
+  [1000, tr('one of the commonest words in English', '英語中最常用的字之一')],
+  [100, tr('an everyday word', '天天用得到的字')],
+  [10, tr('a common word', '常用字')],
+  [1, tr('a familiar word', '眼熟的字')],
+  [0.1, tr('an uncommon word', '不常見的字')],
+  [0, tr('a rare word', '罕用字')],
 ];
 const band = (f: number) => BANDS.find(([min]) => f >= min)![1];
 
@@ -140,7 +141,7 @@ function UsageChart({ sw }: { sw: SheetWord }) {
   return (
     <div className="ws-usage" ref={wrap}>
       {w > 0 && (
-        <svg width={w} height={H} className="ws-usage__svg" role="img" aria-label={`Estimated relative usage from ${formatYear(x0)} to ${formatYear(x1)}, peaking around ${formatYear(peak[0])}`}>
+        <svg width={w} height={H} className="ws-usage__svg" role="img" aria-label={tr(`Estimated relative usage from ${formatYear(x0)} to ${formatYear(x1)}, peaking around ${formatYear(peak[0])}`, `${formatYear(x0)} 至 ${formatYear(x1)} 年的相對使用量估計，高峰約在 ${formatYear(peak[0])} 年`)}>
           <defs>
             <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="var(--c)" stopOpacity="0.42" />
@@ -177,14 +178,14 @@ function UsageChart({ sw }: { sw: SheetWord }) {
             {sw.status !== 'living' && sw.died !== undefined && sw.died >= x0 && sw.died <= x1 && (
               <g className="ws-usage__died">
                 <line x1={x(sw.died)} x2={x(sw.died)} y1={M.t} y2={H - M.b} />
-                <text x={x(sw.died) + 6} y={M.t + 10}>† c. {formatYear(sw.died)}</text>
+                <text x={x(sw.died) + 6} y={M.t + 10}>† {tr('c.', '約')} {formatYear(sw.died)}</text>
               </g>
             )}
           </g>
           <motion.g initial={reduce ? false : { opacity: 0 }} animate={inView ? { opacity: hover === null ? 1 : 0 } : undefined} transition={{ delay: hover === null ? (reduce ? 0 : 1.5) : 0, duration: 0.3 }}>
             <circle cx={x(peak[0])} cy={y(peak[1])} r={4} className="ws-usage__peak" />
             <text x={Math.min(Math.max(x(peak[0]), M.l + 40), w - M.r - 40)} y={y(peak[1]) - 11} textAnchor="middle" className="ws-usage__peaklabel">
-              Peak · {formatYear(peak[0])}
+              {tr('Peak', '高峰')} · {formatYear(peak[0])}
             </text>
           </motion.g>
           {hover !== null && (
@@ -212,7 +213,7 @@ function UsageChart({ sw }: { sw: SheetWord }) {
           />
         </svg>
       )}
-      <p className="ws-usage__note">Estimated relative usage (shape, not exact counts) · 100% = the word’s own peak</p>
+      <p className="ws-usage__note">{tr('Estimated relative usage (shape, not exact counts) · 100% = the word’s own peak', '相對使用量估計（看走勢，非精確次數）· 100% = 此字自身的高峰')}</p>
     </div>
   );
 }
@@ -226,27 +227,31 @@ function Today({ f }: { f: number }) {
   return (
     <div className="ws-today" ref={ref}>
       <p className="ws-today__eyebrow">
-        <span className="ws-live-dot" /> Today
+        <span className="ws-live-dot" /> {tr('Today', '今日')}
       </p>
       <p className="ws-today__num">
         <span className="ws-today__approx">≈</span>
         {fmtF(f)}
-        <span className="ws-today__unit">per million words</span>
+        <span className="ws-today__unit">{tr('per million words', '次／每百萬詞')}</span>
       </p>
       <p className="ws-today__desc">
-        Roughly <strong>1 in every {oneIn(f)}</strong> words in print: {band(f)}.
+        {isZh ? (
+          <>印刷文字裡，大約<strong>每 {oneIn(f)} 個詞出現 1 次</strong>：{band(f)}。</>
+        ) : (
+          <>Roughly <strong>1 in every {oneIn(f)}</strong> words in print: {band(f)}.</>
+        )}
       </p>
       <div className="ws-meter" aria-hidden>
         <div className="ws-meter__track" />
         <motion.div className="ws-meter__fill" initial={reduce ? false : { scaleX: 0 }} animate={inView ? { scaleX: pos } : undefined} style={reduce ? { scaleX: pos } : undefined} transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.15 }} />
         <motion.span className="ws-meter__dot" initial={reduce ? false : { left: '0%' }} animate={inView ? { left: `${pos * 100}%` } : undefined} style={reduce ? { left: `${pos * 100}%` } : undefined} transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.15 }} />
         <div className="ws-meter__labels">
-          <span>rare</span>
-          <span>common</span>
-          <span>everyday</span>
+          <span>{tr('rare', '罕見')}</span>
+          <span>{tr('common', '常見')}</span>
+          <span>{tr('everyday', '日常')}</span>
         </div>
       </div>
-      <p className="ws-today__src">Google Books Ngram frequency via Datamuse</p>
+      <p className="ws-today__src">{tr('Google Books Ngram frequency via Datamuse', 'Google Books Ngram 詞頻，經由 Datamuse')}</p>
     </div>
   );
 }
@@ -257,21 +262,25 @@ export function Popularity({ sw }: { sw: SheetWord }) {
   if (!hasUsage && !f) return null;
 
   const title = (() => {
-    if (!hasUsage) return <>How common is it <em>today</em>?</>;
+    if (!hasUsage) return isZh ? <><em>現在</em>有多常用？</> : <>How common is it <em>today</em>?</>;
     const u = sw.usage!;
     const peak = u.reduce((a, b) => (b[1] > a[1] ? b : a));
     const lastV = u[u.length - 1][1];
-    if (sw.status !== 'living') return <>Faded by <em>{formatYear(sw.died ?? u[u.length - 1][0])}</em></>;
-    if (lastV >= 92) return <>Still near its <em>peak</em></>;
-    if (peak[0] < 1800 && lastV < 50) return <>A long, slow <em>decline</em></>;
+    if (sw.status !== 'living') {
+      const gone = formatYear(sw.died ?? u[u.length - 1][0]);
+      return isZh ? <>到 <em>{gone}</em> 年已式微</> : <>Faded by <em>{gone}</em></>;
+    }
+    if (lastV >= 92) return isZh ? <>至今仍近<em>高峰</em></> : <>Still near its <em>peak</em></>;
+    if (peak[0] < 1800 && lastV < 50) return isZh ? <>漫長而緩慢的<em>衰退</em></> : <>A long, slow <em>decline</em></>;
     const span = u[u.length - 1][0] - u[0][0];
-    return <>Most popular around <em>{formatYear(span > 150 ? Math.round(peak[0] / 10) * 10 : peak[0])}</em></>;
+    const top = formatYear(span > 150 ? Math.round(peak[0] / 10) * 10 : peak[0]);
+    return isZh ? <><em>{top}</em> 年前後最風行</> : <>Most popular around <em>{top}</em></>;
   })();
 
   return (
     <section className="ws-sec ws-pop-sec">
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">Popularity</p>
+        <p className="ws-sec__eyebrow">{tr('Popularity', '熱門程度')}</p>
         <h2 className="ws-sec__title">{title}</h2>
       </div>
       <div className={`ws-pop${hasUsage ? '' : ' is-solo'}${f ? '' : ' no-today'}`}>

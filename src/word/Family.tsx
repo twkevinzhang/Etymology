@@ -6,6 +6,7 @@ import { href } from '../lib/router';
 import type { SheetWord } from './model';
 import { langInfo } from './langs';
 import { IconArrow } from './icons';
+import { isZh, tr } from '../i18n';
 
 const MAX = 24;
 
@@ -55,12 +56,18 @@ export function Family({ sw }: { sw: SheetWord }) {
   return (
     <section className="ws-sec ws-fam-sec">
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">The family</p>
+        <p className="ws-sec__eyebrow">{tr('The family', '字族')}</p>
         <h2 className="ws-sec__title">
-          From the root <em className="old">{root.form}</em>
+          {tr('From the root', '源自字根')} <em className="old">{root.form}</em>
         </h2>
         <p className="ws-sec__lede">
-          {root.meaning ? <>‘{root.meaning}’ in {rl.name}. </> : <>{rl.name}. </>}
+          {isZh ? (
+            root.meaning ? <>在{rl.name}中意為「{root.meaning}」。</> : <>{rl.name}。</>
+          ) : root.meaning ? (
+            <>‘{root.meaning}’ in {rl.name}. </>
+          ) : (
+            <>{rl.name}. </>
+          )}
           {root.blurb}
         </p>
       </div>
@@ -129,11 +136,11 @@ export function Family({ sw }: { sw: SheetWord }) {
       </div>
       {root.id && (
         <a className="ws-more" href={href.root(root.id)}>
-          Explore the whole <span className="old">{root.form}</span> family
+          {tr('Explore the whole', '看看整個')} <span className="old">{root.form}</span> {tr('family', '字族')}
           <IconArrow dir="right" />
         </a>
       )}
-      {sw.family.length > MAX - 1 && <p className="ws-footnote">Showing {MAX - 1} of {sw.family.length} relatives.</p>}
+      {sw.family.length > MAX - 1 && <p className="ws-footnote">{tr(`Showing ${MAX - 1} of ${sw.family.length} relatives.`, `${sw.family.length} 個親屬詞中顯示 ${MAX - 1} 個。`)}</p>}
     </section>
   );
 }
@@ -144,14 +151,14 @@ export function Related({ sw }: { sw: SheetWord }) {
     <section className="ws-sec ws-rel-sec">
       {items.length > 0 && (
         <>
-          <p className="ws-sec__eyebrow">Keep exploring</p>
+          <p className="ws-sec__eyebrow">{tr('Keep exploring', '繼續探索')}</p>
           <ul className="ws-chips">
             {items.map(({ id, w }) => (
               <li key={id}>
                 <a className="chip ws-chip" href={href.word(w?.id ?? id)} style={{ '--c': w ? wordColor(w) : 'var(--ink-4)' } as React.CSSProperties}>
                   <span className="dot" />
                   {w?.word ?? id}
-                  {!w && <span className="ws-chip__live">live</span>}
+                  {!w && <span className="ws-chip__live">{tr('live', '即時')}</span>}
                 </a>
               </li>
             ))}
@@ -159,7 +166,11 @@ export function Related({ sw }: { sw: SheetWord }) {
         </>
       )}
       <a className="ws-wikt" href={sw.wikiUrl} target="_blank" rel="noopener noreferrer">
-        Explore <em>{sw.word}</em> on Wiktionary
+        {isZh ? (
+          <>到 Wiktionary 查看 <em>{sw.word}</em></>
+        ) : (
+          <>Explore <em>{sw.word}</em> on Wiktionary</>
+        )}
         <IconArrow dir="up-right" />
       </a>
     </section>

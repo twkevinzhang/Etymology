@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
+import type { Language } from '../../data';
 import { data, langColor } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { href, useRoute } from '../../lib/router';
 import { STREAM } from '../../lib/streams';
 import Pour from './Pour';
@@ -46,12 +48,23 @@ export default function Languages() {
     <section id="languages" className="section lg" aria-labelledby="languages-title">
       <div className="page">
         <motion.header className="section__head" initial="hide" whileInView="show" viewport={{ once: true, amount: 0.5 }} variants={{ show: { transition: { staggerChildren: reduced ? 0 : 0.09 } } }}>
-          <motion.div className="section__eyebrow" variants={rise}>Chapter 3 · The ancestors</motion.div>
+          <motion.div className="section__eyebrow" variants={rise}>{tr('Chapter 3 · The ancestors', '第 3 章 · 祖先')}</motion.div>
           <motion.h2 id="languages-title" className="section__title" variants={rise}>
-            English is a <em>borrower</em>
+            {isZh ? (
+              <>
+                英語是個<em>借詞大戶</em>
+              </>
+            ) : (
+              <>
+                English is a <em>borrower</em>
+              </>
+            )}
           </motion.h2>
           <motion.p className="section__lede" variants={rise}>
-            Only about a quarter of the dictionary was inherited from Old English. The rest came from Latin and French, from Greek and Norse — and from almost every language English has ever met.
+            {tr(
+              'Only about a quarter of the dictionary was inherited from Old English. The rest came from Latin and French, from Greek and Norse — and from almost every language English has ever met.',
+              '詞典裡只有大約四分之一的詞承繼自古英語。其餘來自拉丁文和法語、希臘語和古諾斯語——以及英語打過交道的幾乎每一種語言。',
+            )}
           </motion.p>
         </motion.header>
 
@@ -59,16 +72,19 @@ export default function Languages() {
 
         <div className="lg-family">
           <motion.div className="lg-family__head" initial={reduced ? false : { opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.6 }} transition={{ duration: 0.7, ease: EASE }}>
-            <h3 className="lg-h3">The family tree</h3>
+            <h3 className="lg-h3">{tr('The family tree', '語言家譜')}</h3>
             <p className="lg-cap">
-              By birth, English is Germanic. Through Proto-Indo-European it is a cousin of Latin, Greek, Persian and Sanskrit — the very languages it later borrowed from. Hover or tap a language to trace its line to English.
+              {tr(
+                'By birth, English is Germanic. Through Proto-Indo-European it is a cousin of Latin, Greek, Persian and Sanskrit — the very languages it later borrowed from. Hover or tap a language to trace its line to English.',
+                '論出身，英語屬於日耳曼語。從原始印歐語算起，它和拉丁文、希臘語、波斯語、梵語是表親——後來借詞的對象，正是這幾位。將游標移到或點按任一語言，即可循線追到英語。',
+              )}
             </p>
           </motion.div>
 
           <div className="lg-family__grid">
             <div className="lg-family__tree" ref={treeBox}>
               {forest.main && treeW > 0 && <LangTree main={forest.main} width={treeW} selected={sel} onSelect={select} reduced={reduced} />}
-              {treeW > 0 && treeW < 600 && <div className="lg-pan-hint mono">Swipe to explore · tap a language</div>}
+              {treeW > 0 && treeW < 600 && <div className="lg-pan-hint mono">{tr('Swipe to explore · tap a language', '滑動瀏覽 · 點按語言')}</div>}
             </div>
             <div className="lg-family__detail" ref={detailRef}>{lang && <LangDetail lang={lang} onSelect={select} reduced={reduced} />}</div>
             {forest.others.length > 0 && (
@@ -81,6 +97,12 @@ export default function Languages() {
       </div>
     </section>
   );
+}
+
+/** A family headed by a reconstructed language is named after it: "Afroasiatic family" / "亞非語系". */
+function familyLabel(l: Language): string {
+  if (!/^Proto-/.test(l.nameEn ?? l.name)) return l.name;
+  return isZh ? `${l.name.replace(/^原始/, '').replace(/語$/, '')}語系` : `${l.name.replace(/^Proto-/, '')} family`;
 }
 
 /** Languages outside English's family: other families (with their members) and lone lenders. */
@@ -111,18 +133,18 @@ function Beyond({ trees, selected, onSelect }: { trees: LNode[]; selected?: stri
   );
   return (
     <div className="lg-beyond">
-      <div className="lg-beyond__title mono">Beyond the family · lenders with no shared ancestor</div>
+      <div className="lg-beyond__title mono">{tr('Beyond the family · lenders with no shared ancestor', '家族之外 · 沒有共同祖先的借詞來源')}</div>
       <div className="lg-beyond__groups">
         {families.map((t) => (
           <div key={t.lang.id} className="lg-beyond__g">
-            <div className="lg-beyond__gl">{/^Proto-/.test(t.lang.name) ? `${t.lang.name.replace(/^Proto-/, '')} family` : t.lang.name}</div>
+            <div className="lg-beyond__gl">{familyLabel(t.lang)}</div>
             <div className="lg-beyond__chips">{flat(t).map(({ n, depth }) => chip(n, depth))}</div>
           </div>
         ))}
         {[...byStream.entries()].map(([s, ts]) => (
           <div key={s} className="lg-beyond__g">
             <div className="lg-beyond__gl">{STREAM[s as keyof typeof STREAM]?.label ?? s}</div>
-            <div className="lg-beyond__chips">{ts.sort((a, b) => a.lang.name.localeCompare(b.lang.name)).map((t) => chip(t))}</div>
+            <div className="lg-beyond__chips">{ts.sort((a, b) => a.lang.name.localeCompare(b.lang.name, isZh ? 'zh-Hant' : undefined)).map((t) => chip(t))}</div>
           </div>
         ))}
       </div>

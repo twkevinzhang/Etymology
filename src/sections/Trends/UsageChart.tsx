@@ -3,6 +3,7 @@ import type { KeyboardEvent, PointerEvent as RPointerEvent } from 'react';
 import { AnimatePresence, animate, motion, useInView } from 'framer-motion';
 import { data } from '../../data';
 import type { Word } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { prefersReducedMotion } from '../../lib/theme';
 import { eraAt, firstUsageYear, lastUsageYear, peakYear, timeScale, timeTicks, usage } from './curves';
@@ -183,8 +184,11 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
   const tipW = narrow ? 180 : 220;
   const tipLeft = hx + 18 + tipW > W - 4 ? Math.max(4, hx - 18 - tipW) : hx + 18;
   const summary = series.length
-    ? `Estimated popularity of ${series.map((s) => s.w.word).join(', ')} from ${Math.round(x.d0)} to ${x.d1}, each relative to its own peak.`
-    : 'Empty chart: add a word to plot it.';
+    ? tr(
+        `Estimated popularity of ${series.map((s) => s.w.word).join(', ')} from ${Math.round(x.d0)} to ${x.d1}, each relative to its own peak.`,
+        `${series.map((s) => s.w.word).join('、')} 在 ${Math.round(x.d0)} 至 ${x.d1} 年間的熱門程度估計，各以自身高峰為基準。`,
+      )
+    : tr('Empty chart: add a word to plot it.', '圖表空白：新增單字即可繪製。');
 
   const reveal = inView || prefersReducedMotion();
 
@@ -195,7 +199,7 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
       style={{ height: H }}
       tabIndex={0}
       role="group"
-      aria-label={`${summary} Use the left and right arrow keys to read values by year.`}
+      aria-label={`${summary}${tr(' Use the left and right arrow keys to read values by year.', '用左右方向鍵逐年查看數值。')}`}
       onKeyDown={onKey}
       onBlur={() => kbd && setHover(null)}
     >
@@ -219,8 +223,8 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
             {eras.map((e, i) => {
               const a = x(Math.max(e.start, x.d0));
               const b = x(Math.min(e.end, x.d1));
-              const name = ERA_SHORT[e.id] ?? e.name;
-              const fits = b - a > name.length * 6.6 + 14;
+              const name = isZh ? e.name : (ERA_SHORT[e.id] ?? e.name);
+              const fits = b - a > [...name].reduce((n, c) => n + (c > '\u2e7f' ? 11 : 6.6), 14);
               return (
                 <g key={e.id}>
                   {i % 2 === 1 && <rect x={a} y={m.t} width={Math.max(0, b - a)} height={ih} className="tr-eras__band" />}
@@ -393,7 +397,7 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
                 onPointerLeave={() => onFocus(null)}
               >
                 {l.s.w.word}
-                {l.s.w.status === 'extinct' && <span aria-label="extinct"> †</span>}
+                {l.s.w.status === 'extinct' && <span aria-label={tr('extinct', '已消亡')}> †</span>}
               </motion.a>
             ))}
           </AnimatePresence>
@@ -402,7 +406,7 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
 
       {series.length === 0 && W > 0 && (
         <div className="tr-empty" style={{ left: m.l, top: m.t, width: iw, height: ih }}>
-          <p>Add a word to watch its fortunes rise and fall.</p>
+          <p>{tr('Add a word to watch its fortunes rise and fall.', '新增一個單字，看它的起落。')}</p>
         </div>
       )}
 
@@ -427,7 +431,7 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
                 <li key={s.w.id} className={!born || gone ? 'is-dim' : ''}>
                   <i style={{ background: s.color }} className={s.dash ? 'is-dashed' : ''} />
                   <span className="tr-tip__word">{s.w.word}</span>
-                  <b>{!born ? 'not yet' : gone ? 'gone' : Math.round(v)}</b>
+                  <b>{!born ? tr('not yet', '未出現') : gone ? tr('gone', '已消失') : Math.round(v)}</b>
                 </li>
               ))}
             </ul>
@@ -441,10 +445,10 @@ export default function UsageChart({ series, d0: td0, d1, k: tk, focusId, onFocu
       </AnimatePresence>
 
       <table className="sr-only">
-        <caption>Estimated usage, relative to each word&rsquo;s own peak (100)</caption>
+        <caption>{tr('Estimated usage, relative to each word’s own peak (100)', '估計使用量，以各詞自身高峰為 100')}</caption>
         <thead>
           <tr>
-            <th scope="col">Word</th>
+            <th scope="col">{tr('Word', '單字')}</th>
             {ticks.map((t) => (
               <th key={t} scope="col">{t}</th>
             ))}

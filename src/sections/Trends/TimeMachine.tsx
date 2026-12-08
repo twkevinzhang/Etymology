@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, animate, motion } from 'framer-motion';
 import { data, wordColor } from '../../data';
 import type { Word } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { prefersReducedMotion } from '../../lib/theme';
 import { endYear, eraAt, firstUsageYear, hasUsage, peakYear, timeScale } from './curves';
@@ -59,9 +60,9 @@ export default function TimeMachine() {
       return { items: hits.slice(0, MAX_CHIPS).sort((a, b) => a.year - b.year), more: Math.max(0, hits.length - MAX_CHIPS), next };
     };
     return [
-      { key: 'born', title: 'Born', hint: 'first recorded around now', ...near((w) => w.first) },
-      { key: 'peak', title: 'In their prime', hint: 'at the height of their use', ...near((w) => peaks.get(w.id)) },
-      { key: 'died', title: 'Fell silent', hint: 'last heard around now', ...near((w) => w.died) },
+      { key: 'born', title: tr('Born', '誕生'), hint: tr('first recorded around now', '約在此時首見記載'), ...near((w) => w.first) },
+      { key: 'peak', title: tr('In their prime', '全盛'), hint: tr('at the height of their use', '正是使用高峰'), ...near((w) => peaks.get(w.id)) },
+      { key: 'died', title: tr('Fell silent', '沉寂'), hint: tr('last heard around now', '約在此時成為絕響'), ...near((w) => w.died) },
     ];
   }, [year, win, peaks]);
 
@@ -125,8 +126,8 @@ export default function TimeMachine() {
       transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
     >
       <div className="tm__intro">
-        <p className="tm__eyebrow mono">Time machine</p>
-        <p className="tm__lede">Drag through thirteen centuries. Watch words arrive, hit their stride, and fall silent.</p>
+        <p className="tm__eyebrow mono">{tr('Time machine', '時光機')}</p>
+        <p className="tm__lede">{tr('Drag through thirteen centuries. Watch words arrive, hit their stride, and fall silent.', '拖曳穿越十三個世紀，看詞彙登場、走紅，然後沉寂。')}</p>
       </div>
 
       <div className="tm__top">
@@ -135,7 +136,11 @@ export default function TimeMachine() {
           <div className="tm__context">
             <span className="tm__era mono">{era?.name}</span>
             <span className="tm__alive">
-              <b>{alive.toLocaleString('en-US')}</b> of our {data.words.length.toLocaleString('en-US')} words in use
+              {isZh ? (
+                <>收錄的 {data.words.length.toLocaleString('en-US')} 個詞中，<b>{alive.toLocaleString('en-US')}</b> 個使用中</>
+              ) : (
+                <><b>{alive.toLocaleString('en-US')}</b> of our {data.words.length.toLocaleString('en-US')} words in use</>
+              )}
             </span>
           </div>
         </div>
@@ -191,8 +196,8 @@ export default function TimeMachine() {
           step={1}
           value={Math.round(p * RES)}
           onChange={(e) => { setPlaying(false); setP(Number(e.target.value) / RES); }}
-          aria-label="Year"
-          aria-valuetext={`${year}${event ? `, ${event.title}` : ''}`}
+          aria-label={tr('Year', '年份')}
+          aria-valuetext={`${year}${event ? `${tr(', ', '，')}${event.title}` : ''}`}
         />
         <div className="tm__ticks" aria-hidden="true">
           {ticks.map((t) => (
@@ -210,13 +215,13 @@ export default function TimeMachine() {
           ) : (
             <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.8v10.4a.6.6 0 0 0 .9.5l8.4-5.2a.6.6 0 0 0 0-1L3.9 1.3a.6.6 0 0 0-.9.5z" fill="currentColor" /></svg>
           )}
-          {playing ? 'Pause' : p >= 0.999 ? 'Replay history' : 'Play history'}
+          {playing ? tr('Pause', '暫停') : p >= 0.999 ? tr('Replay history', '重播歷史') : tr('Play history', '播放歷史')}
         </button>
-        <span className="tm__window mono">± {win < 10 ? Math.max(1, Math.round(win)) : Math.round(win / 5) * 5} years</span>
+        <span className="tm__window mono">± {win < 10 ? Math.max(1, Math.round(win)) : Math.round(win / 5) * 5} {tr('years', '年')}</span>
         <span className="tm__legend" aria-hidden="true">
-          <span><i className="tm__lg-ridge" />new words</span>
-          <span><i className="tm__lg-birth" />first recorded</span>
-          <span><i className="tm__lg-death" />last heard</span>
+          <span><i className="tm__lg-ridge" />{tr('new words', '新詞')}</span>
+          <span><i className="tm__lg-birth" />{tr('first recorded', '首見記載')}</span>
+          <span><i className="tm__lg-death" />{tr('last heard', '成為絕響')}</span>
         </span>
       </div>
 
@@ -248,17 +253,21 @@ export default function TimeMachine() {
                 ))}
                 {c.more > 0 && (
                   <motion.li key="more" layout className="tm__more mono" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-                    +{c.more} more
+                    {tr(`+${c.more} more`, `還有 ${c.more} 個`)}
                   </motion.li>
                 )}
                 {c.items.length === 0 && (
                   <motion.li key="empty" layout className="tm__empty" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
                     {c.next ? (
                       <button type="button" onClick={() => jumpTo(c.next!.year)}>
-                        Quiet here. Next: <em>{c.next.w.word}</em>, {c.next.year} →
+                        {isZh ? (
+                          <>此刻無聲。下一個：<em>{c.next.w.word}</em>，{c.next.year} →</>
+                        ) : (
+                          <>Quiet here. Next: <em>{c.next.w.word}</em>, {c.next.year} →</>
+                        )}
                       </button>
                     ) : (
-                      <span>Quiet here.</span>
+                      <span>{tr('Quiet here.', '此刻無聲。')}</span>
                     )}
                   </motion.li>
                 )}

@@ -10,6 +10,7 @@ import { JourneyMap } from './JourneyMap';
 import { Popularity } from './Popularity';
 import { Family, Related } from './Family';
 import { IconArrow } from './icons';
+import { tr } from '../i18n';
 
 function Story({ text }: { text: string }) {
   const reduce = !!useReducedMotion();
@@ -23,7 +24,7 @@ function Story({ text }: { text: string }) {
     >
       <span className="ws-story__mark" aria-hidden>“</span>
       <blockquote className="ws-story__text">
-        {text.split(/(\*[^\s,.;:!?)"”]+)/).map((part, i) => (i % 2 ? <span key={i} className="old ws-story__old">{part}</span> : part))}
+        {text.split(/(\*[^\s,.;:!?)"”\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+)/).map((part, i) => (i % 2 ? <span key={i} className="old ws-story__old">{part}</span> : part))}
       </blockquote>
     </motion.figure>
   );
@@ -32,12 +33,12 @@ function Story({ text }: { text: string }) {
 function Summary({ text }: { text: string }) {
   return (
     <figure className="ws-summary">
-      <p className="ws-sec__eyebrow">Etymology</p>
+      <p className="ws-sec__eyebrow">{tr('Etymology', '字源')}</p>
       {text.split(/\n\n/).map((p, i) => (
         <p key={i} className="ws-summary__p">{p}</p>
       ))}
       <figcaption className="ws-summary__src">
-        From <a href="https://en.wiktionary.org/" target="_blank" rel="noopener noreferrer">Wiktionary</a>, the free dictionary ·{' '}
+        {tr('From', '摘自')} <a href="https://en.wiktionary.org/" target="_blank" rel="noopener noreferrer">Wiktionary</a>{tr(', the free dictionary', ' 自由詞典')} ·{' '}
         <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
       </figcaption>
     </figure>
@@ -57,7 +58,7 @@ function NextCard({ next, onNext }: { next: Word; onNext: () => void }) {
       }}
     >
       <span className="ws-next__k">
-        Next in the {s.short} stream <kbd>→</kbd>
+        {tr(`Next in the ${s.short} stream`, `${s.short}支流的下一個字`)} <kbd>→</kbd>
       </span>
       <span className="ws-next__word">{next.word}</span>
       <span className="ws-next__gloss">{next.gloss}</span>

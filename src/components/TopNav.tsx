@@ -6,6 +6,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { href } from '../lib/router';
+import { isZh, setLocale, tr } from '../i18n';
 import { setTheme, useTheme } from '../lib/theme';
 import { openSearch, useSearchOpen } from '../search/bus';
 import { isApple } from '../search/recent';
@@ -13,11 +14,11 @@ import { SearchIcon } from '../search/icons';
 import './nav.css';
 
 const LINKS = [
-  { id: 'river', label: 'River' },
-  { id: 'roots', label: 'Roots' },
-  { id: 'languages', label: 'Languages' },
-  { id: 'trends', label: 'Trends' },
-  { id: 'lost', label: 'Lost words' },
+  { id: 'river', label: tr('River', '長河') },
+  { id: 'roots', label: tr('Roots', '字根') },
+  { id: 'languages', label: tr('Languages', '語言') },
+  { id: 'trends', label: tr('Trends', '趨勢') },
+  { id: 'lost', label: tr('Lost words', '失落詞彙') },
 ];
 
 function useActiveSection(): string | null {
@@ -126,12 +127,12 @@ export default function TopNav() {
             className={`nav__mark${markVisible && !menu ? ' is-tucked' : ''}`}
             href={href.section('top')}
             onClick={(e) => { scrollToId(e, 'top', href.section('top')); setMenu(false); }}
-            aria-label="Etymon — back to top"
+            aria-label={tr('Etymon — back to top', 'Etymon — 回到頂端')}
           >
             Etym<span className="nav__mark-o">o</span>n
           </a>
 
-          <nav className="nav__links" aria-label="Sections">
+          <nav className="nav__links" aria-label={tr('Sections', '章節')}>
             {LINKS.map((l) => {
               const h = href.section(l.id);
               const on = active === l.id;
@@ -145,10 +146,19 @@ export default function TopNav() {
           </nav>
 
           <div className="nav__tools">
-            <button type="button" className="nav__search" onClick={() => { setMenu(false); openSearch(); }} aria-label="Search (⌘K)" aria-keyshortcuts={apple ? 'Meta+K' : 'Control+K'}>
+            <button type="button" className="nav__search" onClick={() => { setMenu(false); openSearch(); }} aria-label={tr('Search (⌘K)', '搜尋（⌘K）')} aria-keyshortcuts={apple ? 'Meta+K' : 'Control+K'}>
               <SearchIcon size={16} />
-              <span className="nav__search-txt">Search</span>
+              <span className="nav__search-txt">{tr('Search', '搜尋')}</span>
               <span className="nav__keys" aria-hidden><kbd>{apple ? '⌘' : 'Ctrl'}</kbd><kbd>K</kbd></span>
+            </button>
+            <button
+              type="button"
+              className="nav__lang"
+              onClick={() => setLocale(isZh ? 'en' : 'zh')}
+              aria-label={isZh ? 'Switch to English' : '切換為中文'}
+              lang={isZh ? 'en' : 'zh-Hant-TW'}
+            >
+              {isZh ? 'EN' : '中'}
             </button>
             <ThemeToggle dark={theme === 'dark'} onToggle={toggleTheme} />
             <button
@@ -157,7 +167,7 @@ export default function TopNav() {
               onClick={() => setMenu((m) => !m)}
               aria-expanded={menu}
               aria-controls="nav-sheet"
-              aria-label={menu ? 'Close menu' : 'Open menu'}
+              aria-label={menu ? tr('Close menu', '關閉選單') : tr('Open menu', '開啟選單')}
             >
               <span className="nav__burger-l" />
               <span className="nav__burger-l" />
@@ -179,7 +189,7 @@ export default function TopNav() {
             <motion.nav
               id="nav-sheet"
               className="nav-sheet"
-              aria-label="Sections"
+              aria-label={tr('Sections', '章節')}
               initial={reduce ? { opacity: 0 } : { opacity: 0, y: -16, filter: 'blur(6px)' }}
               animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
               exit={reduce ? { opacity: 0 } : { opacity: 0, y: -10, filter: 'blur(4px)' }}
@@ -206,7 +216,7 @@ export default function TopNav() {
               </ol>
               <button type="button" className="nav-sheet__search" onClick={() => { setMenu(false); openSearch(); }}>
                 <SearchIcon size={18} />
-                <span>Search any word</span>
+                <span>{tr('Search any word', '搜尋任何單字')}</span>
               </button>
             </motion.nav>
           </>
@@ -226,8 +236,8 @@ function ThemeToggle({ dark, onToggle }: { dark: boolean; onToggle: () => void }
       type="button"
       className="nav__theme"
       onClick={onToggle}
-      aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-      title={dark ? 'Light theme' : 'Dark theme'}
+      aria-label={dark ? tr('Switch to light theme', '切換為淺色主題') : tr('Switch to dark theme', '切換為深色主題')}
+      title={dark ? tr('Light theme', '淺色主題') : tr('Dark theme', '深色主題')}
     >
       <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden>
         <defs>

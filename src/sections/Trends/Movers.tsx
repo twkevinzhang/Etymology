@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { data, langName, wordColor } from '../../data';
 import type { Word } from '../../data';
+import { tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { endYear, hasUsage, lastUsageYear, sparkPath, timeScale, trend } from './curves';
 
@@ -25,8 +26,8 @@ export default function Movers() {
   if (!rising.length && !falling.length) return null;
   return (
     <div className="tr-movers">
-      {rising.length > 0 && <List title="On the rise" sub={`Biggest climbs since ${end - SPAN}`} items={rising} dir="up" end={end} />}
-      {falling.length > 0 && <List title="On the wane" sub={`Steepest falls since ${end - SPAN}`} items={falling} dir="down" end={end} />}
+      {rising.length > 0 && <List title={tr('On the rise', '日漸走紅')} sub={tr(`Biggest climbs since ${end - SPAN}`, `${end - SPAN} 年以來升幅最大`)} items={rising} dir="up" end={end} />}
+      {falling.length > 0 && <List title={tr('On the wane', '日漸式微')} sub={tr(`Steepest falls since ${end - SPAN}`, `${end - SPAN} 年以來跌幅最大`)} items={falling} dir="down" end={end} />}
     </div>
   );
 }
@@ -74,7 +75,7 @@ function List({ title, sub, items, dir, end }: { title: string; sub: string; ite
                   <path d={sparkPath(w, 160, 36, from, end, K, undefined, end - SPAN)} className="tr-mover__past" />
                   <path d={sparkPath(w, 160, 36, from, end, K, end - SPAN, end)} className="tr-mover__now" />
                 </svg>
-                <span className="tr-mover__delta" aria-label={`${d > 0 ? 'up' : 'down'} ${Math.abs(Math.round(d))} points`}>
+                <span className="tr-mover__delta" aria-label={tr(`${d > 0 ? 'up' : 'down'} ${Math.abs(Math.round(d))} points`, `${d > 0 ? '上升' : '下降'} ${Math.abs(Math.round(d))} 點`)}>
                   {d > 0 ? '+' : '−'}
                   {Math.abs(Math.round(d))}
                 </span>

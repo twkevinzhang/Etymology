@@ -1,5 +1,6 @@
-import { data, langName } from '../../data';
+import { data, formatYear, langName } from '../../data';
 import type { Era, Word } from '../../data';
+import { isZh, tr } from '../../i18n';
 
 export const isLost = (w: Word) => w.status === 'extinct' || w.status === 'archaic';
 
@@ -18,9 +19,9 @@ export function oldForm(w: Word): { lang: string; form: string } | undefined {
 }
 
 export function lifespan(w: Word): string {
-  const a = `c. ${w.first}`;
-  if (w.died === undefined) return `${a} – fading`;
-  return `${a} – c. ${w.died}`;
+  const a = formatYear(w.first, true);
+  if (w.died === undefined) return `${a} – ${tr('fading', '漸漸淡出')}`;
+  return `${a} – ${formatYear(w.died, true)}`;
 }
 
 export function yearsLived(w: Word): number | undefined {
@@ -33,11 +34,12 @@ export function deathEra(w: Word): Era | undefined {
   return data.eras.find((e) => w.died! >= e.start && w.died! < e.end) ?? data.eras[data.eras.length - 1];
 }
 
-export const statusLabel = (w: Word) => (w.status === 'archaic' ? 'Archaic' : 'Extinct');
+export const statusLabel = (w: Word) => (w.status === 'archaic' ? tr('Archaic', '古舊') : tr('Extinct', '消亡'));
 
 /** Rough rendered height of a card, for balancing masonry columns. */
 export function estimateHeight(w: Word): number {
-  return 190 + Math.min(260, w.story.length) * 0.42 + (w.replacedBy ? 28 : 0) + (oldForm(w) ? 24 : 0) + (w.gloss.length > 40 ? 22 : 0);
+  const em = isZh ? 2 : 1; // a Chinese character is about twice as wide as a Latin letter
+  return 190 + Math.min(260, w.story.length * em) * 0.42 + (w.replacedBy ? 28 : 0) + (oldForm(w) ? 24 : 0) + (w.gloss.length * em > 40 ? 22 : 0);
 }
 
 /** Deterministic pseudo-random in [0, 1) for a small integer seed. */

@@ -104,6 +104,17 @@
 .nav__theme:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
 .nav__theme svg { overflow: visible; }
 
+.nav__lang {
+  min-width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  transition: color 0.2s var(--ease), background 0.2s var(--ease);
+}
+.nav__lang:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
+
 .nav__burger {
   display: none;
   width: 38px;

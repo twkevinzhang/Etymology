@@ -1,0 +1,397 @@
+{
+  "ine-pro": {
+    "name": "原始印歐語",
+    "blurb": "歐洲大部分與亞洲許多地區語言的母語，沒有文字，通行於黑海－裏海草原。語言學家靠比較它的後代語言把它擬構出來。"
+  },
+  "afa-pro": {
+    "name": "原始亞非語",
+    "blurb": "阿拉伯語、希伯來語、古埃及語和 Berber 語的遠祖。"
+  },
+  "gem-pro": {
+    "name": "原始日耳曼語",
+    "blurb": "英語、德語、荷蘭語和北歐諸語的祖先，通行於北海與波羅的海一帶。"
+  },
+  "ang": {
+    "name": "古英語",
+    "blurb": "由 Angles、Saxons 和 Jutes 帶到不列顛。我們的日常詞彙，像 water、bread、love、house，大多直接出自這裡。"
+  },
+  "enm": {
+    "name": "中古英語",
+    "blurb": "Chaucer 的英語：古英語經古諾斯語改造，又被法語詞彙灌了個滿。"
+  },
+  "en": {
+    "name": "英語",
+    "blurb": "現代英語：像喜鵲一樣到處撿拾的語言，詞彙量全球之冠，至今每年仍增加成千上萬個字。"
+  },
+  "sco": {
+    "name": "低地蘇格蘭語",
+    "blurb": "英語的北方手足，bonny、glamour 和 wee 的故鄉。"
+  },
+  "gmw-pro": {
+    "name": "原始西日耳曼語"
+  },
+  "frk": {
+    "name": "法蘭克語",
+    "blurb": "法蘭克人所說的日耳曼語；它借給法語（進而借給英語）guard、war、blue 這類字。"
+  },
+  "non": {
+    "name": "古諾斯語",
+    "blurb": "定居 Danelaw 的 Vikings 所說的語言。英語的 sky、egg、knife、window，甚至 they，都是它給的。"
+  },
+  "is": {
+    "name": "冰島語",
+    "blurb": "古諾斯語最忠實的後代：geyser 和 saga。"
+  },
+  "da": {
+    "name": "丹麥語"
+  },
+  "sv": {
+    "name": "瑞典語",
+    "blurb": "給了英語 smorgasbord、ombudsman 和 tungsten。"
+  },
+  "no": {
+    "name": "挪威語",
+    "blurb": "給了英語 ski、slalom、fjord 和 lemming。"
+  },
+  "odt": {
+    "name": "古荷蘭語"
+  },
+  "dum": {
+    "name": "中古荷蘭語",
+    "blurb": "Flanders 布料貿易所用的語言。"
+  },
+  "nl": {
+    "name": "荷蘭語",
+    "blurb": "水手和商人給了英語 yacht、boss、cookie、landscape 和 sketch。"
+  },
+  "gml": {
+    "name": "中古低地德語",
+    "blurb": "Hanseatic League（漢薩同盟）的通用語。"
+  },
+  "nds": {
+    "name": "低地德語"
+  },
+  "goh": {
+    "name": "古高地德語"
+  },
+  "gmh": {
+    "name": "中古高地德語"
+  },
+  "de": {
+    "name": "德語",
+    "blurb": "給了英語 kindergarten、angst、hamster、wanderlust 和 noodle。"
+  },
+  "yi": {
+    "name": "意第緒語",
+    "blurb": "由猶太移民帶進英語：glitch、schmooze、chutzpah、bagel。"
+  },
+  "af": {
+    "name": "南非語",
+    "blurb": "給了英語 aardvark、trek 和 apartheid。"
+  },
+  "got": {
+    "name": "哥德語",
+    "blurb": "最早留下書籍的日耳曼語言。"
+  },
+  "itc-pro": {
+    "name": "原始義大利語族語"
+  },
+  "la": {
+    "name": "拉丁文",
+    "blurb": "羅馬的語言，此後一千五百年間又是教會、法律和科學的語言。直接傳入或經由法語，英語詞彙或許有 60% 可追溯到它。"
+  },
+  "la-vul": {
+    "name": "通俗拉丁文",
+    "blurb": "日常口語的拉丁文，後來演變成法語、西班牙語和義大利語。"
+  },
+  "la-lat": {
+    "name": "晚期拉丁文"
+  },
+  "la-med": {
+    "name": "中世紀拉丁文",
+    "blurb": "修士、大學和律師使用的拉丁文。"
+  },
+  "la-new": {
+    "name": "新拉丁文",
+    "blurb": "科學革命時代的學術拉丁文：virus、species、formula、Homo sapiens。"
+  },
+  "la-ecc": {
+    "name": "教會拉丁文"
+  },
+  "fro": {
+    "name": "古法語",
+    "blurb": "騎士時代通行於法國北部。"
+  },
+  "xno": {
+    "name": "盎格魯-諾曼語",
+    "blurb": "1066 年後英格蘭統治者所說的法語，是宮廷、城堡和法庭的語言。"
+  },
+  "frm": {
+    "name": "中古法語"
+  },
+  "fr": {
+    "name": "法語",
+    "blurb": "現代法語給了英語 ballet、cuisine、café、déjà vu 和 rendezvous。"
+  },
+  "pro": {
+    "name": "古奧克語",
+    "blurb": "吟遊詩人 troubadour 的語言。"
+  },
+  "grk-pro": {
+    "name": "原始希臘語"
+  },
+  "grc": {
+    "name": "古希臘語",
+    "blurb": "Homer、Plato 和 Hippocrates 的語言。英語向它借用思想與科學詞彙：philosophy、democracy、atom、-ology。"
+  },
+  "grc-koi": {
+    "name": "通用希臘語（Koine）",
+    "blurb": "《新約》所用的希臘語。"
+  },
+  "el": {
+    "name": "希臘語"
+  },
+  "cel-pro": {
+    "name": "原始凱爾特語"
+  },
+  "cel-gau": {
+    "name": "高盧語",
+    "blurb": "高盧地區的凱爾特語言；它的詞彙經拉丁文和法語傳入英語（car、carpenter）。"
+  },
+  "sga": {
+    "name": "古愛爾蘭語"
+  },
+  "ga": {
+    "name": "愛爾蘭語",
+    "blurb": "給了英語 galore、smithereens、brogue 和 shamrock。"
+  },
+  "gd": {
+    "name": "蘇格蘭蓋爾語",
+    "blurb": "給了英語 clan、slogan、glen、bog 和 whisky。"
+  },
+  "cy": {
+    "name": "威爾斯語",
+    "blurb": "給了英語 corgi、penguin（大概）和 flannel。"
+  },
+  "br": {
+    "name": "布列塔尼語",
+    "blurb": "給了英語 menhir 和 dolmen。"
+  },
+  "it": {
+    "name": "義大利語",
+    "blurb": "音樂、藝術、銀行與美食：piano、opera、fresco、bank、pizza。"
+  },
+  "es": {
+    "name": "西班牙語",
+    "blurb": "帶來西班牙和美洲的詞彙：canyon、guitar、mosquito、tornado。"
+  },
+  "pt": {
+    "name": "葡萄牙語",
+    "blurb": "水手從四大洲帶回的詞彙：marmalade、cobra、flamingo。"
+  },
+  "ca": {
+    "name": "加泰隆尼亞語"
+  },
+  "ro": {
+    "name": "羅馬尼亞語"
+  },
+  "sem-pro": {
+    "name": "原始閃語"
+  },
+  "akk": {
+    "name": "阿卡德語",
+    "blurb": "巴比倫和亞述的語言，以楔形文字書寫。"
+  },
+  "arc": {
+    "name": "亞蘭語",
+    "blurb": "古代近東的通用語，也是耶穌所說的語言。"
+  },
+  "hbo": {
+    "name": "聖經希伯來語",
+    "blurb": "透過聖經給了英語 amen、hallelujah、jubilee 和 sabbath。"
+  },
+  "he": {
+    "name": "希伯來語"
+  },
+  "ar": {
+    "name": "阿拉伯語",
+    "blurb": "中世紀阿拉伯學者傳下了 algebra、algorithm、zero、alcohol、coffee 和 sugar。"
+  },
+  "egy": {
+    "name": "古埃及語",
+    "blurb": "法老的語言；它的後代給了我們 ebony、oasis 和（大概還有）gum。"
+  },
+  "phn": {
+    "name": "腓尼基語",
+    "blurb": "航海經商的民族，他們的字母後來成了我們的字母。"
+  },
+  "ira-pro": {
+    "name": "原始伊朗語"
+  },
+  "peo": {
+    "name": "古波斯語"
+  },
+  "pal": {
+    "name": "中古波斯語"
+  },
+  "fa": {
+    "name": "波斯語",
+    "blurb": "給了英語 paradise、bazaar、caravan、checkmate 和 pajamas。"
+  },
+  "sa": {
+    "name": "梵語",
+    "blurb": "印度的古典語言，英語的遠房親戚。給了 avatar、karma、yoga 和 guru。"
+  },
+  "pi": {
+    "name": "巴利語"
+  },
+  "hi": {
+    "name": "印地語",
+    "blurb": "給了英語 shampoo、bungalow、jungle、loot、pyjamas 和 thug。"
+  },
+  "ur": {
+    "name": "烏爾都語"
+  },
+  "bn": {
+    "name": "孟加拉語"
+  },
+  "ta": {
+    "name": "坦米爾語",
+    "blurb": "世界上最古老的現存語言之一：curry、catamaran、mango。"
+  },
+  "ms": {
+    "name": "馬來語",
+    "blurb": "給了英語 ketchup（或許）、amok、orangutan 和 gong。"
+  },
+  "zh": {
+    "name": "漢語",
+    "blurb": "給了英語 tea、ketchup、kowtow 和（部分的）typhoon。"
+  },
+  "yue": {
+    "name": "粵語",
+    "blurb": "給了英語 chop suey、wok、dim sum 和 kumquat。"
+  },
+  "cmn": {
+    "name": "華語（官話）"
+  },
+  "ja": {
+    "name": "日語",
+    "blurb": "給了英語 tycoon、karaoke、emoji、tsunami 和 honcho。"
+  },
+  "ko": {
+    "name": "韓語"
+  },
+  "ota": {
+    "name": "鄂圖曼土耳其語",
+    "blurb": "給了英語 coffee（經由義大利語）、yogurt、kiosk 和 tulip。"
+  },
+  "tr": {
+    "name": "土耳其語"
+  },
+  "mn": {
+    "name": "蒙古語"
+  },
+  "tl": {
+    "name": "他加祿語",
+    "blurb": "給了英語 boondocks 和 yo-yo。"
+  },
+  "ru": {
+    "name": "俄語",
+    "blurb": "給了英語 mammoth、vodka、sputnik 和 tsar。"
+  },
+  "cs": {
+    "name": "捷克語",
+    "blurb": "給了英語 robot、pistol 和 polka。"
+  },
+  "pl": {
+    "name": "波蘭語"
+  },
+  "hu": {
+    "name": "匈牙利語",
+    "blurb": "給了英語 coach（得名自 Kocs 鎮）和 paprika。"
+  },
+  "fi": {
+    "name": "芬蘭語",
+    "blurb": "給了英語 sauna。"
+  },
+  "nci": {
+    "name": "古典納瓦特爾語",
+    "blurb": "Aztecs 的語言：chocolate、tomato、avocado、chili 和 coyote。"
+  },
+  "qu": {
+    "name": "克丘亞語",
+    "blurb": "印加人的語言：llama、jerky、puma、quinine。"
+  },
+  "tpw": {
+    "name": "古圖皮語",
+    "blurb": "來自巴西：jaguar、piranha、cashew、toucan。"
+  },
+  "tnq": {
+    "name": "泰諾語",
+    "blurb": "歐洲人最早接觸的美洲語言：canoe、hurricane、barbecue、hammock、tobacco。"
+  },
+  "alg": {
+    "name": "阿爾岡昆諸語",
+    "blurb": "北美東部的原住民語言：moose、raccoon、skunk、moccasin、caucus。"
+  },
+  "haw": {
+    "name": "夏威夷語",
+    "blurb": "給了英語 ukulele、wiki 和 aloha。"
+  },
+  "mi": {
+    "name": "毛利語",
+    "blurb": "給了英語 kiwi 和 haka。"
+  },
+  "aus": {
+    "name": "澳洲原住民諸語",
+    "blurb": "多達數百種語言；Guugu Yimidhirr 語給了 kangaroo，Dharug 語給了 boomerang、wombat 和 dingo。"
+  },
+  "sw": {
+    "name": "史瓦希里語",
+    "blurb": "給了英語 safari，以及（透過 Hakuna Matata）一句名言。"
+  },
+  "wo": {
+    "name": "沃洛夫語",
+    "blurb": "西非語言；可能是 banana、yam 和 jive 的來源。"
+  },
+  "bnt": {
+    "name": "班圖諸語",
+    "blurb": "給了英語 banjo（大概）、gumbo、chimpanzee 和 zombie。"
+  },
+  "inu": {
+    "name": "因紐特諸語",
+    "blurb": "給了英語 kayak、igloo 和 anorak。"
+  },
+  "ae": {
+    "name": "阿維斯陀語",
+    "blurb": "祆教經典的神聖語言，與古波斯語血緣相近。paradise 背後的伊朗語詞，就是它的 pairi-daēza（圍牆花園）。"
+  },
+  "nan": {
+    "name": "閩南語（福佬話）",
+    "blurb": "福建航海商人的語言。它的 tê 給了英語 tea，kê-tsiap 大概給了 ketchup。"
+  },
+  "ml": {
+    "name": "馬拉雅拉姆語",
+    "blurb": "印度香料海岸 Kerala 的語言，葡萄牙商人最早就是在那裡學到 mango 這個字。"
+  },
+  "ilo": {
+    "name": "伊洛卡諾語",
+    "blurb": "菲律賓呂宋島北部的語言；大概是 yo-yo 的來源。"
+  },
+  "ht": {
+    "name": "海地克里奧爾語",
+    "blurb": "以法語為基礎、深植西非與中非根源的克里奧爾語；給了英語 zombie。"
+  },
+  "sh": {
+    "name": "塞爾維亞-克羅埃西亞語",
+    "blurb": "南斯拉夫語支的語言；它的 papar（胡椒）變成了匈牙利語 paprika。"
+  },
+  "ty": {
+    "name": "大溪地語",
+    "blurb": "大溪地的玻里尼西亞語言；Captain Cook 的船員把它的 tatau 帶回家，成了 tattoo。"
+  },
+  "to": {
+    "name": "東加語",
+    "blurb": "東加的玻里尼西亞語言；給了英語 taboo（tapu）。"
+  }
+}

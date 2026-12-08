@@ -508,3 +508,9 @@
 @media (prefers-reduced-motion: reduce) {
   .river-label { transform: none !important; }
 }
+
+/* Chinese: break the headline at punctuation only, and lift the tiniest labels to a legible size. */
+.river-head .section__title:lang(zh-Hant) { word-break: keep-all; line-height: 1.15; }
+.river-toolbar__hint:lang(zh-Hant) { font-size: 12.5px; }
+.river-tip__cta:lang(zh-Hant),
+.river-detail__stats dt:lang(zh-Hant) { font-size: 11.5px; }

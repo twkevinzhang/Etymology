@@ -5,6 +5,7 @@ import { href } from '../lib/router';
 import type { SheetWord } from './model';
 import { langPeriod, splitForm, stageYear } from './model';
 import { langInfo } from './langs';
+import { isZh, tr } from '../i18n';
 
 type Pt = { x: number; y: number };
 
@@ -84,14 +85,18 @@ export function Journey({ sw }: { sw: SheetWord }) {
   return (
     <section className="ws-sec ws-journey-sec" aria-labelledby={`${gid}-t`}>
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">The journey</p>
+        <p className="ws-sec__eyebrow">{tr('The journey', '演變歷程')}</p>
         <h2 className="ws-sec__title" id={`${gid}-t`}>
           {n === 1 ? (
-            <>Born in <em>{langInfo(stages[0].lang).name}</em></>
+            isZh ? <>誕生於<em>{langInfo(stages[0].lang).name}</em></> : <>Born in <em>{langInfo(stages[0].lang).name}</em></>
           ) : span && span > 0 ? (
-            <><em>{span.toLocaleString('en-US')} years</em> in {n} {n === 1 ? 'step' : 'steps'}</>
+            isZh ? (
+              <><em>{span.toLocaleString('en-US')} 年</em>，{n} 步演變</>
+            ) : (
+              <><em>{span.toLocaleString('en-US')} years</em> in {n} {n === 1 ? 'step' : 'steps'}</>
+            )
           ) : (
-            <>{n} steps to <em>{langInfo(sw.lang).name}</em></>
+            isZh ? <>{n} 步走進<em>{langInfo(sw.lang).name}</em></> : <>{n} steps to <em>{langInfo(sw.lang).name}</em></>
           )}
         </h2>
       </div>
@@ -176,7 +181,7 @@ export function Journey({ sw }: { sw: SheetWord }) {
                   ) : (
                     <span className="ws-stage__lang">{l.name}</span>
                   )}
-                  {s.meaning && <span className="ws-stage__meaning">‘{s.meaning}’</span>}
+                  {s.meaning && <span className="ws-stage__meaning">{tr('‘', '「')}{s.meaning}{tr('’', '」')}</span>}
                   {s.note && <span className="ws-stage__note">{s.note}</span>}
                 </span>
               </motion.li>
@@ -186,7 +191,8 @@ export function Journey({ sw }: { sw: SheetWord }) {
       </div>
       {stages.some((s) => s.form.startsWith('*')) && (
         <p className="ws-footnote">
-          <span className="old">*</span> marks a reconstructed form: never written down, rebuilt by comparing its descendants.
+          <span className="old">*</span>
+          {tr(' marks a reconstructed form: never written down, rebuilt by comparing its descendants.', ' 表示擬構形式：從未見諸文字，是比較後代詞形重建出來的。')}
         </p>
       )}
     </section>

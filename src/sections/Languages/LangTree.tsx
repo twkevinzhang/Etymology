@@ -4,6 +4,7 @@ import { cluster, hierarchy, type HierarchyPointNode } from 'd3-hierarchy';
 import { linkRadial } from 'd3-shape';
 import type { Language } from '../../data';
 import { data, formatYear, langColor } from '../../data';
+import { isZh, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { ancestry, pathToEnglish, period, relationText, streamOrder } from './model';
 
@@ -28,13 +29,19 @@ export function buildForest(): { main?: LNode; others: LNode[] } {
   const make = (l: Language): LNode => {
     seen.add(l.id);
     const children = (kids.get(l.id) ?? []).filter((k) => !seen.has(k.id)).map(make);
-    children.sort((a, b) => streamOrder(a.lang.stream) - streamOrder(b.lang.stream) || b.size - a.size || a.lang.name.localeCompare(b.lang.name));
+    children.sort((a, b) => streamOrder(a.lang.stream) - streamOrder(b.lang.stream) || b.size - a.size || a.lang.name.localeCompare(b.lang.name, isZh ? 'zh-Hant' : undefined));
     return { lang: l, children, size: 1 + children.reduce((s, c) => s + c.size, 0) };
   };
   const forest = tops.map(make);
   const enTop = ancestry('en').at(-1);
   const main = forest.find((t) => t.lang.id === enTop) ?? [...forest].sort((a, b) => b.size - a.size)[0];
   return { main, others: forest.filter((t) => t !== main) };
+}
+
+/** Estimated label width: Latin glyphs average `em` of the font size, CJK glyphs a full em. */
+function textWidth(s: string, fontSize: number, em: number): number {
+  const wide = s.match(/[\u2e80-\u9fff\uf900-\ufaff\uff00-\uff60]/g)?.length ?? 0;
+  return (s.length - wide) * fontSize * em + wide * fontSize;
 }
 
 type P = HierarchyPointNode<LNode>;
@@ -56,8 +63,8 @@ export default function LangTree({ main, width, selected, onSelect, reduced }: {
     const fs = small ? 10.5 : 12;
     const h = hierarchy(main, (d) => (d.children.length ? d.children : undefined));
     const leaves = h.leaves();
-    const longest = Math.max(...leaves.map((l) => l.data.lang.name.length));
-    const margin = Math.min(longest * fs * 0.56 + (small ? 12 : 18), S * 0.24);
+    const longest = Math.max(...leaves.map((l) => textWidth(l.data.lang.name, fs, 0.56)));
+    const margin = Math.min(longest + (small ? 12 : 18), S * 0.24);
     const R = S / 2 - margin;
     const laid = cluster<LNode>().size([2 * Math.PI, R]).separation((a, b) => (a.parent === b.parent ? 1 : 1.7))(h);
     const maxD = Math.max(1, h.height);
@@ -80,7 +87,7 @@ export default function LangTree({ main, width, selected, onSelect, reduced }: {
       const [x, y] = xy(d.x, d.y);
       return [x - 5, y - 5, x + 5, y + 5];
     });
-    const rootW = main.lang.name.length * (small ? 11 : 14) * 0.52;
+    const rootW = textWidth(main.lang.name, small ? 11 : 14, 0.52);
     const rootY = small ? 20 : 26;
     const placedBoxes: [number, number, number, number][] = [[-rootW / 2, rootY - (small ? 11 : 14), rootW / 2, rootY + 4]];
     const hit = (b: [number, number, number, number], self: number) =>
@@ -100,7 +107,7 @@ export default function LangTree({ main, width, selected, onSelect, reduced }: {
     type Cand = { x: number; y: number; anchor: 'middle' | 'start' | 'end'; b: Box };
     for (const { d, i } of inner) {
       const [x, y] = xy(d.x, d.y);
-      const w = d.data.lang.name.length * lfs * 0.56 + 4;
+      const w = textWidth(d.data.lang.name, lfs, 0.56) + 4;
       const hgt = lfs + 3;
       const off = 10;
       const row = (dy: number, anchor: Cand['anchor']): Cand => {
@@ -148,7 +155,7 @@ export default function LangTree({ main, width, selected, onSelect, reduced }: {
   return (
     <div className={L.pan ? 'lg-pan' : 'lg-nopan'} ref={panRef}>
     <div className={`lg-tree${lit ? ' is-tracing' : ''}`} ref={ref} style={{ width: L.S, height: L.S }} onMouseLeave={() => setHover(null)}>
-      <svg width={L.S} height={L.S} viewBox={`${-half} ${-half} ${L.S} ${L.S}`} className="lg-tree__svg" role="group" aria-label="Family tree of the languages related to English">
+      <svg width={L.S} height={L.S} viewBox={`${-half} ${-half} ${L.S} ${L.S}`} className="lg-tree__svg" role="group" aria-label={tr('Family tree of the languages related to English', '英語相關語言家譜')}>
         <defs>
           {L.nodes.map((d) => {
             if (!d.parent) return null;
@@ -210,7 +217,7 @@ export default function LangTree({ main, width, selected, onSelect, reduced }: {
                 onMouseEnter={() => setHover(id)}
                 onFocus={() => setHover(id)}
                 onBlur={() => setHover(null)}
-                aria-label={`${d.data.lang.name}${selected === id ? ' (selected)' : ''}`}
+                aria-label={`${d.data.lang.name}${selected === id ? tr(' (selected)', '（已選取）') : ''}`}
                 style={{ '--c': langColor(id) } as React.CSSProperties}
               >
                 <motion.g initial={{ opacity: 0 }} animate={{ opacity: seen ? 1 : 0 }} transition={{ delay, duration: reduced ? 0 : 0.5 }}>
@@ -271,7 +278,7 @@ function TreeTip({ d, half, S, reduced }: { d: P; half: number; S: number; reduc
       </div>
       {per && <div className="lg-tip__per mono">{per}</div>}
       <p className="lg-tip__rel">{relationText(l.id)}</p>
-      <div className="lg-tip__meta mono">{n ? `${n} ${n === 1 ? 'word' : 'words'} · click to open` : 'click to open'}</div>
+      <div className="lg-tip__meta mono">{n ? tr(`${n} ${n === 1 ? 'word' : 'words'} · click to open`, `${n} 個詞 · 點按開啟`) : tr('click to open', '點按開啟')}</div>
     </motion.div>
   );
 }

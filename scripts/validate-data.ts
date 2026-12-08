@@ -1,8 +1,10 @@
-import { readDataset } from './read-data';
+import { readDataset, readOverlay } from './read-data';
+import { missingTranslations } from '../src/data/localize';
 import { validateDataset } from '../src/data/validate';
 
 const ds = readDataset();
 const { errors, warnings } = validateDataset(ds);
+errors.push(...missingTranslations(ds, readOverlay()));
 for (const w of warnings) console.warn(`  ⚠ ${w}`);
 for (const e of errors) console.error(`  ✖ ${e}`);
 const lost = ds.words.filter((w) => w.status === 'extinct' || w.status === 'archaic').length;

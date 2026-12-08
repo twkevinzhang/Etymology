@@ -7,6 +7,7 @@ import { heroFrames, stageYear } from './model';
 import type { SheetWord } from './model';
 import { langInfo } from './langs';
 import { IconReplay } from './icons';
+import { isZh, posLabel, tr } from '../i18n';
 
 const NOW = new Date().getFullYear();
 const NBSP = '\u00a0';
@@ -35,10 +36,10 @@ function needsOldFont(g: string): boolean {
 }
 
 function verb(sw: SheetWord): string {
-  if (sw.origin === sw.lang) return `Made in ${langInfo(sw.lang).name}`;
+  if (sw.origin === sw.lang) return tr(`Made in ${langInfo(sw.lang).name}`, `${langInfo(sw.lang).name}自造`);
   const l = langInfo(sw.origin);
-  if (sw.inherited ?? l.stream === 'native') return `Inherited from ${l.name}`;
-  return `Borrowed from ${l.name}`;
+  if (sw.inherited ?? l.stream === 'native') return tr(`Inherited from ${l.name}`, `承繼自${l.name}`);
+  return tr(`Borrowed from ${l.name}`, `借自${l.name}`);
 }
 
 export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; live?: boolean }) {
@@ -86,7 +87,7 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
       <motion.div className="ws-hero__eyebrow" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}>
         <span className="dot" />
         <span>{verb(sw)}</span>
-        {live && <span className="ws-badge ws-badge--live"><span className="ws-live-dot" />{sw.lang !== 'en' ? `${langInfo(sw.lang).name} · ` : ''}Live from Wiktionary</span>}
+        {live && <span className="ws-badge ws-badge--live"><span className="ws-live-dot" />{sw.lang !== 'en' ? `${langInfo(sw.lang).name} · ` : ''}{tr('Live from Wiktionary', 'Wiktionary 即時查詢')}</span>}
       </motion.div>
 
       <h1
@@ -145,7 +146,7 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
                 transition={{ duration: 0.4, delay: 0.2 }}
               >
                 <IconReplay />
-                {span ? `Replay ${span.toLocaleString('en-US')} years` : 'Replay its journey'}
+                {span ? tr(`Replay ${span.toLocaleString('en-US')} years`, `重播 ${span.toLocaleString('en-US')} 年`) : tr('Replay its journey', '重播演變歷程')}
               </motion.button>
             )
           )}
@@ -155,18 +156,33 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
       <motion.div className="ws-hero__sub" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: reduce ? 0 : 0.55, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}>
         {(sw.pos || sw.gloss) && (
           <p className="ws-gloss">
-            {sw.pos && <span className="ws-pos">{sw.pos}</span>}
+            {sw.pos && <span className="ws-pos">{posLabel(sw.pos)}</span>}
             {sw.gloss && <span className="ws-gloss__text">{sw.gloss}</span>}
           </p>
         )}
         {lost && (
           <p className="ws-epitaph">
             <span className="ws-epitaph__dagger">†</span>
-            {sw.status === 'extinct' ? 'Died out' : 'Fell out of use'}
-            {sw.died !== undefined && <> c. {formatYear(sw.died)}</>}
-            {sw.replacedBy && (
+            {isZh ? (
+              // One span, so the flex gap does not split the sentence.
+              <span>
+                {sw.died !== undefined && <>約 {formatYear(sw.died)} 年</>}
+                {sw.status === 'extinct' ? '消亡' : '不再通用'}
+                {sw.replacedBy && (
+                  <>
+                    ，由 <WordLink word={sw.replacedBy} /> 取代
+                  </>
+                )}
+              </span>
+            ) : (
               <>
-                , replaced by <WordLink word={sw.replacedBy} />
+                {sw.status === 'extinct' ? 'Died out' : 'Fell out of use'}
+                {sw.died !== undefined && <> c. {formatYear(sw.died)}</>}
+                {sw.replacedBy && (
+                  <>
+                    , replaced by <WordLink word={sw.replacedBy} />
+                  </>
+                )}
               </>
             )}
           </p>
@@ -174,19 +190,19 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
         <ul className="ws-meta">
           {sw.first !== undefined && (
             <li className="ws-meta__item">
-              <span className="ws-meta__k">First recorded</span>
+              <span className="ws-meta__k">{tr('First recorded', '首見記載')}</span>
               <span className="ws-meta__v">{formatYear(sw.first)}</span>
             </li>
           )}
           <li className="ws-meta__item ws-meta__item--lang">
-            <span className="ws-meta__k">{sw.origin === sw.lang ? 'Coined in' : 'From'}</span>
+            <span className="ws-meta__k">{sw.origin === sw.lang ? tr('Coined in', '自造於') : tr('From', '來源')}</span>
             <LangPill id={sw.origin} />
           </li>
           <li className="ws-meta__item">
-            <span className="ws-meta__k">Status</span>
+            <span className="ws-meta__k">{tr('Status', '現況')}</span>
             <span className={`ws-status ws-status--${sw.status}`}>
               <span className="ws-status__dot" />
-              {sw.status === 'living' ? 'In use today' : sw.status === 'archaic' ? 'Archaic' : 'Extinct'}
+              {sw.status === 'living' ? tr('In use today', '今仍通用') : sw.status === 'archaic' ? tr('Archaic', '古舊') : tr('Extinct', '消亡')}
             </span>
           </li>
         </ul>

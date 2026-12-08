@@ -2,6 +2,7 @@ import { useId, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { langName } from '../../data';
 import type { Word } from '../../data';
+import { tr } from '../../i18n';
 import { endYear, sparkPath } from './curves';
 
 interface Props {
@@ -27,7 +28,7 @@ export default function WordPicker({ pool, selected, onAdd, onRemoveLast, full }
     if (!s) return avail.filter((w) => w.featured).concat(avail.filter((w) => !w.featured)).slice(0, 7);
     const starts = avail.filter((w) => w.word.toLowerCase().startsWith(s));
     const has = avail.filter(
-      (w) => !w.word.toLowerCase().startsWith(s) && (w.word.toLowerCase().includes(s) || (s.length >= 3 && w.gloss.toLowerCase().includes(s))),
+      (w) => !w.word.toLowerCase().startsWith(s) && (w.word.toLowerCase().includes(s) || ((s.length >= 3 || /\p{Script=Han}/u.test(s)) && w.gloss.toLowerCase().includes(s))),
     );
     return [...starts.sort((a, b) => a.word.length - b.word.length), ...has].slice(0, 7);
   }, [q, pool, selected]);
@@ -55,8 +56,8 @@ export default function WordPicker({ pool, selected, onAdd, onRemoveLast, full }
         aria-controls={listId}
         aria-autocomplete="list"
         aria-activedescendant={show ? `${id}-o${active}` : undefined}
-        aria-label="Add a word to the chart"
-        placeholder={full ? 'Chart is full' : 'Add a word'}
+        aria-label={tr('Add a word to the chart', '在圖上新增單字')}
+        placeholder={full ? tr('Chart is full', '圖表已滿') : tr('Add a word', '新增單字')}
         disabled={full}
         value={q}
         onChange={(e) => { setQ(e.target.value); setActive(0); setOpen(true); }}

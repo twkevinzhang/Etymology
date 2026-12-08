@@ -1,6 +1,7 @@
 /** Which language live lookups use: "auto" (English first, then any language) or a Wiktionary code. */
 import { useSyncExternalStore } from 'react';
 import { LOOKUP_LANGS } from '../word/langs';
+import { tr } from '../i18n';
 
 const KEY = 'etymon-lookup-lang';
 const listeners = new Set<() => void>();
@@ -30,4 +31,4 @@ export function useLookupLang(): string {
 /** The language to put in a word link: none for "auto" (the sheet picks), otherwise the code. */
 export const linkLang = (code: string) => (code === 'auto' ? undefined : code);
 
-export const lookupLangName = (code: string) => (code === 'auto' ? 'Any language' : LOOKUP_LANGS.find((l) => l.code === code)?.name ?? code);
+export const lookupLangName = (code: string) => (code === 'auto' ? tr('Any language', '任何語言') : LOOKUP_LANGS.find((l) => l.code === code)?.label ?? code);

@@ -9,6 +9,7 @@ import { isApple, setPendingQuery } from '../../search/recent';
 import { ArrowIcon, CloseIcon, SearchIcon } from '../../search/icons';
 import { useLookupLang } from '../../search/lang';
 import { LangPicker } from '../../search/LangPicker';
+import { isZh, tr } from '../../i18n';
 
 export default function HeroSearch() {
   const reduce = useReducedMotion();
@@ -57,6 +58,7 @@ export default function HeroSearch() {
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
+    if (e.nativeEvent.isComposing) return; // Enter and arrows belong to the input method
     // ⌘K from here carries the query into the full palette.
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { setPendingQuery(q); inputRef.current?.blur(); return; }
     if (e.key === 'ArrowDown' && flat.length) { e.preventDefault(); setDismissed(false); setActive((a) => (Math.min(a, flat.length - 1) + 1) % flat.length); }
@@ -104,7 +106,7 @@ export default function HeroSearch() {
             onKeyDown={onKeyDown}
             onFocus={onFocus}
             onBlur={() => setFocused(false)}
-            aria-label="Search any word"
+            aria-label={tr('Search any word', '搜尋任何單字')}
             role="combobox"
             aria-expanded={open}
             aria-controls={`${uid}-list`}
@@ -118,8 +120,8 @@ export default function HeroSearch() {
           />
           {!q && (
             <span className="hs-ph" aria-hidden>
-              <span className="hs-ph__lead">Search any word, like</span>
-              <span className="hs-ph__lead hs-ph__lead--short">Try</span>
+              <span className="hs-ph__lead">{tr('Search any word, like', '搜尋任何單字，例如')}</span>
+              <span className="hs-ph__lead hs-ph__lead--short">{tr('Try', '試試')}</span>
               <span className="hs-ph__slot">
                 <AnimatePresence mode="popLayout" initial={false}>
                   <motion.em
@@ -140,10 +142,10 @@ export default function HeroSearch() {
         <LangPicker className="hs-lang" />
         {q ? (
           <>
-            <button type="button" className="hs-clear" onMouseDown={(e) => e.preventDefault()} onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label="Clear">
+            <button type="button" className="hs-clear" onMouseDown={(e) => e.preventDefault()} onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label={tr('Clear', '清除')}>
               <CloseIcon size={16} />
             </button>
-            <button type="button" className="hs-go" onMouseDown={(e) => e.preventDefault()} onClick={() => pick(flat[act])} aria-label={flat[act] ? itemLabel(flat[act]) : 'Search'}>
+            <button type="button" className="hs-go" onMouseDown={(e) => e.preventDefault()} onClick={() => pick(flat[act])} aria-label={flat[act] ? itemLabel(flat[act]) : tr('Search', '搜尋')}>
               <ArrowIcon size={18} />
             </button>
           </>
@@ -162,7 +164,7 @@ export default function HeroSearch() {
             exit={reduce ? { opacity: 0 } : { opacity: 0, y: -4, scale: 0.99, filter: 'blur(4px)' }}
             transition={{ type: 'spring', stiffness: 520, damping: 38 }}
           >
-            <div id={`${uid}-list`} role="listbox" aria-label="Suggestions" className="hs-list">
+            <div id={`${uid}-list`} role="listbox" aria-label={tr('Suggestions', '搜尋建議')} className="hs-list">
               {groups.map((g) => (
                 <div key={g.id} role="group" aria-label={g.label} className={`hs-group hs-group--${g.id}`}>
                   {g.items.map((item) => {
@@ -190,7 +192,7 @@ export default function HeroSearch() {
               ))}
             </div>
             <button type="button" className="hs-more" onMouseDown={(e) => e.preventDefault()} onClick={toPalette}>
-              <span>All results for “{q.trim()}”</span>
+              <span>{isZh ? `「${q.trim()}」的所有結果` : <>All results for “{q.trim()}”</>}</span>
               <span className="hs-more__keys"><kbd>{isApple() ? '⌘' : 'Ctrl'}</kbd><kbd>K</kbd></span>
             </button>
           </motion.div>

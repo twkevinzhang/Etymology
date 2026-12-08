@@ -1,0 +1,14 @@
+{
+"water": {"gloss": "水；化作雨水、匯成江河海洋的清澈液體", "story": "你日常在用的最古老詞彙之一。六千年前的草原上，*wódr̥ 就已經指水；它的後代包括俄語 vodka（「小水」）和希臘語 hydor，後者帶給我們 hydrogen（氫）。"},
+"sky": {"gloss": "天空", "story": "Vikings 送的禮物。古諾斯語 ský 意為「雲」，早期英語裡也是如此。到 1300 年，它已經把本土詞 heofon（今天以 heaven 的形式存活）擠到一旁，用來指我們頭頂的蒼穹。", "stages": {"ine-pro|*(s)kewH-": {"meaning": "覆蓋"}, "gem-pro|*skiwją": {"meaning": "雲"}, "non|ský": {"meaning": "雲"}, "enm|skie": {"meaning": "雲"}}},
+"beef": {"gloss": "牛肉", "story": "1066 年以後，照料牲口的 Saxons 保留了英語詞 cow、swine、sheep，吃肉的諾曼領主則用法語：beef、pork、mutton。這道階級鴻溝至今還印在你的菜單上。", "stages": {"ine-pro|*gʷṓws": {"meaning": "牛"}, "la|bos, bovis": {"meaning": "公牛、母牛"}, "fro|buef": {"meaning": "公牛"}}},
+"salary": {"gloss": "薪水；定期發給的固定酬勞", "story": "拉丁文 salārium 是發給羅馬士兵的一筆錢，字的底子是 sal（鹽）。士兵領鹽當薪餉的流行故事大概是迷思，但鹽倒是真的藏在這個詞裡。", "stages": {"ine-pro|*seh₂l-": {"meaning": "鹽"}, "la|salārium": {"meaning": "士兵的津貼（買鹽用？）"}}},
+"disaster": {"gloss": "災難；造成重大損害或損失的突發事件", "story": "照字面是「凶星」。文藝復興時期的義大利人把災禍歸咎於不吉的星辰，於是有了 dis-（壞）加 astro（星）；英語把這個詞連同占星觀念一起借了過來。", "stages": {"ine-pro|*h₂stḗr": {"meaning": "星"}, "grc|ἀστήρ (astēr)": {"meaning": "星"}, "it|disastro": {"meaning": "凶星作祟的事件"}}},
+"algebra": {"gloss": "代數（用字母和符號代表數的數學）", "story": "取自 9 世紀 Baghdad 學者 al-Khwārizmī 一本書的書名，而他本人的名字又給了我們 algorithm。al-jabr 也指接骨，「algebrist」一詞曾經是指替人接合骨折的外科醫師。", "stages": {"ar|الجبر (al-jabr)": {"meaning": "斷裂部分的重新接合"}}},
+"shampoo": {"gloss": "洗髮精", "story": "起初它指全身按摩，是 1760 年代從印度帶回來的。1814 年，Sake Dean Mahomed 在 Brighton 開了「shampooing」浴場；直到 1860 年代，這個詞才一路往上移到頭皮。", "stages": {"sa|चपयति (capayati)": {"meaning": "揉捏、按壓"}, "hi|चाँपो (cā̃po)": {"meaning": "按！揉！"}, "en|shampoo": {"meaning": "按摩"}, "en|shampoo#2": {"meaning": "洗髮精"}}},
+"robot": {"gloss": "機器人；能自動執行複雜動作的機器", "story": "為 Karel Čapek 1920 年的劇作 R.U.R. 而自造（點子是他哥哥 Josef 出的），來自捷克語 robota，即農奴欠領主的強制勞役。它是英語 orphan 和德語 Arbeit 的遠房表親。", "stages": {"ine-pro|*h₃erbʰ-": {"meaning": "改變身分"}, "cs|robota": {"meaning": "強制勞役"}, "cs|robot": {"meaning": "人造工人（Čapek 的 R.U.R.）"}}},
+"selfie": {"gloss": "自拍照（通常用手機拍）", "story": "最早在 2002 年現身於澳洲一個網路論壇，附在一張模糊照片下方，拍的是某人酒醉跌倒摔裂的嘴唇。2013 年 Oxford Dictionaries 選它為年度詞彙，當時它的使用量一年內成長了 17,000%。", "stages": {"ang|self": {"meaning": "同一、自身的"}}},
+"nice": {"gloss": "令人愉快的、和善的、宜人的", "story": "很少有詞在意思上走得比它更遠：從拉丁文的「無知」出發，到「愚蠢」、「害羞」、「挑剔」、「精細」（a nice distinction，細微的區別），最後在 1700 年代成了「令人愉快」。", "stages": {"la|nescius": {"meaning": "無知的、不知道的"}, "fro|nice": {"meaning": "傻的、單純的"}, "enm|nice": {"meaning": "愚蠢的"}, "en|nice": {"meaning": "挑剔的、精細的"}, "en|nice#2": {"meaning": "令人愉快的"}}},
+"wanhope": {"gloss": "絕望；毫無希望", "story": "把絕望說得既直白又美：wan（缺乏）加 hope（希望）。Chaucer 用過它，後來法語出身的 despair 把它擠了出去。它的手足 wantrust（不信任）也跟著一起消亡。", "stages": {"ang|wan- + hopa": {"meaning": "缺乏 + 希望"}}},
+"hound": {"gloss": "狗，尤指獵犬", "story": "好幾百年裡，hund 就是英語的「狗」，德語 Hund 至今如此。後來來歷不明的神祕詞 dog 接管了江山，hound 的範圍便縮小到獵犬品種。", "stages": {"ine-pro|*ḱwṓ": {"meaning": "狗"}, "gem-pro|*hundaz": {"meaning": "狗"}, "ang|hund": {"meaning": "狗"}, "en|hound": {"meaning": "獵犬"}}}
+}

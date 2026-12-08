@@ -6,6 +6,7 @@ import { back, go, href, parse } from '../lib/router';
 import { findWord } from '../data';
 import type { Word } from '../data';
 import { STREAM } from '../lib/streams';
+import { tr } from '../i18n';
 import { langInfo } from './langs';
 import { useSearchOpen } from '../search/bus';
 import { fromCurated, streamSiblings } from './model';
@@ -189,7 +190,7 @@ export default function WordSheet({ word, lang }: { word: string; lang?: string 
           <SheetBar
             scrollRef={scrollRef}
             word={sw?.word ?? word}
-            label={stream ? `${stream.short} stream` : lang && lang !== 'en' ? `${langInfo(lang).name} · live` : 'Live lookup'}
+            label={stream ? tr(`${stream.short} stream`, `${stream.short}支流`) : lang && lang !== 'en' ? tr(`${langInfo(lang).name} · live`, `${langInfo(lang).name} · 即時`) : tr('Live lookup', '即時查詢')}
             color={sw?.color}
             position={idx >= 0 && n > 1 ? `${idx + 1} / ${n}` : undefined}
             prev={prev}
@@ -260,19 +261,19 @@ function SheetBar(props: {
       <div className="ws-bar__right">
         {prev && next && (
           <div className="ws-bar__nav">
-            <button type="button" className="ws-iconbtn" onClick={onPrev} aria-label={`Previous word: ${prev.word}`} title={`${prev.word}  (←)`}>
+            <button type="button" className="ws-iconbtn" onClick={onPrev} aria-label={tr(`Previous word: ${prev.word}`, `上一個字：${prev.word}`)} title={`${prev.word}  (←)`}>
               <IconArrow dir="left" />
             </button>
-            <button type="button" className="ws-iconbtn" onClick={onNext} aria-label={`Next word: ${next.word}`} title={`${next.word}  (→)`}>
+            <button type="button" className="ws-iconbtn" onClick={onNext} aria-label={tr(`Next word: ${next.word}`, `下一個字：${next.word}`)} title={`${next.word}  (→)`}>
               <IconArrow dir="right" />
             </button>
           </div>
         )}
-        <button type="button" className={`ws-iconbtn ws-share${copied ? ' is-done' : ''}`} onClick={share} aria-label="Copy link to this word">
+        <button type="button" className={`ws-iconbtn ws-share${copied ? ' is-done' : ''}`} onClick={share} aria-label={tr('Copy link to this word', '複製此字的連結')}>
           {copied ? <IconCheck /> : <IconLink />}
-          <span className="ws-share__tip" role="status">{copied ? 'Link copied' : ''}</span>
+          <span className="ws-share__tip" role="status">{copied ? tr('Link copied', '已複製連結') : ''}</span>
         </button>
-        <button type="button" className="ws-iconbtn ws-close" onClick={() => back()} aria-label="Close (Esc)" title="Close (Esc)">
+        <button type="button" className="ws-iconbtn ws-close" onClick={() => back()} aria-label={tr('Close (Esc)', '關閉（Esc）')} title={tr('Close (Esc)', '關閉（Esc）')}>
           <IconClose />
         </button>
       </div>

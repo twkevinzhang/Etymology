@@ -530,3 +530,14 @@
   .hero-mark__drop { animation: none; }
   .hs-glow { animation: none; }
 }
+
+/* ── Chinese: no negative or wide tracking, and a legible minimum for small labels ── */
+:lang(zh-Hant) .hero-tag { letter-spacing: 0.02em; }
+:lang(zh-Hant) :is(.hm-eyebrow, .hm-open, .hm-label, .hm-next, .hero-stats dt, .hero-cue__txt) { letter-spacing: 0.06em; }
+:lang(zh-Hant) :is(.hm-next, .hero-stats dt, .hero-cue__txt) { font-size: 12px; }
+:lang(zh-Hant) .hm-eyebrow__word { letter-spacing: 0; }
+/* no word space between 「來點」 and the mood */
+:lang(zh-Hant) .hero-btn__slot { margin-left: -8px; }
+@media (max-width: 640px) {
+  :lang(zh-Hant) .hero-btn__slot { margin-left: -6px; }
+}
