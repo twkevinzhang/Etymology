@@ -26,7 +26,37 @@ A new word goes in the `data/words/*.json` file matching its origin's stream; it
 
 ## 2. Look it up
 
-Start with Wiktionary raw wikitext: `curl 'https://en.wiktionary.org/w/index.php?title=WORD&action=raw'`. Need more colour, consult only dictionaries for languages that are in the path:
+Wiktionary is on disk as JSON lines. Collect **every** word and ancestor form you need, then run this once for the whole batch:
+
+```bash
+file=../study-words/data-raw/wiktextract/en-entries.jsonl
+words=(salary salarium salarie)
+printf '"word": "%s"\n' "${words[@]}" |
+  rg -N -F -f - "$file" |
+  python3 -c '
+import json, sys
+want, seen = set(sys.argv[1:]), set()
+for line in sys.stdin:
+    e = json.loads(line)
+    lang = e.get("lang_code") or "en"
+    text = e.get("etymology_text")
+    if not text and lang.endswith("-pro"):
+        text = "meaning: " + "; ".join(g for s in e.get("senses", []) for g in s.get("glosses", []))
+    key = (lang, e.get("word"), text)
+    if e.get("word") in want and text and key not in seen:
+        seen.add(key)
+        print("##", lang, e.get("word"), e.get("pos"))
+        print(text)
+' "${words[@]}"
+```
+
+1. First run it on the small extract above (instant, only some English words).
+2. For words still missing, and ancestors in other languages, run it again with `file=data-raw/wiktextract/raw-wiktextract-data.jsonl`. That file is 26 GB: never open, `cat` or Read it. A scan takes about a minute however many words it carries, so never scan once per word.
+3. For one or two stray words, or when the files are absent, go online: `curl 'https://en.wiktionary.org/w/index.php?title=WORD&action=raw'`.
+
+Search by page title: no macrons for Latin and Old English (`salarium`, not `salārium`), no asterisk for reconstructions (`twerḱ-`, language code `ine-pro`; take the exact spelling from the entry that cites it, e.g. the salt root is `sḗh₂l`). The chain in structured form is in each entry's `etymology_templates`.
+
+Need more colour, consult only dictionaries for languages that are in the path:
 
 | Language in path | Dictionary |
 |---|---|
