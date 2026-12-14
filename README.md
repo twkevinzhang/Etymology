@@ -3,7 +3,7 @@
 An interactive, animated history of English words: where they came from, how they changed on
 the way, how popular they've been, and the words we lost.
 
-**Live site:** https://avan36.github.io/Etymology/
+**Live site:** https://words.twkevinzhang.com/
 
 - **The River of English** shows 1,500 years of vocabulary as one river, with a tributary for each
   source language: Old English, Norse, Latin, French, Greek, Arabic, Hindi, Nahuatl and more.

@@ -1,0 +1,7 @@
+{
+  // Static assets only, no Worker script. Takes over the `words` Worker and its custom domain.
+  "name": "words",
+  "compatibility_date": "2026-12-14",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "words.twkevinzhang.com", "custom_domain": true }]
+}
