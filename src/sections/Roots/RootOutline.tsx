@@ -3,6 +3,7 @@ import type { Root } from '../../data';
 import { formatYear, langColor, langName, wordColor } from '../../data';
 import { href } from '../../lib/router';
 import { WordLink } from '../../ui/WordLink';
+import { MoreButton } from './MoreButton';
 import { displayForm, type FNode } from './tree';
 
 const ROOT_COLOR = '#8b8172';
@@ -11,7 +12,7 @@ const ROOT_COLOR = '#8b8172';
  * The family as an outline, for narrow screens: each language a row hanging off its parent with a
  * curved elbow, and the English words flowing as a wrapped list under the language they came from.
  */
-export default function RootOutline({ root, tree, play, reduced }: { root: Root; tree: FNode; play: boolean; reduced: boolean }) {
+export default function RootOutline({ root, tree, play, reduced, onToggle }: { root: Root; tree: FNode; play: boolean; reduced: boolean; onToggle: (key: string) => void }) {
   let order = 0;
   const appear = () => {
     const i = order++;
@@ -22,15 +23,17 @@ export default function RootOutline({ root, tree, play, reduced }: { root: Root;
     };
   };
 
-  const leavesOf = (n: FNode) => n.children.filter((c) => c.word);
-  const innerOf = (n: FNode) => n.children.filter((c) => !c.word);
+  const leavesOf = (n: FNode) => n.children.filter((c) => c.word || c.more !== undefined);
+  const innerOf = (n: FNode) => n.children.filter((c) => !c.word && c.more === undefined);
 
   const leaves = (n: FNode) => {
     const ls = leavesOf(n);
     if (!ls.length) return null;
     return (
       <motion.div className="ro-leaves" {...appear()}>
-        {ls.map((l) => (
+        {ls.map((l) => l.more !== undefined ? (
+          <MoreButton key={l.key} more={l.more} color={langColor(l.lang)} onClick={() => onToggle(l.of!)} />
+        ) : (
           <span key={l.key} className="ro-leaf" style={{ '--c': wordColor(l.word!) } as React.CSSProperties}>
             <WordLink word={l.word!.id} />
             {typeof l.word!.first === 'number' && <span className="ro-leaf__y mono">{formatYear(l.word!.first)}</span>}

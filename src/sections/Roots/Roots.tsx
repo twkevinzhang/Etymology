@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
 import type { Root, Word } from '../../data';
 import { data, formatYear, langName } from '../../data';
@@ -10,6 +10,7 @@ import RootPicker, { type Ranked } from './RootPicker';
 import RootTree from './RootTree';
 import RootOutline from './RootOutline';
 import { buildTree, familyStreams } from './tree';
+import { fold } from './fold';
 import { replaceHash, useReduced, useWidth } from './hooks';
 import './roots.css';
 
@@ -103,7 +104,10 @@ function Stage({ root, words, reduced }: { root: Root; words: Word[]; reduced: b
   const [box, width] = useWidth<HTMLDivElement>();
   const view = useRef<HTMLDivElement>(null);
   const seen = useInView(view, { once: true, amount: 0.15 });
-  const tree = useMemo(() => buildTree(root, words), [root, words]);
+  const whole = useMemo(() => buildTree(root, words), [root, words]);
+  const [open, setOpen] = useState<ReadonlySet<string>>(() => new Set());
+  const tree = useMemo(() => fold(whole, open), [whole, open]);
+  const toggle = useCallback((key: string) => setOpen((was) => new Set(was.has(key) ? [...was].filter((k) => k !== key) : [...was, key])), []);
   const narrow = width > 0 && width < NARROW;
 
   return (
@@ -126,7 +130,7 @@ function Stage({ root, words, reduced }: { root: Root; words: Word[]; reduced: b
           width > 0 && (
             <AnimatePresence mode="wait" initial={false}>
               <motion.div key={root.id + (narrow ? ':n' : ':w')} initial={{ opacity: 1 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: reduced ? 0 : 0.22 } }}>
-                {narrow ? <RootOutline root={root} tree={tree} play={seen} reduced={reduced} /> : <RootTree root={root} tree={tree} width={width} play={seen} reduced={reduced} />}
+                {narrow ? <RootOutline root={root} tree={tree} play={seen} reduced={reduced} onToggle={toggle} /> : <RootTree root={root} tree={tree} width={width} play={seen} reduced={reduced} onToggle={toggle} />}
               </motion.div>
             </AnimatePresence>
           )

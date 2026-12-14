@@ -14,6 +14,9 @@ export interface FNode {
   forms: FormInfo[];
   /** Set on leaves only. */
   word?: Word;
+  /** Set on the "+N" rows fold.ts adds: words held back under the node `of` (0: it can be folded). */
+  more?: number;
+  of?: string;
   children: FNode[];
   /** Number of words (leaves) at or below this node. */
   leaves: number;

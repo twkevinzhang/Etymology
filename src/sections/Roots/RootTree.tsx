@@ -7,6 +7,7 @@ import { formatYear, langColor, langName, wordColor } from '../../data';
 import { posLabel, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { WordLink } from '../../ui/WordLink';
+import { MoreButton } from './MoreButton';
 import { displayForm, type FNode } from './tree';
 
 type HNode = HierarchyPointNode<FNode>;
@@ -26,6 +27,9 @@ const ROOT_COLOR = '#8b8172';
 const link = linkHorizontal<{ source: [number, number]; target: [number, number] }, [number, number]>();
 const EASE_DRAW = [0.45, 0, 0.15, 1] as const;
 
+/** Words and "+N" rows sit in the right-hand column. */
+const isRow = (n: FNode) => !!n.word || n.more !== undefined;
+
 function rowFor(n: number) {
   if (n <= 3) return 104;
   if (n <= 6) return 58;
@@ -35,14 +39,14 @@ function rowFor(n: number) {
 }
 
 /** Horizontal dendrogram: the root on the left, the English words in a column on the right. */
-export default function RootTree({ root, tree, width, play, reduced }: { root: Root; tree: FNode; width: number; play: boolean; reduced: boolean }) {
+export default function RootTree({ root, tree, width, play, reduced, onToggle }: { root: Root; tree: FNode; width: number; play: boolean; reduced: boolean; onToggle: (key: string) => void }) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, '');
   const [hover, setHover] = useState<string | null>(null);
 
   const L = useMemo(() => {
     const n = Math.max(1, tree.leaves);
-    const rowH = rowFor(n);
     const h = hierarchy(tree, (d) => (d.word ? undefined : d.children));
+    const rowH = rowFor(h.leaves().length);
     const laid = cluster<FNode>().nodeSize([rowH, 1]).separation((a, b) => (a.parent === b.parent ? 1 : 1.32))(h);
     const all = laid.descendants();
     let minX = Infinity;
@@ -51,7 +55,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
     for (const d of all) {
       minX = Math.min(minX, d.x);
       maxX = Math.max(maxX, d.x);
-      if (!d.data.word) maxD = Math.max(maxD, d.depth);
+      if (!isRow(d.data)) maxD = Math.max(maxD, d.depth);
     }
     const padT = 50;
     const padB = 26;
@@ -67,7 +71,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
     const placed: Placed[] = all.map((d) => ({
       n: d,
       key: d.data.key,
-      x: d.data.word ? leafX : rootX + d.depth * colW,
+      x: isRow(d.data) ? leafX : rootX + d.depth * colW,
       y: padT + shift + d.x - minX,
       color: d.data.word ? wordColor(d.data.word) : d.depth === 0 ? ROOT_COLOR : langColor(d.data.lang),
       label: 'full',
@@ -83,7 +87,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
     const GAP = 7;
     const cols = new Map<number, Placed[]>();
     for (const p of placed) {
-      if (p.n.data.word || p.n.depth === 0) continue;
+      if (isRow(p.n.data) || p.n.depth === 0) continue;
       const par = byKey.get(p.n.parent!.data.key)!;
       p.side = par.y < p.y - 0.5 ? 'down' : 'up';
       const c = cols.get(p.n.depth) ?? [];
@@ -160,7 +164,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
                 d={d}
                 className={`rt-link${on(p.key) ? '' : ' is-dim'}${lit?.has(p.key) ? ' is-lit' : ''}`}
                 stroke={stroke}
-                strokeWidth={width2(p.n.data.word ? 1 : p.n.data.leaves)}
+                strokeWidth={width2(p.n.data.word ? 1 : Math.max(1, p.n.data.leaves))}
                 initial={{ pathLength: 0, opacity: 0 }}
                 animate={play ? { pathLength: 1, opacity: 1 } : { pathLength: 0, opacity: 0 }}
                 transition={{ pathLength: { delay, duration: dur * (p.n.data.word ? 1.15 : 1), ease: EASE_DRAW }, opacity: { delay, duration: reduced ? 0 : 0.15 } }}
@@ -180,6 +184,8 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
                     <circle className="rt-root-ring" cx={p.x} cy={p.y} r={11} />
                     <circle className="rt-root-core" cx={p.x} cy={p.y} r={6.5} />
                   </>
+                ) : p.n.data.more !== undefined ? (
+                  <circle className="rt-moredot" cx={p.x} cy={p.y} r={3.2} stroke={p.color} />
                 ) : (
                   <circle className={p.n.data.word ? 'rt-leafdot' : 'rt-node'} cx={p.x} cy={p.y} r={p.n.data.word ? 3.6 : 4.6} fill={p.color} />
                 )}
@@ -203,6 +209,14 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
           }
           const delay = (p.n.depth - (p.n.data.word ? 0 : 0.35)) * step + dur * 0.8 + (p.n.data.word ? p.li * (reduced ? 0 : 0.014) : 0);
           const w = p.n.data.word;
+          const more = p.n.data.more;
+          if (more !== undefined) {
+            return (
+              <div key={p.key} className={`rt-leaf${on(p.key) ? '' : ' is-dim'}`} style={{ left: p.x + 11, top: p.y }}>
+                <MoreButton more={more} color={p.color} onClick={() => onToggle(p.n.data.of!)} />
+              </div>
+            );
+          }
           if (w) {
             return (
               <div key={p.key} className={`rt-leaf${on(p.key) ? '' : ' is-dim'}${hover === p.key ? ' is-hover' : ''}`} style={{ left: p.x + 11, top: p.y, maxWidth: width - p.x - 12 }} onMouseEnter={() => setHover(p.key)} onFocus={() => setHover(p.key)} onBlur={() => setHover(null)}>
@@ -218,7 +232,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
           }
           const fs = p.n.data.forms;
           const shown = fs.slice(0, 1).map((f) => displayForm(f.form));
-          const more = fs.length - shown.length;
+          const extra = fs.length - shown.length;
           return (
             <a key={p.key} className={`rt-label rt-label--${p.label} rt-label--${p.side}${on(p.key) ? '' : ' is-dim'}`} href={href.lang(p.n.data.lang)} style={{ left: p.x + 9, top: p.y, maxWidth: L.colW - 14 }} onMouseEnter={() => setHover(p.key)} onFocus={() => setHover(p.key)} onBlur={() => setHover(null)}>
               <motion.span className="rt-label__in" initial={{ opacity: 0, x: 8 }} animate={play ? { opacity: 1, x: 0 } : { opacity: 0, x: 8 }} transition={{ delay, duration: reduced ? 0 : 0.5, ease: [0.16, 1, 0.3, 1] }}>
@@ -232,7 +246,7 @@ export default function RootTree({ root, tree, width, play, reduced }: { root: R
                       </span>
                     ))}
                   </span>
-                  {more > 0 && <span className="rt-label__more mono">+{more}</span>}
+                  {extra > 0 && <span className="rt-label__more mono">+{extra}</span>}
                 </span>
               </motion.span>
             </a>

@@ -302,6 +302,10 @@
   border-bottom-color: transparent;
 }
 .rt-leaf.is-hover .rt-leaf__w.word-link { color: var(--c); border-bottom-color: currentColor; }
+.rt-more { padding: 2px 9px; font-size: 11px; line-height: 1.5; color: var(--ink-3); border: 1px solid var(--line); border-radius: 999px; }
+.rt-more:hover { color: var(--c); border-color: currentColor; }
+.ro-leaves > .rt-more { align-self: center; }
+.rt-moredot { fill: var(--paper); stroke-width: 1.6px; }
 .rt-leaf__y { font-size: 10px; letter-spacing: 0.06em; color: var(--ink-4); }
 .rt-leaf.is-dim { opacity: 0.25; }
 
