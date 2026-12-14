@@ -1,4 +1,4 @@
-import type { Dataset } from './types';
+import type { Dataset } from './types.ts';
 
 /** Translated text laid over the English dataset. Anything missing stays English. */
 export interface Overlay {

@@ -1,6 +1,8 @@
+import { useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import type { Word } from '../data';
 import { wordColor } from '../data';
+import { loadStory } from '../data/load';
 import { STREAM } from '../lib/streams';
 import { wordStream } from '../data';
 import type { SheetWord } from './model';
@@ -27,6 +29,40 @@ function Story({ text }: { text: string }) {
         {text.split(/(\*[^\s,.;:!?)"”\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+)/).map((part, i) => (i % 2 ? <span key={i} className="old ws-story__old">{part}</span> : part))}
       </blockquote>
     </motion.figure>
+  );
+}
+
+/** A collected word's story arrives after the page does (see data/load.ts). */
+function LazyStory({ id }: { id: string }) {
+  const [text, setText] = useState<string>();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let current = true;
+    loadStory(id).then(
+      (t) => current && setText(t),
+      () => current && setFailed(true),
+    );
+    return () => {
+      current = false;
+    };
+  }, [id]);
+
+  if (text !== undefined) return text ? <Story text={text} /> : null;
+  return (
+    <div className="ws-story ws-story--pending" aria-busy={!failed}>
+      {failed ? (
+        // A reload also covers the usual cause: a new deploy replaced the file this page knows about.
+        <button type="button" className="ws-story__retry" aria-label={tr('Reload', '重新整理')} onClick={() => location.reload()}>
+          ↻
+        </button>
+      ) : (
+        <>
+          <div className="ws-skel ws-skel--line" />
+          <div className="ws-skel ws-skel--line" />
+          <div className="ws-skel ws-skel--line" />
+        </>
+      )}
+    </div>
   );
 }
 
@@ -74,7 +110,7 @@ export function SheetBody({ sw, titleId, next, onNext, live, afterHero }: { sw: 
     <article className={`ws-body${sw.status !== 'living' ? ' is-lost' : ''}`} style={{ '--c': sw.color } as React.CSSProperties}>
       <Hero sw={sw} titleId={titleId} live={live} />
       {afterHero}
-      {sw.story && <Story text={sw.story} />}
+      {sw.story ? <Story text={sw.story} /> : sw.source === 'curated' && <LazyStory key={sw.id} id={sw.id} />}
       {sw.summary && <Summary text={sw.summary} />}
       <Journey sw={sw} />
       <JourneyMap sw={sw} />

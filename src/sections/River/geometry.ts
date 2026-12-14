@@ -300,7 +300,7 @@ export function placeWords(g: Geometry, words: Word[], streamOf: (w: Word) => St
     const r = hash01(w.id, 7);
     const f = th > 14 ? 0.22 + 0.56 * r : 0.5;
     const v = lo + th * f;
-    const rank = (w.featured ? 1000 : 0) + (w.story ? 10 : 0) + (12 - Math.min(12, w.word.length)) + hash01(w.id, 3) * 5;
+    const rank = (w.featured ? 1000 : 0) + (12 - Math.min(12, w.word.length)) + hash01(w.id, 3) * 5;
     out.push({ word: w, k, stream, year, u, v, f, phase: hash01(w.id, 11) * Math.PI * 2, rank });
   }
   return out;

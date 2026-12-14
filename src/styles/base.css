@@ -29,6 +29,19 @@ input { font: inherit; color: inherit; }
 img { max-width: 100%; display: block; }
 :where(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
 ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+/* Shown by index.html until the word index has arrived (see main.tsx). */
+.boot {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 34px;
+  color: var(--ink-3);
+}
+.boot > span { animation: boot-pulse 1.4s ease-in-out infinite alternate; }
+.boot > button { font-size: 40px; }
+@keyframes boot-pulse { to { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .boot > span { animation: none; } }
 
 /* ── layout ─────────────────────────────────────────────────────── */
 .page { width: min(var(--page-w), 100% - 2 * var(--gutter)); margin-inline: auto; }

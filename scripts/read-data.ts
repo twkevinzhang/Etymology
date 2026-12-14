@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Dataset } from '../src/data/types';
-import type { Overlay } from '../src/data/localize';
+import type { Dataset } from '../src/data/types.ts';
+import type { Overlay } from '../src/data/localize.ts';
 
 const root = join(import.meta.dirname, '..', 'data');
 const json = (p: string) => {

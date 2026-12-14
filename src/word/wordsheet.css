@@ -462,6 +462,10 @@
   color: var(--ink);
   text-wrap: pretty;
 }
+.ws-story--pending { display: flex; flex-direction: column; gap: 16px; }
+.ws-skel--line { width: min(30em, 100%); height: 26px; }
+.ws-skel--line:last-child { width: min(18em, 60%); }
+.ws-story__retry { align-self: flex-start; font-size: 34px; line-height: 1; color: var(--c); }
 
 /* ── live summary ──────────────────────────────────────────────────── */
 .ws-summary {
