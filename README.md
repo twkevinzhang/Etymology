@@ -30,8 +30,9 @@ npm run validate  # check the data
 npm run build     # validate + typecheck + production build into dist/
 ```
 
-Every push to the default branch builds the site and publishes it to the `gh-pages` branch
-(`.github/workflows/deploy.yml`).
+Every push to `main` is built and deployed to https://words.twkevinzhang.com/ by Cloudflare
+Workers Builds (`npm run build`, then `npx wrangler deploy` with `wrangler.jsonc`).
+`.github/workflows/deploy.yml` can still publish a copy to GitHub Pages.
 
 ## The data
 
