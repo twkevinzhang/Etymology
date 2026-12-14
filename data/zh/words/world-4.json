@@ -220,5 +220,599 @@
     "stages": {
       "to|tapu": { "meaning": "神聖的、隔絕的、禁止的" }
     }
+  },
+  "ass": {
+    "gloss": "驢子；蠢蛋",
+    "story": "羅馬人早就把腦筋遲鈍的人叫 asinus（「驢」），這句罵人話跟著牲口一路旅行，似乎是經凱爾特人之口傳進英語。《孤雛淚》裡的 Bumble 先生聽說法律認定他該為太太的行為負責，憤而宣布 “the law is a ass”。畫家的 easel（畫架）也是一頭馱東西的驢：荷蘭語 ezel，同樣出自這個拉丁字。",
+    "stages": {
+      "la|asinus": {
+        "meaning": "驢；笨蛋"
+      }
+    }
+  },
+  "miniature": {
+    "gloss": "縮影、微型物；細密畫",
+    "story": "它原本跟「小」毫無關係，字根是 minium，一種火紅顏料，據說得名自西班牙的一條河。抄經士用它把手抄本的首字母塗紅，書頁裡的小插畫便叫 miniatura。等到 Hilliard 為伊莉莎白一世的朝臣畫拇指大的肖像，耳朵把它跟 minor、minimum 混在一起，「紅」就這樣變成了「小」。",
+    "stages": {
+      "la|minium": {
+        "meaning": "紅鉛"
+      },
+      "la|miniō": {
+        "meaning": "塗成紅色"
+      },
+      "it|miniare": {
+        "meaning": "為手抄本彩飾"
+      },
+      "it|miniatura": {
+        "meaning": "手抄本彩飾畫"
+      }
+    }
+  },
+  "cargo": {
+    "gloss": "貨物",
+    "story": "船艙底下其實轟隆隆滾著一輛高盧大車。羅馬人借了這車，造出「把車堆滿」的動詞，西班牙水手再把這一車貨推上海；它的雙胞胎 charge 則走法語那條路。1974 年物理學家 Feynman 告誡加州理工畢業生別搞 cargo cult science，像島民蓋假跑道盼戰時的貨機回來。",
+    "stages": {
+      "ine-pro|*ḱers-": {
+        "meaning": "跑"
+      },
+      "cel-gau|*karros": {
+        "meaning": "四輪車"
+      },
+      "la|carrus": {
+        "meaning": "貨車"
+      },
+      "la-lat|carricāre": {
+        "meaning": "裝車"
+      },
+      "es|cargar": {
+        "meaning": "裝載"
+      },
+      "es|cargo": {
+        "meaning": "一批貨"
+      }
+    }
+  },
+  "casino": {
+    "gloss": "賭場",
+    "story": "casino 不過是「小房子」，老祖宗是拉丁文裡一間寒酸的茅屋。義大利人用它稱呼避暑小屋或俱樂部；十八世紀的威尼斯遍布私人 casini，打牌、吃宵夜、幽會，Casanova 在裡頭如魚得水。後來賭局搬進蒙地卡羅那樣的宮殿，而那間茅屋還藏在法語 chez（「在某某家」）裡。",
+    "stages": {
+      "la|casa": {
+        "meaning": "茅屋、小屋"
+      },
+      "it|casa": {
+        "meaning": "房子"
+      },
+      "it|casino": {
+        "meaning": "小房子"
+      }
+    }
+  },
+  "zebra": {
+    "gloss": "斑馬",
+    "story": "老普林尼時代的羅馬人把野馬叫 equiferus，equus（馬）加 ferus（「野」）。中世紀的伊比利半島，這名字磨成 zebro，指山野間一種後來絕跡的野驢。葡萄牙水手在非洲南部遇見滿身條紋的動物，就把舊名送給了牠。醫師至今告誡學生：聽見蹄聲先想馬，別想斑馬；殊不知兩個字本是一家。",
+    "stages": {
+      "ine-pro|*h₁éḱwos": {
+        "meaning": "馬"
+      },
+      "la|equiferus": {
+        "meaning": "野馬"
+      },
+      "pt|zebro": {
+        "meaning": "伊比利的一種野驢"
+      },
+      "pt|zebra": {
+        "meaning": "非洲的條紋動物"
+      }
+    }
+  },
+  "firm": {
+    "gloss": "公司、商號、事務所",
+    "story": "一家律師事務所，追到根上是一個簽名。義大利人把讓契約生效的那一筆叫 firma，出自 firmāre（「使牢固」）。合夥的商人用共同名號簽字，像是 “Smith & Sons”，到了 1700 年代，這個名號就代表整家商行，德語的 Firma 也是如此。直到今天，每個簽名仍在 confirm（確認）某件事。",
+    "stages": {
+      "ine-pro|*dʰer-": {
+        "meaning": "握住、支撐"
+      },
+      "la|firmus": {
+        "meaning": "堅固、穩定"
+      },
+      "la|firmāre": {
+        "meaning": "使牢固、確認"
+      },
+      "it|firma": {
+        "meaning": "簽名"
+      },
+      "en|firm": {
+        "meaning": "簽名"
+      },
+      "en|firm#2": {
+        "meaning": "商號簽署用的名稱；商號本身"
+      }
+    }
+  },
+  "fuse": {
+    "gloss": "引信、導火線；保險絲",
+    "story": "fuse 原是紡錘，婦女纏線用的那根兩頭尖細的小棒。砲手借它稱呼紡錘形的火藥管，讓火慢慢燒進砲彈裡。後來電工又把名字給了那根寧可自己熔斷、也不讓房子起火的細絲，另一個意為「熔化」的 fuse 正好從旁助攻。紡錘的身形，還留在飛機的 fuselage（機身）上。",
+    "stages": {
+      "la|fūsus": {
+        "meaning": "紡錘"
+      },
+      "it|fuso": {
+        "meaning": "紡錘；紡錘形管子"
+      },
+      "en|fuse": {
+        "meaning": "引爆砲彈用的火藥管"
+      }
+    }
+  },
+  "motto": {
+    "gloss": "座右銘、格言，表達宗旨或信念的短句",
+    "story": "motto 起初只是一聲咕噥：拉丁文 muttum 就是閉著嘴也哼得出的「mu」。義大利人把它升格成值得說出口的話，貴族更把自家那句寫在盾牌圖案底下。莎士比亞《泰爾親王佩力克爾斯》裡，遇難的主角穿著生鏽盔甲上場，盾上一根枯枝，題詞是「我靠這希望活著」。法語 mot（如 bon mot，妙語）出自同一聲哼哼。",
+    "stages": {
+      "ine-pro|*mewH-": {
+        "meaning": "閉唇、咕噥"
+      },
+      "la|muttīre": {
+        "meaning": "嘟囔"
+      },
+      "la-lat|muttum": {
+        "meaning": "一聲哼、聲響"
+      },
+      "it|motto": {
+        "meaning": "話語、格言"
+      }
+    }
+  },
+  "pasta": {
+    "gloss": "義大利麵食",
+    "story": "pasta 是從一撮鹽開始的：希臘文 pastá 是撒了鹽的大麥糊，晚期拉丁文拿它指麵團。英國人原本對它陌生得很，1957 年愚人節，BBC《Panorama》節目播出瑞士一家人從樹上採收義大利麵，還有觀眾打電話去問該怎麼種。paste、pastry、pâté 也都出自同一只揉麵盆。",
+    "stages": {
+      "grc|πάσσω": {
+        "meaning": "撒"
+      },
+      "grc|παστά": {
+        "meaning": "加鹽的大麥糊"
+      },
+      "la-lat|pasta": {
+        "meaning": "麵團、糊"
+      }
+    }
+  },
+  "penguin": {
+    "gloss": "企鵝",
+    "story": "最早的 penguin 住在北方，是大海雀。一種說法是威爾斯水手叫牠 pen gwyn（「白頭」），其實牠臉上只有一塊白斑；另一派則主張出自拉丁文 pinguis（「肥」）。航海者到了極南，見到又胖又不會飛的游泳鳥，就直接沿用舊名。原主人卻被捕殺殆盡，已知的最後一對 1844 年死在冰島外的小島上。",
+    "stages": {
+      "cel-pro|*kʷennom": {
+        "meaning": "頭"
+      },
+      "cy|pen gwyn": {
+        "meaning": "白頭"
+      },
+      "en|penguin": {
+        "meaning": "大海雀"
+      }
+    }
+  },
+  "comply": {
+    "gloss": "遵從、照辦",
+    "story": "comply 本是把禮數「裝滿」：該鞠的躬、該說的好話一樣不缺。哈姆雷特向 Rosencrantz 和 Guildenstern 伸手時就這麼用：「let me comply with you in this garb」，意思是讓我把迎客的樣子做足。後來英國人在裡頭聽出 ply（彎折），comply 便一路彎向「服從」。complete 是它那位豐滿的姊妹。",
+    "stages": {
+      "ine-pro|*pleh₁-": {
+        "meaning": "填滿"
+      },
+      "la|complēre": {
+        "meaning": "填滿、履行"
+      },
+      "it|complire": {
+        "meaning": "盡到禮數"
+      },
+      "en|comply": {
+        "meaning": "照行禮節"
+      }
+    }
+  },
+  "portfolio": {
+    "gloss": "公事夾、作品集；投資組合；閣員職掌",
+    "story": "義大利文 portafoglio 是「帶葉子的東西」：裝散頁紙張的扁夾。大臣用它提公文，夾子就成了職位本身的代稱，所以 minister without portfolio 是入閣卻不掌部會的政務委員。畫家往裡塞素描，投資人塞股票；它的法語雙胞胎 portefeuille 則鑽進口袋，當起了皮夾 wallet。",
+    "stages": {
+      "ine-pro|*bʰleh₃-": {
+        "meaning": "開花"
+      },
+      "la|folium": {
+        "meaning": "葉子"
+      },
+      "it|foglio": {
+        "meaning": "紙張"
+      },
+      "it|portafoglio": {
+        "meaning": "攜帶文件的夾子"
+      }
+    }
+  },
+  "scope": {
+    "gloss": "範圍；發揮的餘地",
+    "story": "scope 原是你緊盯不放的那一點：希臘文 skopós 既是瞭望的人，也是弓箭手瞇眼瞄準的靶子。它從一個目標點，擴大成可供你施展的整片天地。Shakespeare 第 29 首十四行詩裡，失意的敘事者就羨慕「這人的才藝、那人的 scope」。那份凝視還活在 telescope，甚至 bishop（監督者）裡。",
+    "stages": {
+      "ine-pro|*speḱ-": {
+        "meaning": "看、觀察"
+      },
+      "grc|σκοπός": {
+        "meaning": "瞭望者；靶子"
+      },
+      "la-lat|scopus": {
+        "meaning": "靶子"
+      },
+      "it|scopo": {
+        "meaning": "目標、目的"
+      }
+    }
+  },
+  "solo": {
+    "gloss": "獨奏、獨唱；單獨行動",
+    "story": "solo 在義大利文裡是「獨自」，跟著義大利音樂傳來，指其他人安靜、只剩一人一器的段落。飛行員又把它帶上天：1927 年 Charles Lindbergh 獨自從 New York 飛到 Paris，跟睡意纏鬥了三十三個多小時。後來遙遠的銀河裡，有個自稱誰也不需要的走私客，就姓 Solo。",
+    "stages": {
+      "ine-pro|*swé": {
+        "meaning": "自己"
+      },
+      "la|sōlus": {
+        "meaning": "獨自的"
+      },
+      "it|solo": {
+        "meaning": "獨自的"
+      },
+      "en|solo": {
+        "meaning": "單人演出的樂段"
+      }
+    }
+  },
+  "spaghetti": {
+    "gloss": "義大利直麵",
+    "story": "spaghetti 是「小細繩」，出自義大利文 spago（麻線）。它在維多利亞時代的英國還很稀奇，直到 1957 年愚人節，BBC 仍能播出瑞士一家人從樹上輕輕採收麵條的畫面。觀眾打電話問怎麼種，據說得到的回答是：插一根在番茄醬罐頭裡，然後祈禱。義大利人拍的西部片，就叫義大利麵西部片。",
+    "stages": {
+      "grc|σφάκος": {
+        "meaning": "一種鼠尾草"
+      },
+      "la|spacus": {
+        "meaning": "麻線"
+      },
+      "it|spago": {
+        "meaning": "細繩"
+      },
+      "it|spaghetti": {
+        "meaning": "小細繩"
+      }
+    }
+  },
+  "studio": {
+    "gloss": "藝術家的工作室；拍片、錄音或播音的場所",
+    "story": "拉丁文 studium 不是功課，而是熱切，是讓人一頭栽進某件事的那股衝勁。義大利人用它稱呼發生這種事的房間；文藝復興時 Urbino 公爵的小書房 studiolo，牆上用木片拼出足以亂真的書和魯特琴。英語借來指畫室，後來麥克風和攝影機也搬了進去。study 和 étude 是它的兄弟。",
+    "stages": {
+      "ine-pro|*(s)tew-": {
+        "meaning": "推、擊"
+      },
+      "la|studium": {
+        "meaning": "熱切、熱忱"
+      },
+      "it|studio": {
+        "meaning": "研習；書房"
+      }
+    }
+  },
+  "tempo": {
+    "gloss": "樂曲的速度；做事的步調、節奏",
+    "story": "Cicero 大嘆 “O tempora, o mores!”（什麼時代，什麼風氣！）。他口中的 tempus 傳成義大利語 tempo，就只是「時間」；由於歐洲的音樂術語多由義大利人訂定，這個「時間」便成了演奏快慢。如今棋手搶一步 tempo，辦公室趕進度也講 tempo。它的雙胞胎是文法上的 tense（時態），繞道法語才到。",
+    "stages": {
+      "la|tempus": {
+        "meaning": "時間、一段光陰"
+      },
+      "it|tempo": {
+        "meaning": "時間；音樂速度"
+      }
+    }
+  },
+  "tuna": {
+    "gloss": "鮪魚",
+    "story": "希臘漁村會派一名 thynnoskópos 爬到高處瞭望，一看見黑壓壓的 thúnnos 魚群就大喊。羅馬人接收了這個字，阿拉伯人以 at-tunn 把它帶進西班牙，再由加州的西語居民交給英語。據說 1903 年前後，一家缺沙丁魚的罐頭廠改裝鮪魚，午餐盒裡的鮪魚三明治就此上路。",
+    "stages": {
+      "grc|θύννος (thúnnos)": {
+        "meaning": "鮪魚"
+      },
+      "ar|التُّنّ (at-tunn)": {
+        "meaning": "鮪魚（含冠詞）"
+      },
+      "es|tuna": {
+        "meaning": "atún 的美洲西語形式"
+      }
+    }
+  },
+  "villa": {
+    "gloss": "別墅，尤指鄉間或度假用的寬敞住宅",
+    "story": "羅馬的 vīlla 是有穀倉、榨油機的農莊，只是有錢人會再添上馬賽克和海景，龐貝城外的「祕儀別墅」就是一例。壯遊義大利的英國青年迷上當地的版本，回國照樣蓋。莊園裡的雇工命運就沒這麼風光：中世紀稱「莊園裡的人」為 villanus，傳到英語成了 villain（惡棍）。",
+    "stages": {
+      "ine-pro|*weyḱ-": {
+        "meaning": "氏族、聚落"
+      },
+      "la|vīlla": {
+        "meaning": "鄉間莊園、農場"
+      },
+      "it|villa": {
+        "meaning": "鄉間宅邸"
+      }
+    }
+  },
+  "ballot": {
+    "gloss": "不記名投票；選票",
+    "story": "ballotta 是「小球」。威尼斯人把小球投進甕裡表決，選總督的繁複程序還要找一個叫 ballotino 的男孩來抽球。1540 年代，英國人把這個字帶回家。小球很快換成了紙票，但老制度還活在 blackball（「投黑球」）裡：箱子裡只要冒出黑球，你就別想進那家俱樂部了。",
+    "stages": {
+      "ine-pro|*bʰel-": {
+        "meaning": "吹氣、鼓脹"
+      },
+      "gem-pro|*balluz": {
+        "meaning": "圓形物、球"
+      },
+      "it|balla": {
+        "meaning": "球；包裹"
+      },
+      "it|ballotta": {
+        "meaning": "投票用的小球"
+      }
+    }
+  },
+  "banana": {
+    "gloss": "香蕉",
+    "story": "banana 看來是葡萄牙水手在西非海岸學到的，可能來自 Wolof 語的 banaana。也有人往更遠處聽出阿拉伯語 banān（「指尖」）；英語到現在還把一串香蕉叫 hand、一根叫 finger。1904 年，曾為躲官司逃到 Honduras 的作家 O. Henry，替那種處處迎合水果商的小國取了個名字：banana republic（香蕉共和國）。",
+    "stages": {
+      "wo|banaana": {
+        "meaning": "香蕉"
+      }
+    }
+  },
+  "cafeteria": {
+    "gloss": "自助餐廳",
+    "story": "墨西哥的 cafetería 是咖啡館，名字來自掌大局的咖啡壺 cafetera。1890 年代，芝加哥人借它來稱呼一個新點子：自己端托盤、自己取菜，不用服務生。這種自助餐廳風靡全美，字尾 -teria 還脫落出去繁殖，生出 washeteria（自助洗衣店）、bookateria（自助書店）。至於壺底沉著的，照舊是阿拉伯語 qahwa（咖啡）。",
+    "stages": {
+      "ar|قهوة (qahwa)": {
+        "meaning": "咖啡"
+      },
+      "fr|cafetière": {
+        "meaning": "咖啡壺"
+      },
+      "es|cafetera": {
+        "meaning": "咖啡壺"
+      },
+      "es|cafetería": {
+        "meaning": "咖啡館"
+      }
+    }
+  },
+  "china": {
+    "gloss": "細緻潔白的瓷器",
+    "story": "波斯人把東方運來的雪白器皿叫作 čīnī，意思就是「中國貨」，英國商人連貨帶名一起買下，很長一段時間還念成像 chaynee。瓷器很快成了倫敦體面人家的必備品，Pope 在《秀髮劫》裡讓女主角擔心某只脆弱的中國瓷瓶裂了縫。至於 China 這個國名，多半可以追到秦朝。",
+    "stages": {
+      "zh|秦": {
+        "meaning": "秦國，古代中國最西邊的大國"
+      },
+      "sa|चीन (cīna)": {
+        "meaning": "中國"
+      },
+      "fa|چینی (čīnī)": {
+        "meaning": "中國的；瓷器"
+      },
+      "en|chinaware": {
+        "meaning": "中國來的瓷器"
+      }
+    }
+  },
+  "cigar": {
+    "gloss": "用乾菸葉捲成、供吸食的雪茄",
+    "story": "傳說西班牙人覺得那一截胖胖的褐色菸捲活像一隻蟬（cigarra），於是叫它 cigarro；也有人說它來自馬雅語的「抽菸」。1735 年，英國水手 John Cockburn 記下自己在中美洲落難時，修士遞給他們 seegars 抽。後來它那位帶法語小尾巴的女兒 cigarette，銷量遠遠超過了老爸。",
+    "stages": {
+      "la|cicāda": {
+        "meaning": "蟬"
+      },
+      "es|cigarra": {
+        "meaning": "蟬"
+      },
+      "es|cigarro": {
+        "meaning": "菸葉捲"
+      }
+    }
+  },
+  "cocoa": {
+    "gloss": "可可粉，或用它沖泡的熱飲",
+    "story": "在阿茲特克市集裡，cacahuatl 豆子貴重到可以當零錢花，打出泡沫的苦飲料是貴族和戰士的享受。西班牙人把名字縮成 cacao，英國人又把它跟椰子 coco 攪在一起。Samuel Johnson 1755 年的《英語詞典》乾脆把兩者混為一談，這個筆誤從此泡進了每一杯睡前熱可可。",
+    "stages": {
+      "nci|cacahuatl": {
+        "meaning": "可可豆"
+      }
+    }
+  },
+  "guava": {
+    "gloss": "番石榴，果肉芳香、多硬籽的熱帶水果",
+    "story": "Columbus 的船抵達加勒比海時，當地 Taíno 人早在享用一種香濃多籽的果子，名字大約叫 wayaba。西班牙人寫成 guayaba，到 1555 年，Richard Eden 介紹新大陸的書已把它帶進英語。果樹後來走遍整個熱帶。和它同船的 Taíno 詞彙你也認得：hurricane、canoe、hammock、barbecue。",
+    "stages": {
+      "tnq|*wayaba": {
+        "meaning": "番石榴樹或果實"
+      }
+    }
+  },
+  "gull": {
+    "gloss": "翅膀長、羽色灰白的海鳥，海鷗",
+    "story": "Anglo-Saxon 人本來叫牠 mæw：古詩《The Seafarer》裡孤獨的水手，聽著海鷗叫聲代替了酒廳的笑語。中世紀晚期，凱爾特鄰居的叫法俯衝而下，和威爾斯語 gwylan、布列塔尼語 gouelan 同出一源，後者聽來很像「哭泣」。gull 搶走了 mew 的棲位，就像牠如今在海邊搶人薯條。",
+    "stages": {
+      "cel-pro|*weilannā": {
+        "meaning": "海鷗"
+      },
+      "cy|gwylan": {
+        "meaning": "海鷗"
+      }
+    }
+  },
+  "koala": {
+    "gloss": "棲息在尤加利樹上的灰色澳洲有袋動物",
+    "story": "在今日雪梨一帶通行的 Dharug 語裡，這種動物叫 gula 或 gulawany。1798 年有位殖民者記下當地人口中的樹上怪獸 cullawine，移民們又試過 coola、koolah，最後 koala 勝出，有人說是抄寫時筆誤調換了字母。民間傳說堅稱它意思是「不喝水」，因為無尾熊多半靠樹葉解渴，一天能睡上二十小時。對了，牠可不是熊。",
+    "stages": {
+      "aus|gula": {
+        "meaning": "無尾熊（Dharug 語）"
+      }
+    }
+  },
+  "lottery": {
+    "gloss": "彩券、抽籤給獎",
+    "story": "lot 原是一顆石子或一片木籤，丟進頭盔或帽子裡搖一搖，決定誰分到什麼。法蘭克人把它帶進法國，義大利人做成 lotto、再變 lotteria，最後又繞回一門日耳曼語言。Elizabeth I 辦了英格蘭第一場國家彩券，1569 年在 St Paul's 大教堂西門旁開獎，獎品有現金、銀器和掛毯，籌來的錢要修港口。",
+    "stages": {
+      "gem-pro|*hlutą": {
+        "meaning": "抽籤用的小物"
+      },
+      "frk|*hlot": {
+        "meaning": "籤、份額"
+      },
+      "fro|lot": {
+        "meaning": "抽籤分得的一份"
+      }
+    }
+  },
+  "pal": {
+    "gloss": "朋友、哥兒們",
+    "story": "大約一千年前，Roma 人的祖先離開印度，帶著「兄弟」這個詞：梵語 bhrā́tṛ，是英語 brother 貨真價實的表親。漫長路途上它變成羅姆語 phral，英格蘭的羅姆人說成 pal，到 1600 年代末，定居的鄰居也學會了。同一個古詞另走拉丁文一路，所以 pal、friar 和 fraternity 全是兄弟。",
+    "stages": {
+      "ine-pro|*bʰréh₂tēr": {
+        "meaning": "兄弟"
+      },
+      "sa|भ्रातृ (bhrā́tṛ)": {
+        "meaning": "兄弟"
+      },
+      "rom|phral": {
+        "meaning": "兄弟"
+      },
+      "en|pal": {
+        "meaning": "夥伴、同夥"
+      }
+    }
+  },
+  "papaya": {
+    "gloss": "木瓜",
+    "story": "西班牙人在加勒比海一帶認識了這種水果，連名字 papáia 一起向南美北岸的 Arawak 族人 Lokono 借走。英語 1598 年就有了它，pawpaw 則是同一個字磨成童言童語般的模樣。這名字並非到處通行無阻：在哈瓦那，papaya 另有不雅含意，斯文的客人到水果攤只好改口要 fruta bomba（「炸彈果」）。",
+    "stages": {
+      "arw|papáia": {
+        "meaning": "木瓜"
+      }
+    }
+  },
+  "potato": {
+    "gloss": "馬鈴薯",
+    "story": "哥倫布的手下在加勒比海吃到 batata（甘薯），西班牙把作物和名字一起帶回家。後來安地斯山的馬鈴薯上岸，順手借走了這個稱呼。伊莉莎白時代的人相信甘薯能催情，戴著鹿角赴幽會的 Falstaff 才會大喊 “Let the sky rain potatoes!” 1597 年，草藥學家 John Gerard 的肖像手裡拿著一朵馬鈴薯花。如今接棒的是 couch potato 和 jacket potato。",
+    "stages": {
+      "tnq|batata": {
+        "meaning": "甘薯"
+      },
+      "es|patata": {
+        "meaning": "甘薯，後指馬鈴薯"
+      }
+    }
+  },
+  "rocket": {
+    "gloss": "火箭",
+    "story": "最早的「火箭」是紡紗工具。日耳曼婦女把亞麻纏在紡紗桿 *rukkô 上，倫巴底人把這個字帶進義大利，小一號的成了線軸，而細長的紙筒煙火長得正像它。1926 年，Robert Goddard 在麻州姑媽的高麗菜田裡發射第一枚液態燃料火箭，飛了兩秒半。沙拉裡的 rocket（芝麻菜）則毫不相干，它來自拉丁文 eruca。",
+    "stages": {
+      "gem-pro|*rukkô": {
+        "meaning": "紡紗桿"
+      },
+      "lng|rocko": {
+        "meaning": "紡紗工具"
+      },
+      "it|rocca": {
+        "meaning": "紡紗桿"
+      },
+      "it|rocchetto": {
+        "meaning": "線軸"
+      },
+      "it|rocchetta": {
+        "meaning": "煙火火箭"
+      }
+    }
+  },
+  "scenario": {
+    "gloss": "情境；可能的發展",
+    "story": "把 scenario 一路往回追，會追到一片陰涼。希臘文 σκηνή 是帳篷、棚子，後來成了演員背後的小屋，再成了舞台。義大利即興喜劇 commedia dell’arte 的藝人在後台釘一張 scenario，只寫誰上場、哪裡出岔子，其餘臨場發揮。冷戰時 Herman Kahn 那批戰略家替核戰寫 scenario，如今每場會議都得準備「最壞情境」。shade、shadow 是它的遠房表親。",
+    "stages": {
+      "ine-pro|*(s)ḱeh₃-": {
+        "meaning": "陰影"
+      },
+      "grc|σκηνή": {
+        "meaning": "帳篷、棚屋；舞台建築"
+      },
+      "la|scaena": {
+        "meaning": "舞台"
+      },
+      "it|scena": {
+        "meaning": "舞台、場景"
+      },
+      "it|scenario": {
+        "meaning": "分場大綱"
+      }
+    }
+  },
+  "soda": {
+    "gloss": "蘇打水、汽水；鈉的化合物",
+    "story": "你手上的汽水，起點是鹹海灘上一種發黑的矮灌叢，阿拉伯語用「黑」為它命名。人們燒它取灰，威尼斯的玻璃匠和肥皂匠少了這 soda 就開不了工。1767 年 Priestley 把水懸在啤酒桶上方，讓水冒起氣泡，後來藥房改用蘇打製造氣泡。1807 年 Davy 又從這一家裡拉出新金屬，取名 sodium（鈉）。",
+    "stages": {
+      "ar|أَسْوَد (ʾaswad)": {
+        "meaning": "黑色的"
+      },
+      "ar|سُوَيْدَاء (suwaydāʾ)": {
+        "meaning": "一種深色鹽沼植物"
+      },
+      "it|soda": {
+        "meaning": "鹼蓬灰，製玻璃用"
+      }
+    }
+  },
+  "tank": {
+    "gloss": "大型液體或氣體容器；戰車、坦克",
+    "story": "到印度做生意的葡萄牙人和英國人，看見當地砌著石階的大蓄水池，便把名字帶回了家。三百年後的 1915 年，英國祕密打造裝甲履帶車，故意叫它 tank，好讓間諜以為是裝水的桶子。掩護代號就此定案，1916 年隆隆開上索姆河戰場；同一個字另一邊仍安安靜靜裝著金魚和汽油。",
+    "stages": {
+      "gu|ટાંકી (ṭā̃kī)": {
+        "meaning": "蓄水池"
+      },
+      "pt|tanque": {
+        "meaning": "池塘、水庫"
+      },
+      "en|tank": {
+        "meaning": "印度的水池或蓄水槽"
+      },
+      "en|tank#2": {
+        "meaning": "裝甲戰車"
+      }
+    }
+  },
+  "tofu": {
+    "gloss": "黃豆漿凝固壓製而成的豆腐",
+    "story": "傳說漢代淮南王劉安煉長生不老藥，丹沒煉成，倒把豆漿點成了豆腐。它渡海到日本，讀作 tōfu。1770 年 Benjamin Franklin 從倫敦寄黃豆回美洲，還附註說中國人用它做一種叫“tau-fu”的乳酪。英語最後採用日語的讀音，剩下的推廣工作就交給健康食品店了。",
+    "stages": {
+      "zh|豆腐": {
+        "meaning": "豆製的凝乳"
+      }
+    }
+  },
+  "violin": {
+    "gloss": "用弓拉奏的四弦小型樂器",
+    "story": "violino 是「小 viola」，出自北義大利的明亮新樂器，Cremona 的 Amati 家族把它雕琢成形。1579 年詩人 Spenser 已經讓繆思女神拿起 violins。有人把名字追到羅馬的歡慶女神 Vitula。它那位不修邊幅的雙胞胎或許就是 fiddle：同一把琴，只是在穀倉裡聽到而不是在音樂廳。",
+    "stages": {
+      "la-med|vitula": {
+        "meaning": "一種弦樂器"
+      },
+      "it|violino": {
+        "meaning": "小 viola"
+      }
+    }
+  },
+  "yam": {
+    "gloss": "山藥類熱帶藤本植物的澱粉塊莖",
+    "story": "葡萄牙水手沿西非做生意時撿到一個當地的食物詞，大概是 Wolof 語的 ñàmbi，改口成 inhame。還流傳一說，它和 Fula 語的「吃」有關，彷彿水手指著塊根發問，得到的回答是「這是飯」。到了美國，這名字又跳到橘肉地瓜身上，路易斯安那的農家把它當 yam 推銷，其實是兩種植物。",
+    "stages": {
+      "wo|ñàmbi": {
+        "meaning": "木薯"
+      }
+    }
   }
 }

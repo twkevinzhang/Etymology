@@ -1767,5 +1767,493 @@
     "story": "Captain Cook met the word in Tonga in 1777: things that were tapu were sacred and set apart, not to be touched. He noted that it had 'a very comprehensive meaning'. Within decades English used it for anything socially forbidden.",
     "usage": [[1777, 1], [1850, 15], [1900, 30], [1950, 60], [2000, 100], [2020, 90]],
     "tags": ["religion", "law"], "related": ["tattoo"]
+  },
+  {
+    "id": "ass", "word": "ass", "pos": "noun", "gloss": "a donkey; a stupid person", "origin": "sga", "first": 950,
+    "path": [
+      {"lang": "la", "form": "asinus", "meaning": "donkey; dolt", "year": -200},
+      {"lang": "sga", "form": "asan", "year": 700},
+      {"lang": "ang", "form": "assa", "year": 950},
+      {"lang": "enm", "form": "asse", "year": 1200},
+      {"lang": "en", "form": "ass", "year": 1500}
+    ],
+    "story": "Romans already called a slow-witted man an asinus, and the insult travelled with the animal, apparently reaching English through Celtic speakers. In Oliver Twist, Mr Bumble, told that the law holds him responsible for his wife, declares that “the law is a ass”. A painter’s easel is another beast of burden: Dutch ezel, “donkey”, from the same Latin word.",
+    "usage": [[950, 35], [1300, 60], [1600, 100], [1800, 75], [1900, 55], [2020, 40]],
+    "tags": ["animals", "insults"]
+  },
+  {
+    "id": "miniature", "word": "miniature", "pos": "noun", "gloss": "a very small copy or portrait", "origin": "it", "first": 1586,
+    "path": [
+      {"lang": "la", "form": "minium", "meaning": "red lead", "year": -100},
+      {"lang": "la", "form": "miniō", "meaning": "to colour red", "year": 100},
+      {"lang": "it", "form": "miniare", "meaning": "to illuminate a manuscript", "year": 1300},
+      {"lang": "it", "form": "miniatura", "meaning": "manuscript illumination", "year": 1400},
+      {"lang": "en", "form": "miniature", "year": 1586}
+    ],
+    "story": "It has nothing to do with being small: the root is minium, a fiery red paint said to be named after a river in Spain. Scribes used it to “miniate” the capitals in their manuscripts, and the little pictures there were miniatures. When painters such as Nicholas Hilliard made thumb-sized portraits for Elizabeth I’s courtiers, ears confused it with minor and minimum, and red turned into tiny.",
+    "usage": [[1586, 10], [1700, 30], [1800, 55], [1900, 70], [1970, 100], [2020, 80]],
+    "tags": ["art", "colors", "meaning-shift"], "related": ["manuscript", "illuminate", "minimum", "minor"]
+  },
+  {
+    "id": "cargo", "word": "cargo", "pos": "noun", "gloss": "goods carried by a ship, plane or truck", "origin": "es", "first": 1657, "root": "kers-run",
+    "path": [
+      {"lang": "ine-pro", "form": "*ḱers-", "meaning": "to run", "year": -4000},
+      {"lang": "cel-gau", "form": "*karros", "meaning": "wagon", "year": -100},
+      {"lang": "la", "form": "carrus", "meaning": "cart", "year": -50},
+      {"lang": "la-lat", "form": "carricāre", "meaning": "to load a cart", "year": 500},
+      {"lang": "es", "form": "cargar", "meaning": "to load", "year": 1200},
+      {"lang": "es", "form": "cargo", "meaning": "a load", "year": 1400},
+      {"lang": "en", "form": "cargo", "year": 1657}
+    ],
+    "story": "Under the ship’s hold rumbles a Gaulish cart. Romans borrowed the wagon, made a verb for piling it up, and Spanish sailors carried that load to sea; its twin charge came to English through French. In 1974 the physicist Feynman warned Caltech graduates against “cargo cult science”, recalling islanders who built mock runways hoping the wartime planes would come back.",
+    "usage": [[1657, 15], [1750, 50], [1850, 90], [1900, 75], [1970, 80], [2020, 100]],
+    "tags": ["trade", "sea", "travel"], "related": ["charge"]
+  },
+  {
+    "id": "casino", "word": "casino", "pos": "noun", "gloss": "a building where people gamble", "origin": "it", "first": 1744,
+    "path": [
+      {"lang": "la", "form": "casa", "meaning": "a hut, a cottage", "year": -100},
+      {"lang": "it", "form": "casa", "meaning": "house", "year": 1000},
+      {"lang": "it", "form": "casino", "meaning": "a little house", "year": 1600},
+      {"lang": "en", "form": "casino", "year": 1744}
+    ],
+    "story": "A casino is only a little house, from the Latin word for a humble hut. Italians used it for a summer lodge or clubroom, and eighteenth-century Venice was dotted with private casini for cards and secret suppers, where Casanova felt thoroughly at home. Gambling then moved into palaces such as Monte Carlo’s, while the plain hut lives on in French chez, at the house of.",
+    "usage": [[1744, 5], [1800, 15], [1880, 45], [1930, 55], [1975, 75], [2020, 100]],
+    "tags": ["games", "money", "places"]
+  },
+  {
+    "id": "zebra", "word": "zebra", "pos": "noun", "gloss": "an African wild animal of the horse family with black and white stripes", "origin": "it", "first": 1600, "root": "ekwo-horse",
+    "path": [
+      {"lang": "ine-pro", "form": "*h₁éḱwos", "meaning": "horse", "year": -4000},
+      {"lang": "la", "form": "equiferus", "meaning": "wild horse", "year": 70},
+      {"lang": "la-vul", "form": "*eciferus", "year": 500},
+      {"lang": "pt", "form": "zebro", "meaning": "a wild ass of Iberia", "year": 1200},
+      {"lang": "pt", "form": "zebra", "meaning": "the striped African animal", "year": 1500},
+      {"lang": "it", "form": "zebra", "year": 1580},
+      {"lang": "en", "form": "zebra", "year": 1600}
+    ],
+    "story": "Pliny's Romans called a wild horse equiferus, equus plus ferus, “fierce”. In medieval Iberia the name, worn down to zebro, belonged to a wild ass that roamed the hills until it died out. When Portuguese sailors met striped creatures in southern Africa, they handed them the old name. Doctors still tell students that hoofbeats mean horses, not zebras, though the two words are family.",
+    "usage": [[1600, 15], [1700, 25], [1850, 60], [1900, 70], [1970, 90], [2020, 100]],
+    "tags": ["animals", "travel", "meaning-shift"], "related": ["horse", "crossing"]
+  },
+  {
+    "id": "firm", "word": "firm", "pos": "noun", "gloss": "a business company or partnership", "origin": "it", "first": 1574, "root": "dher-hold",
+    "path": [
+      {"lang": "ine-pro", "form": "*dʰer-", "meaning": "to hold", "year": -4000},
+      {"lang": "la", "form": "firmus", "meaning": "firm, stable", "year": -200},
+      {"lang": "la", "form": "firmāre", "meaning": "to make firm, to confirm", "year": -50},
+      {"lang": "it", "form": "firma", "meaning": "signature", "year": 1500},
+      {"lang": "en", "form": "firm", "meaning": "signature", "year": 1574},
+      {"lang": "en", "form": "firm", "meaning": "the name a business signs; the business itself", "year": 1744}
+    ],
+    "story": "A law firm is, at root, a signature. Italians called the stroke of the pen that made a contract hold a firma, from firmāre, to make firm. Merchants in partnership signed under a shared name, a style like “Smith & Sons”, and by the 1700s that name stood for the whole house, as German Firma does too. Every signature still confirms something.",
+    "usage": [[1574, 5], [1700, 5], [1800, 45], [1900, 75], [1970, 90], [2020, 100]],
+    "tags": ["trade", "money", "meaning-shift"], "related": ["confirm", "signature", "business"]
+  },
+  {
+    "id": "fuse", "word": "fuse", "pos": "noun", "gloss": "a cord that sets off an explosive; a safety wire that melts to break a circuit", "origin": "it", "first": 1644,
+    "path": [
+      {"lang": "la", "form": "fūsus", "meaning": "spindle", "year": -200},
+      {"lang": "it", "form": "fuso", "meaning": "spindle; spindle-shaped tube", "year": 1500},
+      {"lang": "en", "form": "fuse", "meaning": "a tube of powder for firing a shell", "year": 1644}
+    ],
+    "story": "A fuse was a spindle, the slim tapered stick on which women wound their thread. Gunners borrowed the name for a spindle-shaped tube of powder that burned slowly down into a shell. Electricians later gave it to the thin wire that melts before your house can burn, helped along by the other fuse, “to melt”. The spindle shape survives in an aeroplane's fuselage.",
+    "usage": [[1644, 10], [1750, 30], [1880, 55], [1920, 100], [1960, 85], [2020, 55]],
+    "tags": ["war", "technology", "meaning-shift"], "related": ["melt"]
+  },
+  {
+    "id": "motto", "word": "motto", "pos": "noun", "gloss": "a short phrase expressing an aim or guiding belief", "origin": "it", "first": 1589, "root": "mew-mum",
+    "path": [
+      {"lang": "ine-pro", "form": "*mewH-", "meaning": "to close the lips, to mutter", "year": -4000},
+      {"lang": "la", "form": "muttīre", "meaning": "to mutter", "year": -100},
+      {"lang": "la-lat", "form": "muttum", "meaning": "a grunt, a sound", "year": 400},
+      {"lang": "it", "form": "motto", "meaning": "a word, a saying", "year": 1300},
+      {"lang": "en", "form": "motto", "year": 1589}
+    ],
+    "story": "A motto began as a mumble: Latin muttum was the little “mu” you can make with your lips shut. Italians promoted it to a word worth saying, and nobles painted theirs beneath the pictures on their shields. In Shakespeare’s Pericles the shipwrecked hero rides up in rusty armour bearing a withered branch and the motto “In this hope I live”. French trimmed the same grunt to mot, as in bon mot.",
+    "usage": [[1589, 20], [1650, 45], [1750, 60], [1850, 100], [1950, 85], [2020, 80]],
+    "tags": ["words"], "related": ["word"]
+  },
+  {
+    "id": "pasta", "word": "pasta", "pos": "noun", "gloss": "food made from flour dough in shapes such as spaghetti, boiled before eating", "origin": "it", "first": 1874,
+    "path": [
+      {"lang": "grc", "form": "πάσσω", "meaning": "to sprinkle", "year": -700},
+      {"lang": "grc", "form": "παστά", "meaning": "salted barley porridge", "year": -400},
+      {"lang": "la-lat", "form": "pasta", "meaning": "dough, paste", "year": 400},
+      {"lang": "it", "form": "pasta", "year": 1300},
+      {"lang": "en", "form": "pasta", "year": 1874}
+    ],
+    "story": "Pasta starts with a sprinkle: Greek pastá was a barley mess strewn with salt, and Late Latin used the word for dough. Britain knew it so little that on April Fools’ Day 1957 the BBC’s Panorama showed a Swiss family picking spaghetti from trees, and viewers rang to ask how to grow their own. Paste, pastry and pâté come out of the same kneading bowl.",
+    "usage": [[1874, 3], [1920, 8], [1950, 20], [1980, 60], [2000, 95], [2020, 100]],
+    "tags": ["food"], "related": ["paste", "pastry"]
+  },
+  {
+    "id": "penguin", "word": "penguin", "pos": "noun", "gloss": "a black-and-white seabird of the southern hemisphere that swims but cannot fly", "origin": "cy", "first": 1577,
+    "path": [
+      {"lang": "cel-pro", "form": "*kʷennom", "meaning": "head", "year": -800},
+      {"lang": "cy", "form": "pen gwyn", "meaning": "white head", "year": 1500},
+      {"lang": "en", "form": "penguin", "meaning": "the great auk", "year": 1577}
+    ],
+    "story": "The first penguin was a northern bird, the great auk, and one tale says Welsh sailors named it pen gwyn, “white head”, though only a patch on its face was white. Others prefer Latin pinguis, “fat”. Voyagers who met plump, flightless swimmers in the far south simply reused the name. The original owner was hunted to nothing, its last known pair killed on an Icelandic islet in 1844.",
+    "usage": [[1577, 8], [1700, 15], [1800, 25], [1900, 50], [1970, 70], [2020, 100]],
+    "tags": ["animals", "sea"], "related": ["bird", "paperback"]
+  },
+  {
+    "id": "comply", "word": "comply", "pos": "verb", "gloss": "to do what a rule or request requires", "origin": "it", "first": 1600, "root": "pleh-fill",
+    "path": [
+      {"lang": "ine-pro", "form": "*pleh₁-", "meaning": "to fill", "year": -4000},
+      {"lang": "la", "form": "complēre", "meaning": "to fill up, to fulfil", "year": -100},
+      {"lang": "it", "form": "complire", "meaning": "to fulfil the courtesies", "year": 1500},
+      {"lang": "en", "form": "comply", "meaning": "to observe the formalities", "year": 1600}
+    ],
+    "story": "To comply was to fill up the measure of good manners, with every bow and kind word in place. Hamlet uses it so when he offers his hand to Rosencrantz and Guildenstern: “let me comply with you in this garb”, that is, let me go through the motions of welcome. English ears then heard ply, to bend, inside it, and comply bent towards obeying. Complete is its full-bodied sister.",
+    "usage": [[1600, 25], [1700, 70], [1800, 60], [1900, 50], [1970, 70], [2020, 100]],
+    "tags": ["law", "shakespeare"], "related": ["compliance", "complete", "accomplish"]
+  },
+  {
+    "id": "portfolio", "word": "portfolio", "pos": "noun", "gloss": "a case for carrying papers or artwork; a collection of work, duties or investments", "origin": "it", "first": 1722, "root": "bhleh-bloom",
+    "path": [
+      {"lang": "ine-pro", "form": "*bʰleh₃-", "meaning": "to bloom", "year": -4000},
+      {"lang": "la", "form": "folium", "meaning": "a leaf", "year": -100},
+      {"lang": "it", "form": "foglio", "meaning": "a sheet of paper", "year": 1300},
+      {"lang": "it", "form": "portafoglio", "meaning": "a case for carrying papers", "year": 1550},
+      {"lang": "en", "form": "portfolio", "year": 1722}
+    ],
+    "story": "Italian portafoglio is a “carry-leaf”: a flat case for loose sheets of paper. Government ministers hauled their documents in one, so the case came to stand for the job itself, and a “minister without portfolio” sits in cabinet with no department. Artists filled theirs with drawings and investors with shares, while the French twin, portefeuille, slipped into pockets as a wallet.",
+    "usage": [[1722, 8], [1800, 20], [1850, 30], [1950, 45], [2000, 100], [2020, 95]],
+    "tags": ["money", "art", "meaning-shift"], "related": ["wallet"]
+  },
+  {
+    "id": "scope", "word": "scope", "pos": "noun", "gloss": "the range of things that something covers or allows", "origin": "it", "first": 1534, "root": "spek-observe",
+    "path": [
+      {"lang": "ine-pro", "form": "*speḱ-", "meaning": "to look, to observe", "year": -4000},
+      {"lang": "grc", "form": "σκοπός", "meaning": "a watcher; a mark to aim at", "year": -700},
+      {"lang": "la-lat", "form": "scopus", "meaning": "a target", "year": 200},
+      {"lang": "it", "form": "scopo", "meaning": "aim, purpose", "year": 1300},
+      {"lang": "en", "form": "scope", "year": 1534}
+    ],
+    "story": "Scope was once the thing you fixed your eyes on: a Greek skopós was both the lookout and the target an archer squinted at. From one point of aim it widened into all the room you have to shoot in. Shakespeare’s Sonnet 29 has a gloomy speaker envying “this man’s art and that man’s scope”. The watching survives in telescope, and even in bishop, an overseer.",
+    "usage": [[1534, 20], [1600, 55], [1750, 60], [1850, 70], [1950, 75], [2020, 100]],
+    "tags": ["meaning-shift"], "related": ["skeptic", "spectrum"]
+  },
+  {
+    "id": "solo", "word": "solo", "pos": "noun", "gloss": "a performance or action by one person alone", "origin": "it", "first": 1695, "root": "swe-self",
+    "path": [
+      {"lang": "ine-pro", "form": "*swé", "meaning": "oneself", "year": -4000},
+      {"lang": "la", "form": "sōlus", "meaning": "alone", "year": -200},
+      {"lang": "it", "form": "solo", "meaning": "alone", "year": 1300},
+      {"lang": "en", "form": "solo", "meaning": "a piece for one performer", "year": 1695}
+    ],
+    "story": "Solo is Italian for alone, and arrived with Italian music as a passage for one voice or instrument while everyone else kept quiet. Aviators took it into the sky: in 1927 Charles Lindbergh flew from New York to Paris by himself, fighting sleep for more than thirty-three hours. A galaxy far away later gave the surname Solo to a smuggler who claimed to need no one.",
+    "usage": [[1695, 8], [1800, 35], [1900, 55], [1930, 75], [1980, 90], [2020, 100]],
+    "tags": ["music", "art"]
+  },
+  {
+    "id": "spaghetti", "word": "spaghetti", "pos": "noun", "gloss": "long, thin strands of pasta", "origin": "it", "first": 1849,
+    "path": [
+      {"lang": "grc", "form": "σφάκος", "meaning": "a kind of sage", "year": -300},
+      {"lang": "la", "form": "spacus", "meaning": "twine", "year": 300},
+      {"lang": "it", "form": "spago", "meaning": "string", "year": 1300},
+      {"lang": "it", "form": "spaghetti", "meaning": "little strings", "year": 1800},
+      {"lang": "en", "form": "spaghetti", "year": 1849}
+    ],
+    "story": "Spaghetti are “little strings”, from Italian spago, twine. In Victorian Britain they were still exotic, and as late as April Fools’ Day 1957 the BBC showed a Swiss family gently picking them from trees. Viewers rang to ask how to grow one and were reportedly told to plant a strand in a tin of tomato sauce and hope. Cowboys filmed by Italians became spaghetti westerns.",
+    "usage": [[1849, 3], [1900, 12], [1930, 35], [1960, 75], [1990, 100], [2020, 95]],
+    "tags": ["food"], "related": ["string", "cord"]
+  },
+  {
+    "id": "studio", "word": "studio", "pos": "noun", "gloss": "a room where an artist works, or where films, music or broadcasts are made", "origin": "it", "first": 1819, "root": "steu-push",
+    "path": [
+      {"lang": "ine-pro", "form": "*(s)tew-", "meaning": "to push, to hit", "year": -4000},
+      {"lang": "la", "form": "studium", "meaning": "eagerness, zeal", "year": -100},
+      {"lang": "it", "form": "studio", "meaning": "study; a room for study", "year": 1300},
+      {"lang": "en", "form": "studio", "year": 1819}
+    ],
+    "story": "Latin studium was not homework but eagerness, the push that makes someone throw themselves at a thing. Italians gave the name to the room where that happened; a Renaissance duke at Urbino lined his little studiolo with wooden illusions of books and lutes. English borrowed it for painters' workrooms, and later microphones and cameras moved in. A studio is study and étude in smarter clothes.",
+    "usage": [[1819, 5], [1880, 20], [1930, 70], [1960, 75], [1990, 90], [2020, 100]],
+    "tags": ["art", "places"], "related": ["study"]
+  },
+  {
+    "id": "tempo", "word": "tempo", "pos": "noun", "gloss": "the speed of a piece of music, or the pace of any activity", "origin": "it", "first": 1724,
+    "path": [
+      {"lang": "la", "form": "tempus", "meaning": "time, a stretch of time", "year": -200},
+      {"lang": "it", "form": "tempo", "meaning": "time; musical pace", "year": 1300},
+      {"lang": "en", "form": "tempo", "year": 1724}
+    ],
+    "story": "“O tempora, o mores!” cried Cicero — what times, what manners! His tempus became Italian tempo, plain “time”, and because Italian composers set Europe's musical vocabulary, their word for time came to mean how fast to play it. Chess players now gain a tempo and offices keep one up. Its twin tense, the grammatical kind, reached English through French.",
+    "usage": [[1724, 10], [1800, 25], [1880, 45], [1930, 80], [1970, 90], [2020, 100]],
+    "tags": ["music", "time"], "related": ["temporary", "tense"]
+  },
+  {
+    "id": "tuna", "word": "tuna", "pos": "noun", "gloss": "a large ocean fish, widely eaten", "origin": "es", "first": 1881,
+    "path": [
+      {"lang": "grc", "form": "θύννος (thúnnos)", "meaning": "tunny", "year": -500},
+      {"lang": "la", "form": "thunnus", "year": -50},
+      {"lang": "ar", "form": "التُّنّ (at-tunn)", "meaning": "the tunny", "year": 900},
+      {"lang": "es", "form": "atún", "year": 1300},
+      {"lang": "es", "form": "tuna", "meaning": "American Spanish form of atún", "year": 1850},
+      {"lang": "en", "form": "tuna", "year": 1881}
+    ],
+    "story": "Greek fishing villages posted a lookout, the thynnoskópos, high above the sea to shout when the dark shoals of thúnnos arrived. The Romans took the word, Arabs gave it to Spain as at-tunn, and Spanish speakers in California handed it on. Around 1903, the story goes, a cannery short of sardines packed tuna instead, and the lunchbox sandwich was on its way.",
+    "usage": [[1881, 3], [1910, 15], [1940, 40], [1970, 70], [1995, 90], [2020, 100]],
+    "tags": ["food", "animals", "sea"]
+  },
+  {
+    "id": "villa", "word": "villa", "pos": "noun", "gloss": "a large, comfortable house, especially one in the country or used for holidays", "origin": "it", "first": 1615, "root": "weik-settlement",
+    "path": [
+      {"lang": "ine-pro", "form": "*weyḱ-", "meaning": "clan, settlement", "year": -4000},
+      {"lang": "la", "form": "vīlla", "meaning": "a country estate, a farm", "year": -200},
+      {"lang": "it", "form": "villa", "meaning": "a country house", "year": 1300},
+      {"lang": "en", "form": "villa", "year": 1615}
+    ],
+    "story": "A Roman vīlla was a working farm with barns and oil presses, though the rich added mosaics and sea views, as at the Villa of the Mysteries outside Pompeii. Young Englishmen on the Grand Tour fell for Italy's version and built copies at home. The farmhands had a less glamorous fate: from medieval villanus, “man of the estate”, English got villain.",
+    "usage": [[1615, 10], [1750, 55], [1850, 90], [1900, 80], [1960, 65], [2020, 100]],
+    "tags": ["home", "places"], "related": ["ecosystem"]
+  },
+  {
+    "id": "ballot", "word": "ballot", "pos": "noun", "gloss": "a secret vote, or the paper used to cast it", "origin": "it", "first": 1549, "root": "bhel-swell",
+    "path": [
+      {"lang": "ine-pro", "form": "*bʰel-", "meaning": "to blow, to swell", "year": -4000},
+      {"lang": "gem-pro", "form": "*balluz", "meaning": "a round thing, a ball", "year": -500},
+      {"lang": "it", "form": "balla", "meaning": "ball; bundle", "year": 1200},
+      {"lang": "it", "form": "ballotta", "meaning": "a little ball used for voting", "year": 1400},
+      {"lang": "en", "form": "ballot", "year": 1549}
+    ],
+    "story": "A ballotta was a little ball. In Venice, electors voted by dropping balls into urns, and the elaborate choosing of a Doge even called on a boy, the ballotino, to draw them out. Englishmen carried the word home in the 1540s. Paper soon replaced the balls, but someone who is blackballed by a club still feels the old system: a black ball in the box, and you are out.",
+    "usage": [[1549, 8], [1650, 30], [1780, 45], [1870, 100], [1950, 85], [2020, 75]],
+    "tags": ["power", "law"], "related": ["ball", "black", "vote"]
+  },
+  {
+    "id": "banana", "word": "banana", "pos": "noun", "gloss": "a long curved tropical fruit with a yellow skin", "origin": "pt", "first": 1597,
+    "path": [
+      {"lang": "wo", "form": "banaana", "meaning": "banana", "year": 1450},
+      {"lang": "pt", "form": "banana", "year": 1560},
+      {"lang": "en", "form": "banana", "year": 1597}
+    ],
+    "story": "Portuguese sailors seem to have picked up banana on the coast of West Africa, perhaps from Wolof banaana. Some hear further back the Arabic banān, “fingertip”, and bananas do still grow in “hands” made of “fingers”. In 1904 the writer O. Henry, who had hidden from the law in Honduras, invented the “banana republic” for a little country run to suit the fruit exporters.",
+    "usage": [[1597, 5], [1700, 10], [1850, 20], [1900, 60], [1960, 75], [2020, 100]],
+    "tags": ["food", "travel"]
+  },
+  {
+    "id": "cafeteria", "word": "cafeteria", "pos": "noun", "gloss": "a restaurant where you collect your food at a counter and carry it to a table", "origin": "es", "first": 1839,
+    "path": [
+      {"lang": "ar", "form": "قهوة (qahwa)", "meaning": "coffee", "year": 1450},
+      {"lang": "ota", "form": "قهوه (kahve)", "year": 1550},
+      {"lang": "it", "form": "caffè", "year": 1615},
+      {"lang": "fr", "form": "café", "year": 1650},
+      {"lang": "fr", "form": "cafetière", "meaning": "coffee pot", "year": 1690},
+      {"lang": "es", "form": "cafetera", "meaning": "coffee pot", "year": 1780},
+      {"lang": "es", "form": "cafetería", "meaning": "coffeehouse", "year": 1830},
+      {"lang": "en", "form": "cafeteria", "year": 1839}
+    ],
+    "story": "A Mexican cafetería was a coffee house, named from the pot, cafetera, that did the work. In 1890s Chicago the word was taken up for a new idea: grab a tray, help yourself, skip the waiter. The self-service canteen swept America, and its tail broke off to breed washeterias and bookaterias. At the bottom of the pot, as ever, is Arabic qahwa, coffee.",
+    "usage": [[1839, 5], [1895, 20], [1920, 75], [1950, 100], [1980, 90], [2020, 85]],
+    "tags": ["food", "places"], "related": ["coffee"]
+  },
+  {
+    "id": "china", "word": "china", "pos": "noun", "gloss": "fine white ceramic ware; porcelain", "origin": "fa", "first": 1580,
+    "path": [
+      {"lang": "zh", "form": "秦", "meaning": "Qin, the westernmost of the ancient Chinese states", "year": -220},
+      {"lang": "sa", "form": "चीन (cīna)", "meaning": "China", "year": -100},
+      {"lang": "fa", "form": "چینی (čīnī)", "meaning": "Chinese; porcelain", "year": 1000},
+      {"lang": "en", "form": "chinaware", "meaning": "porcelain goods from China", "year": 1580},
+      {"lang": "en", "form": "china", "year": 1650}
+    ],
+    "story": "Persians called the gleaming white pots from the East čīnī, simply “the Chinese stuff”, and English traders picked up the name with the cargo, long saying it something like “chaynee”. Soon no smart London house was complete without it: Pope's heroine in The Rape of the Lock dreads that “some frail China jar” might crack. The country's name itself probably goes back to the Qin dynasty.",
+    "usage": [[1580, 5], [1650, 25], [1750, 85], [1850, 100], [1950, 80], [2020, 55]],
+    "tags": ["home", "trade", "places"], "related": ["porcelain", "tea"]
+  },
+  {
+    "id": "cigar", "word": "cigar", "pos": "noun", "gloss": "a roll of dried tobacco leaves for smoking", "origin": "es", "first": 1735,
+    "path": [
+      {"lang": "la", "form": "cicāda", "meaning": "cicada", "year": -100},
+      {"lang": "la-vul", "form": "*cicār(r)a", "year": 500},
+      {"lang": "es", "form": "cigarra", "meaning": "cicada", "year": 1300},
+      {"lang": "es", "form": "cigarro", "meaning": "a roll of tobacco", "year": 1600},
+      {"lang": "en", "form": "cigar", "year": 1735}
+    ],
+    "story": "Legend has it that a plump brown roll of leaf looked to Spaniards like the body of a cigarra, a cicada, though others trace it to a Mayan word for smoking. In 1735 the English sailor John Cockburn described friars in Central America handing him and his ragged companions “seegars” to smoke. Its little French-named daughter, the cigarette, would later far outsell it.",
+    "usage": [[1735, 8], [1800, 35], [1880, 90], [1920, 100], [1970, 60], [2020, 45]],
+    "tags": ["trade", "animals"]
+  },
+  {
+    "id": "cocoa", "word": "cocoa", "pos": "noun", "gloss": "a brown powder made from cacao beans, or a hot drink made with it", "origin": "es", "first": 1707,
+    "path": [
+      {"lang": "nci", "form": "cacahuatl", "meaning": "cacao bean", "year": 1400},
+      {"lang": "es", "form": "cacao", "year": 1520},
+      {"lang": "en", "form": "cacao", "year": 1555},
+      {"lang": "en", "form": "cocoa", "year": 1707}
+    ],
+    "story": "In the Aztec markets cacahuatl beans were so precious that they passed as small change, and the frothy bitter drink was for nobles and warriors. Spaniards shortened the name to cacao, and English then muddled it with coco, the palm nut. Samuel Johnson's 1755 Dictionary lumped the two together, and the slip has been stirred into every mug of bedtime cocoa since.",
+    "usage": [[1707, 10], [1780, 35], [1850, 70], [1900, 100], [1960, 80], [2020, 70]],
+    "tags": ["food", "trade", "money"], "related": ["coconut"]
+  },
+  {
+    "id": "guava", "word": "guava", "pos": "noun", "gloss": "a tropical fruit with fragrant flesh full of small hard seeds", "origin": "es", "first": 1555,
+    "path": [
+      {"lang": "tnq", "form": "*wayaba", "meaning": "the guava tree or its fruit", "year": 1492},
+      {"lang": "es", "form": "guayaba", "year": 1526},
+      {"lang": "en", "form": "guava", "year": 1555}
+    ],
+    "story": "When Columbus's ships reached the Caribbean, the Taíno were already enjoying a fragrant, seedy fruit they called something like wayaba. Spaniards wrote it guayaba, and by 1555 Richard Eden's book on the New World had carried it into English. The fruit later travelled right round the tropics. Its Taíno shipmates are familiar too: hurricane, canoe, hammock and barbecue.",
+    "usage": [[1555, 5], [1700, 20], [1850, 30], [1950, 45], [1990, 75], [2020, 100]],
+    "tags": ["food", "nature", "travel"], "related": ["hurricane", "canoe", "hammock", "barbecue"]
+  },
+  {
+    "id": "gull", "word": "gull", "pos": "noun", "gloss": "a long-winged white and grey seabird", "origin": "cy", "first": 1430,
+    "path": [
+      {"lang": "cel-pro", "form": "*weilannā", "meaning": "seagull", "year": -500},
+      {"lang": "cy", "form": "gwylan", "meaning": "gull", "year": 900},
+      {"lang": "enm", "form": "gulle", "year": 1430},
+      {"lang": "en", "form": "gull", "year": 1550}
+    ],
+    "story": "Anglo-Saxons had their own name, mæw: the lonely sailor of The Seafarer hears the mew singing where mead-hall laughter should be. Late in the Middle Ages a Celtic neighbour's word swooped in, akin to Welsh gwylan and Breton gouelan, which sounds much like the Breton for “to weep”. Gull snatched the perch from mew, just as it now snatches chips on the seafront.",
+    "usage": [[1430, 10], [1550, 35], [1700, 55], [1850, 80], [1950, 100], [2020, 85]],
+    "tags": ["animals", "sea"]
+  },
+  {
+    "id": "koala", "word": "koala", "pos": "noun", "gloss": "a small grey Australian marsupial that lives in eucalyptus trees", "origin": "aus", "first": 1798,
+    "path": [
+      {"lang": "aus", "form": "gula", "meaning": "koala (in Dharug)", "year": 1788},
+      {"lang": "en", "form": "koala", "year": 1808}
+    ],
+    "story": "In Dharug, spoken around what is now Sydney, the animal was gula or gulawany. In 1798 a colonist noted a tree-dweller the locals called “cullawine”, and settlers tried coola and koolah before koala stuck, some say through a slip of the pen. Popular legend insists the name means “no drink”, since the creature gets most of its water from gum leaves and dozes up to twenty hours a day. And it is no bear.",
+    "usage": [[1798, 5], [1850, 10], [1920, 40], [1960, 50], [1990, 80], [2020, 100]],
+    "tags": ["animals"]
+  },
+  {
+    "id": "lottery", "word": "lottery", "pos": "noun", "gloss": "a game of chance in which numbered tickets are drawn for prizes", "origin": "it", "first": 1567,
+    "path": [
+      {"lang": "gem-pro", "form": "*hlutą", "meaning": "an object used to cast lots", "year": -500},
+      {"lang": "frk", "form": "*hlot", "meaning": "lot, share", "year": 500},
+      {"lang": "fro", "form": "lot", "meaning": "share by lot", "year": 1200},
+      {"lang": "it", "form": "lotto", "year": 1500},
+      {"lang": "it", "form": "lotteria", "year": 1530},
+      {"lang": "en", "form": "lottery", "year": 1567}
+    ],
+    "story": "A lot was a pebble or chip of wood shaken in a helmet or a cap to decide who got what. The Franks carried it into France, Italians made it lotto and then lotteria, and the word came round to a Germanic tongue again. Elizabeth I held England’s first state lottery, drawn in 1569 by the west door of St Paul’s, offering cash, silver plate and tapestries to raise money for harbours.",
+    "usage": [[1567, 20], [1700, 55], [1800, 70], [1900, 40], [1980, 70], [2020, 100]],
+    "tags": ["money", "games"], "related": ["lot"]
+  },
+  {
+    "id": "pal", "word": "pal", "pos": "noun", "gloss": "a friend", "origin": "rom", "first": 1681, "root": "bhrater-brother",
+    "path": [
+      {"lang": "ine-pro", "form": "*bʰréh₂tēr", "meaning": "brother", "year": -4000},
+      {"lang": "sa", "form": "भ्रातृ (bhrā́tṛ)", "meaning": "brother", "year": -1000},
+      {"lang": "rom", "form": "phral", "meaning": "brother", "year": 1500},
+      {"lang": "en", "form": "pal", "meaning": "mate, accomplice", "year": 1681}
+    ],
+    "story": "Something like a thousand years ago the ancestors of the Roma set out from India, carrying their word for brother, Sanskrit bhrā́tṛ, a true cousin of English brother. On the long road it became Romani phral; English Romanies said pal, and by the late 1600s their settled neighbours had picked it up. The same ancient word went through Latin too, so a pal, a friar and a fraternity are all brothers.",
+    "usage": [[1681, 5], [1800, 20], [1880, 50], [1940, 100], [1980, 70], [2020, 60]],
+    "tags": ["people", "slang", "family"], "related": ["brother", "friar"]
+  },
+  {
+    "id": "papaya", "word": "papaya", "pos": "noun", "gloss": "a large tropical fruit with orange flesh and black seeds", "origin": "es", "first": 1598,
+    "path": [
+      {"lang": "arw", "form": "papáia", "meaning": "papaya", "year": 1400},
+      {"lang": "es", "form": "papaya", "year": 1535},
+      {"lang": "en", "form": "papaya", "year": 1598}
+    ],
+    "story": "Spaniards met the fruit around the Caribbean and took its name, papáia, from the Lokono, an Arawak people of the northern coast of South America. English had it by 1598, and pawpaw is the same word rubbed into something like baby talk. The name did not travel smoothly everywhere: in Havana papaya picked up a rude second meaning, so polite shoppers ask the stallholder for fruta bomba, “bomb fruit”, instead.",
+    "usage": [[1598, 10], [1700, 20], [1850, 30], [1950, 50], [1990, 75], [2020, 100]],
+    "tags": ["food", "nature"]
+  },
+  {
+    "id": "potato", "word": "potato", "pos": "noun", "gloss": "a round starchy vegetable that grows underground", "origin": "es", "first": 1565,
+    "path": [
+      {"lang": "tnq", "form": "batata", "meaning": "sweet potato", "year": 1492},
+      {"lang": "es", "form": "patata", "meaning": "sweet potato, later potato", "year": 1550},
+      {"lang": "en", "form": "potato", "year": 1565}
+    ],
+    "story": "Columbus’s men met batata, the sweet potato, in the Caribbean, and Spain carried both plant and name home. The white potato from the Andes arrived later and borrowed the label. Elizabethans thought the sweet one a food of love: Falstaff, wearing antlers for a tryst, cries “Let the sky rain potatoes!” In 1597 the herbalist John Gerard had his portrait printed holding a potato flower. The couch potato and jacket potato carry on.",
+    "usage": [[1565, 5], [1650, 20], [1750, 50], [1850, 85], [1950, 100], [2020, 90]],
+    "tags": ["food", "shakespeare"], "related": ["couch", "jacket"]
+  },
+  {
+    "id": "rocket", "word": "rocket", "pos": "noun", "gloss": "a vehicle or missile driven by burning fuel that shoots out behind it", "origin": "it", "first": 1611,
+    "path": [
+      {"lang": "gem-pro", "form": "*rukkô", "meaning": "a distaff for spinning", "year": -500},
+      {"lang": "lng", "form": "rocko", "meaning": "a spinning tool", "year": 600},
+      {"lang": "it", "form": "rocca", "meaning": "distaff", "year": 1000},
+      {"lang": "it", "form": "rocchetto", "meaning": "a bobbin", "year": 1300},
+      {"lang": "it", "form": "rocchetta", "meaning": "a firework rocket", "year": 1400},
+      {"lang": "en", "form": "rocket", "year": 1611}
+    ],
+    "story": "The first rocket was a spinning tool. Germanic women held their flax on a distaff, *rukkô; the Lombards carried the word into Italy, where little ones became bobbins, and a slim paper firework looked just like that. In 1926 Robert Goddard launched the first liquid-fuelled rocket from his aunt’s cabbage field in Massachusetts, and it flew for two and a half seconds. The rocket in your salad is a stranger, from Latin eruca.",
+    "usage": [[1611, 10], [1720, 20], [1815, 35], [1900, 35], [1969, 100], [2020, 80]],
+    "tags": ["technology", "science", "space", "war"]
+  },
+  {
+    "id": "scenario", "word": "scenario", "pos": "noun", "gloss": "a description of how things might happen in the future", "origin": "it", "first": 1878, "root": "skeh-dark",
+    "path": [
+      {"lang": "ine-pro", "form": "*(s)ḱeh₃-", "meaning": "shade, shadow", "year": -4000},
+      {"lang": "grc", "form": "σκηνή", "meaning": "tent, booth; stage building", "year": -500},
+      {"lang": "la", "form": "scaena", "meaning": "stage", "year": -200},
+      {"lang": "it", "form": "scena", "meaning": "stage, scene", "year": 1400},
+      {"lang": "it", "form": "scenario", "meaning": "the outline of a play’s scenes", "year": 1600},
+      {"lang": "en", "form": "scenario", "year": 1878}
+    ],
+    "story": "Trace a scenario back and you reach a patch of shade. Greek skēnḗ was a tent or booth, then the hut behind the actors, then the stage. Italian players of the commedia dell’arte pinned a scenario backstage, a bare list of who enters and what goes wrong, and improvised the rest. In the Cold War, Herman Kahn’s strategists wrote scenarios for nuclear war, and now every meeting has a worst-case one. Shade and shadow are cousins.",
+    "usage": [[1878, 10], [1910, 25], [1940, 30], [1970, 65], [1990, 90], [2020, 100]],
+    "tags": ["art"], "related": ["scene", "shade", "shadow"]
+  },
+  {
+    "id": "soda", "word": "soda", "pos": "noun", "gloss": "fizzy water or a sweet fizzy drink; also a compound of sodium", "origin": "it", "first": 1558,
+    "path": [
+      {"lang": "ar", "form": "أَسْوَد (ʾaswad)", "meaning": "black", "year": 600},
+      {"lang": "ar", "form": "سُوَيْدَاء (suwaydāʾ)", "meaning": "a dark salt-marsh plant", "year": 900},
+      {"lang": "it", "form": "soda", "meaning": "the ash of saltwort, used to make glass", "year": 1300},
+      {"lang": "en", "form": "soda", "year": 1558}
+    ],
+    "story": "Your fizzy drink begins with a dark, scrubby plant on a salty shore, named in Arabic from the word for black. People burned it for its ash, soda, which Venetian glassmakers and soap boilers could not do without. In 1767 Joseph Priestley hung water over a brewery vat and made it sparkle, and chemists later used soda to give bubbles. In 1807 Humphry Davy pulled a new metal out of the family and called it sodium.",
+    "usage": [[1558, 8], [1700, 20], [1800, 50], [1890, 90], [1950, 100], [2020, 80]],
+    "tags": ["food", "science", "trade"]
+  },
+  {
+    "id": "tank", "word": "tank", "pos": "noun", "gloss": "a large container for liquid or gas; an armoured fighting vehicle", "origin": "pt", "first": 1616,
+    "path": [
+      {"lang": "gu", "form": "ટાંકી (ṭā̃kī)", "meaning": "cistern", "year": 1500},
+      {"lang": "pt", "form": "tanque", "meaning": "pond, reservoir", "year": 1550},
+      {"lang": "en", "form": "tank", "meaning": "a pool or cistern in India", "year": 1616},
+      {"lang": "en", "form": "tank", "meaning": "an armoured fighting vehicle", "year": 1915}
+    ],
+    "story": "Portuguese and English traders in India admired the great stone-stepped reservoirs and carried the local word home. Three centuries later, in 1915, Britain was secretly building armoured crawlers, and called them “tanks” so that spies would think they held water. The cover name stuck. They clanked into battle on the Somme in 1916, while the same word went on quietly holding goldfish and petrol.",
+    "usage": [[1616, 10], [1800, 25], [1900, 40], [1944, 100], [1980, 80], [2020, 75]],
+    "tags": ["war", "technology"], "related": ["container", "vehicle"]
+  },
+  {
+    "id": "tofu", "word": "tofu", "pos": "noun", "gloss": "a soft white food made from pressed soya bean curd", "origin": "ja", "first": 1880,
+    "path": [
+      {"lang": "zh", "form": "豆腐", "meaning": "bean curd", "year": 950},
+      {"lang": "ja", "form": "豆腐 (tōfu)", "year": 1180},
+      {"lang": "en", "form": "tofu", "year": 1880}
+    ],
+    "story": "Legend gives the invention to Liu An, a Han prince who was trying to brew an elixir of life and curdled soya milk instead. The dish sailed to Japan as tōfu. Benjamin Franklin posted soya beans home from London in 1770, explaining that the Chinese made a sort of cheese from them called “tau-fu”. English finally settled on the Japanese pronunciation, and the health-food shops did the rest.",
+    "usage": [[1880, 3], [1940, 6], [1970, 25], [1985, 60], [2000, 80], [2020, 100]],
+    "tags": ["food"]
+  },
+  {
+    "id": "violin", "word": "violin", "pos": "noun", "gloss": "a small four-stringed instrument played with a bow", "origin": "it", "first": 1579,
+    "path": [
+      {"lang": "la-med", "form": "vitula", "meaning": "a stringed instrument", "year": 1100},
+      {"lang": "pro", "form": "viola", "year": 1150},
+      {"lang": "it", "form": "viola", "year": 1300},
+      {"lang": "it", "form": "violino", "meaning": "little viola", "year": 1500},
+      {"lang": "en", "form": "violin", "year": 1579}
+    ],
+    "story": "A violino is a “little viola”, the small bright newcomer from northern Italy, where the Amati family of Cremona shaped it. In 1579 Spenser was already handing “violins” to the Muses. Some trace the name back to Vitula, a Roman goddess of rejoicing. Its scruffy twin may be the fiddle: same instrument, but you hear it in a barn instead of a concert hall.",
+    "usage": [[1579, 5], [1700, 40], [1800, 70], [1900, 100], [1950, 85], [2020, 70]],
+    "tags": ["music", "art"], "related": ["violinist"]
+  },
+  {
+    "id": "yam", "word": "yam", "pos": "noun", "gloss": "the starchy edible tuber of a tropical climbing plant", "origin": "pt", "first": 1588,
+    "path": [
+      {"lang": "wo", "form": "ñàmbi", "meaning": "cassava", "year": 1450},
+      {"lang": "pt", "form": "inhame", "year": 1500},
+      {"lang": "en", "form": "yam", "year": 1588}
+    ],
+    "story": "Portuguese sailors trading along West Africa picked up a local food word, probably Wolof ñàmbi, and turned it into inhame; a popular tale links it to a Fula verb for “to eat”, as if a sailor pointed at a root and got told it was lunch. In the United States the name later jumped to orange sweet potatoes, which growers in Louisiana promoted as yams, a different plant altogether.",
+    "usage": [[1588, 5], [1700, 30], [1800, 50], [1900, 60], [1960, 100], [2020, 85]],
+    "tags": ["food", "nature"]
   }
 ]

@@ -398,5 +398,2671 @@
   "bheh-speak": {
     "meaning": "說、講",
     "blurb": "拉丁文 fari 生出 fame、fable、fate 和 infant（「還不會說話的」）；希臘語 phōnē 生出 phone、symphony 和 telephone，phēmē 生出 euphemism 和 blasphemy。"
+  },
+  "klehw-hook": {
+    "meaning": "鉤子、木栓",
+    "blurb": "一根閂門的彎木栓，讓拉丁文有了鑰匙和關閉的一整套詞：clef、close、include、conclude。"
+  },
+  "lewg-bend": {
+    "meaning": "彎、轉",
+    "blurb": "一個「彎」字，讓日耳曼語同時有了門上的鎖和捲曲的髮綹。"
+  },
+  "sed-sit": {
+    "meaning": "坐",
+    "blurb": "坐得最穩的字根之一：本土有 sit、seat、saddle，經拉丁文又來了 session、sediment、subsidy。"
+  },
+  "werg-work": {
+    "meaning": "做、工作",
+    "blurb": "英語 work 的字根，又經希臘文 érgon 生出 energy、organ、surgery。"
+  },
+  "twer-stir": {
+    "meaning": "攪動、翻騰",
+    "blurb": "storm 和 stir 背後那股翻攪的力道。"
+  },
+  "okw-see": {
+    "meaning": "看；眼睛",
+    "blurb": "它從英語的 eye 往外看，也從 optic、ocular 這些書面詞裡探頭。"
+  },
+  "su-pig": {
+    "meaning": "豬",
+    "blurb": "swine 和 sow 背後的那頭老豬，牠的鼻子就藏在 socket 裡。"
+  },
+  "skend-climb": {
+    "meaning": "跳、攀爬",
+    "blurb": "給了拉丁文 scandere，也帶來 ascend、descend 和 scale。"
+  },
+  "bhleh-bloom": {
+    "meaning": "開花、茂盛",
+    "blurb": "在英語裡開了兩回：本土長出 bloom、blossom，經拉丁文又送來 flower。"
+  },
+  "sent-feel": {
+    "meaning": "感覺；朝某方向前進",
+    "blurb": "一個「摸索方向」的字根，用腳走或用心感受都算：sense、sentence、consent、resent 都經拉丁文由它長出。"
+  },
+  "reidh-ride": {
+    "meaning": "騎行",
+    "blurb": "ride 背後的字根，經古英語又生出 road 和 raid。"
+  },
+  "bhuh-dwell": {
+    "meaning": "存在、生長、居住",
+    "blurb": "最忙碌的字根之一：be、build、bower、booth，在拉丁文和希臘文裡還生出 future 和 physics。"
+  },
+  "mori-sea": {
+    "meaning": "海、靜水",
+    "blurb": "指大片水域的古老字眼：英語 mere、拉丁文 mare，於是有了 marine、maritime 和 mermaid。"
+  },
+  "plak-flat": {
+    "meaning": "寬而平",
+    "blurb": "由平滑引出安穩、合意：please、pleasure、placid、placebo。"
+  },
+  "hop-work": {
+    "meaning": "勞作；豐富地生產",
+    "blurb": "拉丁文 opus 的字根：opera、operate、cooperate，還有 copious 和 optimum。"
+  },
+  "ghedh-join": {
+    "meaning": "結合、相配",
+    "blurb": "彼此相合的事物：gather、together，很可能還有 good。"
+  },
+  "sker-cut": {
+    "meaning": "切割",
+    "blurb": "俐落的一刀，在英語裡留下 short、shirt、skirt、share 和 shear。"
+  },
+  "legwh-light": {
+    "meaning": "輕",
+    "blurb": "它給了英語 light，又經拉丁文 levis 帶來槓桿 lever、電梯 elevator 和輕浮 levity。"
+  },
+  "ters-dry": {
+    "meaning": "乾",
+    "blurb": "口渴 thirst、拉丁文的旱地 terra、烤麵包 toast 和炎熱的 torrid 都從這裡來。"
+  },
+  "meyn-intend": {
+    "meaning": "心裡想著",
+    "blurb": "心裡的事，可以是「意思」，也可以化作一聲呻吟。"
+  },
+  "leit-go": {
+    "meaning": "出發、前去",
+    "blurb": "從「出走」生出日耳曼語的「讓人走」，也就是 lead。"
+  },
+  "skel-split": {
+    "meaning": "劈開",
+    "blurb": "劈開的動作帶來貝殼和鱗片，也帶來分辨事物的本領 skill。"
+  },
+  "hrewp-break": {
+    "meaning": "打破、扯裂",
+    "blurb": "日耳曼語拿它撕扯與搶奪，拉丁語拿它造出破裂、爆發與打斷。"
+  },
+  "h1reh-row": {
+    "meaning": "划槳",
+    "blurb": "划船的字根，活在 row 和 rudder 裡。"
+  },
+  "hreyg-reach": {
+    "meaning": "向外伸展",
+    "blurb": "reach 和德語 reichen 背後那隻伸長的手臂。"
+  },
+  "bhewgh-bend": {
+    "meaning": "彎曲",
+    "blurb": "弓、手肘 elbow 和彩虹裡的那一道彎。"
+  },
+  "bhardh-beard": {
+    "meaning": "鬍鬚",
+    "blurb": "beard、拉丁文 barba 和替人修鬍子的 barber 都靠它。"
+  },
+  "bhed-good": {
+    "meaning": "好",
+    "blurb": "原級早已失傳，better、best 和 to boot 還帶著它。"
+  },
+  "bheg-arch": {
+    "meaning": "彎、拱",
+    "blurb": "或許就是背脊的弧線，也通向歇腳的長凳和河岸般的 bank。"
+  },
+  "bheh-warm": {
+    "meaning": "使溫暖",
+    "blurb": "一個講溫熱的字根，日耳曼人把它變成了沐浴。"
+  },
+  "bheg-roast": {
+    "meaning": "烤、烘",
+    "blurb": "爐火邊的字根，英語 bake 和希臘語 phōgō 都出自它。"
+  },
+  "bhel-shine": {
+    "meaning": "發亮、燃燒；白",
+    "blurb": "火把、發紅的臉頰、曬白的布，都由這個字根點亮。"
+  },
+  "bhel-swell": {
+    "meaning": "吹氣、膨脹",
+    "blurb": "鼓脹的字根，讓日耳曼人有了形容挺胸無懼的字。"
+  },
+  "spel-tell": {
+    "meaning": "講述",
+    "blurb": "說故事的字根，藏在 spell 和 gospel 的後半。"
+  },
+  "bhel-sound": {
+    "meaning": "發聲、吼叫",
+    "blurb": "原本形容動物嚎叫的吵鬧字根，最後在鐘裡響起。"
+  },
+  "bheld-knock": {
+    "meaning": "敲、擊",
+    "blurb": "重箭 bolt 背後那一記悶響，立陶宛語至今用它表示敲打。"
+  },
+  "bhelg-beam": {
+    "meaning": "梁木、堆",
+    "blurb": "木料與堆起的東西，北歐人由它造出「船貨」。"
+  },
+  "bhen-strike": {
+    "meaning": "擊打、傷害",
+    "blurb": "打擊的字根，最響亮的後代是 bang。"
+  },
+  "bhendh-bind": {
+    "meaning": "綁、繫",
+    "blurb": "打結的大字根：bind、bond、band、bend，還有印度來的 bandana。"
+  },
+  "bher-brown": {
+    "meaning": "褐色",
+    "blurb": "顏色字根，常與北方人按毛色稱呼的動物連在一起。"
+  },
+  "bher-pierce": {
+    "meaning": "刺穿、擊打",
+    "blurb": "利器的字根，先管鑽洞，後來也管煩人的聚會。"
+  },
+  "bherg-shine": {
+    "meaning": "閃耀、呈白色",
+    "blurb": "一抹微光，留在 bright、樺樹和以 -bert 結尾的名字裡。"
+  },
+  "bherg-growl": {
+    "meaning": "低吼、出聲",
+    "blurb": "喉間的聲響，英語把它交給了狗。"
+  },
+  "bhergh-protect": {
+    "meaning": "保護、保全",
+    "blurb": "守護的字根，借款的擔保和埋進土裡的東西都歸它管。"
+  },
+  "bhrew-deck": {
+    "meaning": "木地板、鋪板",
+    "blurb": "鋪好的木料，可以踩著走過去的那種。"
+  },
+  "bhew-swell": {
+    "meaning": "膨脹",
+    "blurb": "圓鼓鼓的字根，在花苞和胸懷裡都找得到。"
+  },
+  "bheudh-aware": {
+    "meaning": "清醒、察覺",
+    "blurb": "覺醒的字根，梵語的 buddha 就出自它。"
+  },
+  "bhei-bee": {
+    "meaning": "蜜蜂",
+    "blurb": "造蜜者的古老名字，日耳曼、凱爾特和波羅的語族共有。"
+  },
+  "bheih-strike": {
+    "meaning": "打、擊",
+    "blurb": "擊打的字根，日耳曼語的「骨」背後可能就是它。"
+  },
+  "bhleg-burn": {
+    "meaning": "燃燒、發光",
+    "blurb": "火焰與強光的字根，似乎給了拉丁文 flagrāre，也經由「燒焦」給了英語 black。"
+  },
+  "bhle-blow": {
+    "meaning": "吹、脹起",
+    "blurb": "鼓起腮幫一吹：在英語是 blow，在拉丁文是 inflate 裡的 flāre。"
+  },
+  "bhos-bare": {
+    "meaning": "赤裸、赤腳",
+    "blurb": "光腳丫的字根，在立陶宛語和波蘭語的「赤腳」裡仍清晰可見。"
+  },
+  "bhreh-warm": {
+    "meaning": "溫暖",
+    "blurb": "母雞抱窩的暖意，孵出了 brood 和 breed。"
+  },
+  "bhrem-edge": {
+    "meaning": "邊緣、尖刺",
+    "blurb": "帶刺多枝之物的字根，例如荊棘和金雀花。"
+  },
+  "bhren-project": {
+    "meaning": "突出",
+    "blurb": "描述突起地形的字根：山坡、崖邊、船首。"
+  },
+  "bhres-burst": {
+    "meaning": "裂開",
+    "blurb": "東西撐不住時迸裂的那一聲。"
+  },
+  "bhreu-boil": {
+    "meaning": "沸騰、翻湧",
+    "blurb": "翻騰的熱力：釀出酒和湯，也燃起火。"
+  },
+  "bhreus-swell": {
+    "meaning": "脹起",
+    "blurb": "圓鼓隆起之物的字根，首先是胸膛。"
+  },
+  "de-toward": {
+    "meaning": "向、朝",
+    "blurb": "一個指方向的小助詞，成了英語的 to 和 too。"
+  },
+  "dai-divide": {
+    "meaning": "切分",
+    "blurb": "把東西分成一份份，包括我們稱為 time 和 tide 的那幾份。"
+  },
+  "del-count": {
+    "meaning": "計算、清點",
+    "blurb": "一件一件數過去，講故事也是這麼講的。"
+  },
+  "demh-tame": {
+    "meaning": "馴服、制伏",
+    "blurb": "牧人的字根：馴養牲口；在希臘語裡還生出了什麼都砸不碎的鑽石。"
+  },
+  "denk-bite": {
+    "meaning": "咬",
+    "blurb": "咬住不放的牙齒，生出了夾鉗，也生出了堅韌。"
+  },
+  "der-tear": {
+    "meaning": "劈開、剝皮",
+    "blurb": "剝下一張獸皮：在英語是撕裂，在希臘語給了「皮膚」一詞。"
+  },
+  "dewh-fit": {
+    "meaning": "裝配、繫牢",
+    "blurb": "把東西裝配妥當、做好準備的字根，tool 一詞由此而來。"
+  },
+  "dek-fray": {
+    "meaning": "撕裂、扯散",
+    "blurb": "把東西扯成絲就會留下毛束，其中一撮毛成了英語的 tail。"
+  },
+  "drebh-step": {
+    "meaning": "踏步、踩踏",
+    "blurb": "腳步聲的字根，給了日耳曼諸語樓梯，也給了英語那個千萬別踩的東西：trap。"
+  },
+  "dnghu-tongue": {
+    "meaning": "舌頭",
+    "blurb": "指舌頭的古老詞彙，一路變成英語 tongue，另一路變成拉丁文 lingua，也就是 language 的祖先。"
+  },
+  "dehi-divide": {
+    "meaning": "分、分配",
+    "blurb": "把東西切成一份份的字根。一年或一天裡切出的一份，就成了 time 和 tide。"
+  },
+  "dher-hold": {
+    "meaning": "握住、支撐",
+    "blurb": "「撐住」長出多種模樣：敢作敢為的 dare，還有曬得硬邦邦的 dry。"
+  },
+  "dhem-haze": {
+    "meaning": "煙、霧霾",
+    "blurb": "讓視線模糊的煙霾字根，至今仍籠罩在英語 dim 上。"
+  },
+  "dheubh-cloud": {
+    "meaning": "冒煙、蒙蔽",
+    "blurb": "蒙住感官的煙：在 deaf、dumb 裡堵住耳朵和嘴，在希臘語「瞎」裡遮住眼睛。"
+  },
+  "dheub-deep": {
+    "meaning": "深、沉入",
+    "blurb": "撲通沉下去的字根，給了英語 deep、depth 和 dip。"
+  },
+  "bhudh-bottom": {
+    "meaning": "底、地面",
+    "blurb": "萬物腳下的那塊地：英語的 bottom，以及拉丁文 fundus，一切 foundation 的根基。"
+  },
+  "dheu-smoke": {
+    "meaning": "冒煙、揚塵",
+    "blurb": "煙塵水氣翻騰的字根，飄進了 dew、dust、steam、dye，還有拉丁出身的 fume。"
+  },
+  "dheigw-stick": {
+    "meaning": "刺入、挖",
+    "blurb": "尖物往地裡一戳，日耳曼語由此有了壕溝與土堤：dig、ditch、dike。拉丁文 fīgere（「固定」）大概是它的表親。"
+  },
+  "dhrebh-drip": {
+    "meaning": "滴落",
+    "blurb": "液體一顆顆往下墜的模樣，藏在 drop、drip、droop、dribble 裡。"
+  },
+  "dhregh-drag": {
+    "meaning": "拉、拖",
+    "blurb": "拖拉重物。一般認為 drag、draw、draught 都出自這裡。"
+  },
+  "dhreugh-dry": {
+    "meaning": "使堅實、變乾",
+    "blurb": "東西乾了就變硬。英語的 dry、drought、drain 都由它而來。"
+  },
+  "dhreibh-drive": {
+    "meaning": "驅趕、推",
+    "blurb": "從後面把東西往前推：drive、drove、drift。"
+  },
+  "dhreid-dung": {
+    "meaning": "腹瀉",
+    "blurb": "一個直白的農家字根，它的英語後代 dirt 卻把自己洗得相當乾淨。"
+  },
+  "dhreugh-deceive": {
+    "meaning": "欺騙",
+    "blurb": "花招、幻象與鬼影；一般認為日耳曼語的 dream 也是其中之一。"
+  },
+  "dhwel-cloud": {
+    "meaning": "混濁、旋轉、迷亂",
+    "blurb": "一汪打旋的濁水，或一顆糊塗的腦袋，藏在 dull 和 dwell 背後。"
+  },
+  "dhwer-door": {
+    "meaning": "門",
+    "blurb": "最穩定的詞之一：英語 door、德語 Tür、希臘文 thýra，以及拉丁文 forīs（「門外」，foreign 的來源）。"
+  },
+  "dheu-die": {
+    "meaning": "死",
+    "blurb": "日耳曼語的死亡家族：die、dead、death。"
+  },
+  "her-stir": {
+    "meaning": "激起、升起",
+    "blurb": "起身、動起來。earnest 由此而來，拉丁文那邊還有 origin 和 orient。"
+  },
+  "eg-i": {
+    "meaning": "我",
+    "blurb": "說話者稱呼自己的詞：拉丁文與希臘文的 ego、德語 ich、英語 I。"
+  },
+  "gel-cold": {
+    "meaning": "寒冷、結凍",
+    "blurb": "一陣寒顫穿過 cold、cool、chill，又經拉丁文穿過 jelly、gelato 和 glacier。"
+  },
+  "gel-ball": {
+    "meaning": "結成球、攥緊",
+    "blurb": "凡是擠成一團或抱得緊緊的：clod、clot、cluster、會擁抱的 clip，連從前是巨石的 cloud 也在內。"
+  },
+  "ger-gather": {
+    "meaning": "聚集",
+    "blurb": "把東西湊到一起，到了英語裡還帶點蠻力：cram。"
+  },
+  "ger-twist": {
+    "meaning": "轉、彎繞",
+    "blurb": "彎曲與鉤角，日耳曼語由此有了角落和小灣 creek。"
+  },
+  "gerh-cry": {
+    "meaning": "嘶啞地叫",
+    "blurb": "模仿粗啞聲響，後來成了 crow、crane 和 crack。"
+  },
+  "gerbh-scratch": {
+    "meaning": "刮、劃",
+    "blurb": "在表面刮出刻痕：英語的 carve，以及希臘文 gráphein（「書寫」），graph、grammar 的來源。"
+  },
+  "gers-turn": {
+    "meaning": "彎、轉",
+    "blurb": "一再輪回來的那一轉：變成 chore 的零活，還有半掩著的 ajar。"
+  },
+  "gewh-cry": {
+    "meaning": "叫、尖嘯",
+    "blurb": "天上傳來的尖叫，一般認為 kite 因此得名。"
+  },
+  "gley-stick": {
+    "meaning": "黏、塗抹",
+    "blurb": "一切黏糊糊的東西：clay 和 glue、貼身的 cloth，還有死命攀住的 climb。"
+  },
+  "gel-gleam": {
+    "meaning": "閃亮",
+    "blurb": "一點微光，一般認為 clean 由此而來。"
+  },
+  "gher-yearn": {
+    "meaning": "渴求",
+    "blurb": "「想要」的字根：給了英語 yearn 和 greedy，給了德語 gern（樂意地）。"
+  },
+  "ghrebh-rake": {
+    "meaning": "挖、刮；摟取、抓住",
+    "blurb": "一雙忙著刨抓的手：挖墳、刻溝、一把攫住。"
+  },
+  "ghre-grow": {
+    "meaning": "生長、轉綠",
+    "blurb": "春天的字根：grow、grass、graze、green 都是它抽出的新芽。"
+  },
+  "gweih-live": {
+    "meaning": "活著",
+    "blurb": "生命本身：英語 quick、拉丁文 vīvus、希臘文 bíos 都靠它呼吸。"
+  },
+  "es-be": {
+    "meaning": "存在、是",
+    "blurb": "「存在」的動詞，藏在 is 和 yes 裡，也藏在古老的「真話」裡：實有其事，便是真的。"
+  },
+  "el-deer": {
+    "meaning": "鹿、麋鹿",
+    "blurb": "一群長角和長毛的名字：elk，以及由加長形式演變來的 lamb。"
+  },
+  "rebh-cover": {
+    "meaning": "覆蓋、加上屋頂",
+    "blurb": "拱起的形狀：胸口的肋骨 rib，海中的礁脈 reef。"
+  },
+  "hres-rush": {
+    "meaning": "流動、急衝",
+    "blurb": "奔流的水與飛奔的腳，經日耳曼語成為賽跑的 race。"
+  },
+  "hrei-rise": {
+    "meaning": "升起",
+    "blurb": "生出 rise、經北歐語而來的使役形 raise，以及本土雙生字 rear。"
+  },
+  "reib-snatch": {
+    "meaning": "奪取、一把抓",
+    "blurb": "朝直立的麥稈一把抓下：reap 是收割，ripe 是可以收割了。"
+  },
+  "reip-tear": {
+    "meaning": "撕開、剝下",
+    "blurb": "撕下來捆東西的長條，可能就是 rope 的前身，也藏在 stirrup 裡。"
+  },
+  "weidh-divide": {
+    "meaning": "分開、分隔",
+    "blurb": "被分開的事物：wide、widow，以及經拉丁文來的 divide 和 individual。"
+  },
+  "ed-eat": {
+    "meaning": "吃",
+    "blurb": "生出 eat、fret（原指啃光），又經拉丁文 edere 給了 edible。"
+  },
+  "hehs-burn": {
+    "meaning": "燃燒、乾燥",
+    "blurb": "爐火和它留下的東西：ash，以及經拉丁文而來的 arid。"
+  },
+  "hegh-dread": {
+    "meaning": "驚慌、害怕",
+    "blurb": "經古北歐語傳入英語成為 awe 的那份畏懼，至今活在 awful 和 awesome 裡。"
+  },
+  "nek-reach": {
+    "meaning": "到達、取得",
+    "blurb": "搆得到就算夠：enough 的字根。"
+  },
+  "eik-own": {
+    "meaning": "佔有",
+    "blurb": "擁有與持有：own、owe 和 ought。"
+  },
+  "meh-great": {
+    "meaning": "大",
+    "blurb": "日耳曼語的大小階梯：more 和 most。"
+  },
+  "hel-grow": {
+    "meaning": "生長、養育",
+    "blurb": "餵養與長大：old、elder，以及經拉丁文而來的 adult、alumnus 和 altitude。"
+  },
+  "menk-knead": {
+    "meaning": "揉捏",
+    "blurb": "揉成一團的東西：among、mingle 和 mongrel。"
+  },
+  "hen-on": {
+    "meaning": "在上、往上",
+    "blurb": "給了英語 on 和磨損後的 a-，也給了希臘語前綴 ana-。"
+  },
+  "hent-front": {
+    "meaning": "臉、額頭、前面",
+    "blurb": "迎面的那一邊：end、answer，以及經拉丁文和希臘文而來的 ante- 與 anti-。"
+  },
+  "apo-off": {
+    "meaning": "離開",
+    "blurb": "一個表示離去的小詞：off、of、after，以及拉丁文 ab-、希臘文 apo- 等前綴。"
+  },
+  "kwo-who": {
+    "meaning": "誰、哪個",
+    "blurb": "發問的詞族：who、what、where，經拉丁文還有 quote 和 quantity。"
+  },
+  "heis-wish": {
+    "meaning": "想望、尋求",
+    "blurb": "從想要變成開口問。"
+  },
+  "heig-oak": {
+    "meaning": "橡樹",
+    "blurb": "一個樹名，拉丁語、希臘語和波羅的諸語裡也許都有它的親戚。"
+  },
+  "hek-sharp": {
+    "meaning": "尖利",
+    "blurb": "帶刺的字根，藏在 edge、acute、acid、acme 裡，也許還包括 hammer 裡的那塊石頭。"
+  },
+  "hmeh-mow": {
+    "meaning": "割草、收割",
+    "blurb": "曬乾草的字根：mow、meadow、aftermath。"
+  },
+  "melg-milk": {
+    "meaning": "擠奶",
+    "blurb": "牧人的動詞，在英語成了 milk，繞道拉丁文又成了 emulsion。"
+  },
+  "hwep-bad": {
+    "meaning": "虐待、苛待",
+    "blurb": "一個關於惡待他人的字根，通常認為 evil 由此而來。"
+  },
+  "hwelh-wool": {
+    "meaning": "毛、羊毛",
+    "blurb": "毛茸茸的字根，生出 wool、拉丁文 lāna 與 lanolin，也許還有 wild。"
+  },
+  "hoyu-age": {
+    "meaning": "長久的時間、一生",
+    "blurb": "指一段生命長度的字，給了 eon、aye，以及 yet 的前半截。"
+  },
+  "yuh-young": {
+    "meaning": "年輕",
+    "blurb": "青春的字根，兩邊親戚都有：young 和 youth，juvenile 和 junior。"
+  },
+  "abel-apple": {
+    "meaning": "蘋果",
+    "blurb": "歐洲西部古老的蘋果詞，日耳曼、凱爾特、斯拉夫語都共有。"
+  },
+  "had-at": {
+    "meaning": "向、近、在",
+    "blurb": "小小的指示詞，成了英語的 at 和拉丁文的 ad。"
+  },
+  "hekw-water": {
+    "meaning": "水",
+    "blurb": "指水的古詞，流進拉丁文 aqua，也流進 island 的前半截。"
+  },
+  "hentero-other": {
+    "meaning": "兩者中的另一個",
+    "blurb": "指一對裡第二個的字，成了英語 other 和德語 ander。"
+  },
+  "angh-narrow": {
+    "meaning": "緊、窄",
+    "blurb": "勒緊的字根，藏在 anger、anguish、anxiety、angina 裡。"
+  },
+  "harkw-bow": {
+    "meaning": "弓、箭",
+    "blurb": "射手的詞：日耳曼語的 arrow，經拉丁文則是 arc 和 arch。"
+  },
+  "agro-field": {
+    "meaning": "田地",
+    "blurb": "農人的田：acre、agriculture、agronomy。"
+  },
+  "hous-ear": {
+    "meaning": "耳",
+    "blurb": "英語 ear、德語 Ohr、拉丁文 auris（aural 的來源）共同的耳朵。"
+  },
+  "bhru-brow": {
+    "meaning": "眉毛",
+    "blurb": "古老的身體詞，從不列顛到印度都還認得出來。"
+  },
+  "holh-fall": {
+    "meaning": "崩落、倒下",
+    "blurb": "關於崩塌與毀滅的字根，常和英語 fall 連在一起。"
+  },
+  "hos-harvest": {
+    "meaning": "收穫時節",
+    "blurb": "收割的季節，生出日耳曼與斯拉夫語的「收成」「秋天」，以及英語 earn。"
+  },
+  "meigh-mist": {
+    "meaning": "雲、毛毛雨",
+    "blurb": "又濕又濛的空氣：英語 mist 和梵文 megha（雲）。"
+  },
+  "nogh-nail": {
+    "meaning": "指甲、爪",
+    "blurb": "nail、拉丁文 unguis、希臘文 onyx 的共同字根。"
+  },
+  "reyh-churn": {
+    "meaning": "翻攪、流動",
+    "blurb": "躁動不停的水，是日耳曼語「流」與「跑」的源頭。"
+  },
+  "sleidh-slippery": {
+    "meaning": "滑溜",
+    "blurb": "滑行的字根：在歐洲滑在冰上，在古印度滑進錯誤裡。"
+  },
+  "kagh-enclose": {
+    "meaning": "圈圍、守住",
+    "blurb": "一圈籬笆，長成英語的樹籬，以及凱爾特語的田地與碼頭。"
+  },
+  "kan-sing": {
+    "meaning": "唱",
+    "blurb": "歌手的字根，藏在拉丁系的 chant 和日耳曼語的公雞、母雞裡。"
+  },
+  "kap-take": {
+    "meaning": "拿、抓取",
+    "blurb": "一隻伸出去抓的手：日耳曼語用它造出 have 和 heave，拉丁語造出 capture。"
+  },
+  "kai-heat": {
+    "meaning": "熱、變熱",
+    "blurb": "hot 與 heat 裡的那股熱氣。"
+  },
+  "keg-hook": {
+    "meaning": "鉤、木釘、尖物",
+    "blurb": "又尖又彎的東西，以及拿它劈砍的動作。"
+  },
+  "ken-scrape": {
+    "meaning": "刮、磨",
+    "blurb": "短促粗糙的動作，到日耳曼語變成推、敲和點頭。"
+  },
+  "kenk-ache": {
+    "meaning": "燒灼、疼痛、渴求",
+    "blurb": "飢餓背後那股乾燒般的痛。"
+  },
+  "kerp-pluck": {
+    "meaning": "採摘",
+    "blurb": "摘果割穗：日耳曼語的 harvest、拉丁語的 carpe、希臘語的 karpós（果實）。"
+  },
+  "kes-comb": {
+    "meaning": "刮、梳",
+    "blurb": "梳子劃過的動作，大概也指被梳的那一把。"
+  },
+  "kews-pay": {
+    "meaning": "付酬、僱用",
+    "blurb": "為勞力或使用而付的錢，hire 的根。"
+  },
+  "keub-bend": {
+    "meaning": "彎曲、屈身",
+    "blurb": "關節一彎，跳躍便由此彈出。"
+  },
+  "keuk-arch": {
+    "meaning": "彎曲；拱起",
+    "blurb": "向上鼓起的弧線，讓日耳曼語有了「高」。"
+  },
+  "kaid-strike": {
+    "meaning": "撲上、擊、砍",
+    "blurb": "突如其來的一擊或一場遭遇。"
+  },
+  "klek-shout": {
+    "meaning": "喊叫",
+    "blurb": "模仿大聲呼喊的字根，笑聲也在其中。"
+  },
+  "kleng-bend": {
+    "meaning": "彎、纏繞",
+    "blurb": "彎彎扭扭的東西，例如鐵鏈上的環。"
+  },
+  "kleub-spring": {
+    "meaning": "彈跳、絆倒",
+    "blurb": "腳下猛然一動，後來成了跳與跑。"
+  },
+  "kel-rise": {
+    "meaning": "升起、突出",
+    "blurb": "凸出來的東西：山丘、頂峰，以及拉丁語的「出眾」。"
+  },
+  "knog-nape": {
+    "meaning": "後腦、頸背",
+    "blurb": "後腦與脖子交界的那塊隆起。"
+  },
+  "knako-golden": {
+    "meaning": "金黃色",
+    "blurb": "一個顏色詞，被日耳曼人倒進了蜂蜜罐。"
+  },
+  "kret-strong": {
+    "meaning": "強壯、有力",
+    "blurb": "力量：日耳曼語的 hard，以及 democracy 裡的希臘語 krátos。"
+  },
+  "keup-heap": {
+    "meaning": "堆",
+    "blurb": "一切堆起來的東西，從泥土到人群。"
+  },
+  "kreh-wicker": {
+    "meaning": "枝條編織",
+    "blurb": "編起來的樹枝：北方的柵板，經拉丁語而來的 crate 和 grill。"
+  },
+  "kreuh-gore": {
+    "meaning": "帶血的生肉",
+    "blurb": "傷口的鮮紅，藏在 raw、crude 和 cruel 背後。"
+  },
+  "kreus-frost": {
+    "meaning": "凍結、結殼",
+    "blurb": "因寒冷而變硬：希臘語的霜與拉丁語的硬殼。"
+  },
+  "kew-bend": {
+    "meaning": "彎曲",
+    "blurb": "表示彎而中空之物的字根：容器、杯子，還有圓頂的蜂巢。"
+  },
+  "kailo-whole": {
+    "meaning": "完整、健康",
+    "blurb": "沒有破損就是安好：whole、heal、health、holy、hail 全出自這一個字根。"
+  },
+  "skeu-cover": {
+    "meaning": "覆蓋",
+    "blurb": "一切能遮蓋的東西：動物的皮、天上的雲層，還有把寶物藏起來的動作。"
+  },
+  "konhm-leg": {
+    "meaning": "腿",
+    "blurb": "關於腿的古字，在英語留下 ham，在希臘語留下「脛骨」一詞。"
+  },
+  "kwo-who-2": {
+    "meaning": "誰、什麼（疑問詞）",
+    "blurb": "英語 wh- 開頭與拉丁文 qu- 開頭疑問詞背後的共同詞幹。"
+  },
+  "kwel-turn": {
+    "meaning": "轉動、繞行",
+    "blurb": "重疊起來就成了輪子的名字；經由希臘語又給了 cycle。"
+  },
+  "kwelp-arch": {
+    "meaning": "拱起",
+    "blurb": "與拱頂、以及把東西倒扣在別物上有關的字根。"
+  },
+  "kwetwer-four": {
+    "meaning": "四",
+    "blurb": "古老的數字「四」，在英語裡是 four，經由拉丁文又成了 quarter 和 square。"
+  },
+  "leb-hang": {
+    "meaning": "鬆垂",
+    "blurb": "一切下垂、搖晃的東西：嘴唇、膝上的衣襬和西裝翻領。"
+  },
+  "leg-drip": {
+    "meaning": "滲漏、滴水",
+    "blurb": "一個濕淋淋的字根，在英語裡成了 leak。"
+  },
+  "legh-lie": {
+    "meaning": "躺下",
+    "blurb": "躺與放的字根，由此有了巢穴、層次，甚至法律。"
+  },
+  "lehd-slacken": {
+    "meaning": "鬆弛、疲乏",
+    "blurb": "累到手軟便有了「放手」，拉丁語的「疲倦」也由此而來。"
+  },
+  "lendh-land": {
+    "meaning": "荒地、石楠地",
+    "blurb": "粗莽的曠野，在日耳曼語成了土地，在威爾斯語成了圍地。"
+  },
+  "leu-loosen": {
+    "meaning": "解開、割斷束縛",
+    "blurb": "loose、lose、loss、-less 背後的鬆綁字根，經希臘語還給了 analysis。"
+  },
+  "lewd-bend": {
+    "meaning": "彎身、蜷伏",
+    "blurb": "一個彎腰的字根，英語的 little 大概由它而來。"
+  },
+  "leyg-like": {
+    "meaning": "形狀、相似",
+    "blurb": "相合的形狀：日耳曼語由此有了「身體」、「相像」和字尾 -ly。"
+  },
+  "leykw-leave": {
+    "meaning": "留下、剩下",
+    "blurb": "剩下的或留給別人的：lend、loan，經拉丁和希臘語還有 relinquish 與 eclipse。"
+  },
+  "leyp-stick": {
+    "meaning": "黏住、塗抹",
+    "blurb": "黏住就留下，留下就活著：leave、live、life，也許還有 liver。"
+  },
+  "leys-shrink": {
+    "meaning": "縮小、變瘦",
+    "blurb": "瘦下去的意象，給英語留下 less 和 lest。"
+  },
+  "leygh-lick": {
+    "meaning": "舔",
+    "blurb": "舌頭的聲音一路不變：拉丁文 lingere、希臘文 leíkhō、英語 lick。"
+  },
+  "leubh-peel": {
+    "meaning": "剝落、折下",
+    "blurb": "會剝離的東西：leaf，以及 lodge、lobby 背後的樹葉涼棚。"
+  },
+  "loku-pool": {
+    "meaning": "水塘",
+    "blurb": "凹處積的水：拉丁文 lacus、蓋爾語 loch、英語 lake 與 lagoon。"
+  },
+  "leph-flat": {
+    "meaning": "扁平；手掌",
+    "blurb": "手掌或爪子的平面，就藏在 glove 裡。"
+  },
+  "lino-flax": {
+    "meaning": "亞麻",
+    "blurb": "linen、line、lining、linseed 和 lingerie 背後的那株植物。"
+  },
+  "mag-knead": {
+    "meaning": "揉捏、配合",
+    "blurb": "把陶土揉到服貼：make、match，經法蘭克語還有 mason。"
+  },
+  "med-measure": {
+    "meaning": "衡量處置、掌管",
+    "blurb": "有分寸的判斷：medicine、modest、mode、must，以及因缺了它而成的 empty。"
+  },
+  "megh-able": {
+    "meaning": "能夠",
+    "blurb": "做事的能力：may、might、main，經希臘語還有 machine。"
+  },
+  "mehd-meet": {
+    "meaning": "前來、遇上",
+    "blurb": "聚到一處：meet、moot 和盎格魯撒克遜的 gemot。"
+  },
+  "mehy-cut": {
+    "meaning": "切",
+    "blurb": "喀嚓剪斷的字根，螞蟻的名字也許由此而來。"
+  },
+  "melh-grind": {
+    "meaning": "磨碎",
+    "blurb": "石磨的字根：mill、麵粉義的 meal、molar、mollify 和 mild。"
+  },
+  "menegh-many": {
+    "meaning": "豐足",
+    "blurb": "北方語言共有的「很多」，見於日耳曼、凱爾特和斯拉夫語。"
+  },
+  "ment-chew": {
+    "meaning": "咀嚼；顎",
+    "blurb": "顎與咀嚼：mouth、mandible、法語 manger。"
+  },
+  "mergh-blink": {
+    "meaning": "眨眼、閃爍",
+    "blurb": "晨光的一閃，也許就在 morning、morrow 和 tomorrow 背後。"
+  },
+  "mers-forget": {
+    "meaning": "擾亂、忽略、忘記",
+    "blurb": "紛亂健忘的心神，到英語成了 mar。"
+  },
+  "meyn-intend-2": {
+    "meaning": "思考、打算",
+    "blurb": "心裡有事並說出口：mean，大概還有 moan。"
+  },
+  "mey-change": {
+    "meaning": "改變、交換",
+    "blurb": "交換與走偏：miss、mis-、mutate、mutual 和 common。"
+  },
+  "meg-great": {
+    "meaning": "大",
+    "blurb": "「大」的字根：much、mickle、mega-、magnum 和 major。"
+  },
+  "smeh-beckon": {
+    "meaning": "招手",
+    "blurb": "招呼人的手，到日耳曼語裡成了護衛的手。"
+  },
+  "meyk-mix": {
+    "meaning": "混合",
+    "blurb": "攪在一起：mix、mash、miscellaneous、medley 和 melee。"
+  },
+  "mo-will": {
+    "meaning": "強烈的意志、性情",
+    "blurb": "心氣與衝勁：mood、moody，以及德語的 Mut（勇氣）。"
+  },
+  "mon-man": {
+    "meaning": "人",
+    "blurb": "指「人」的詞，在 man、woman 和 mannequin 背後。"
+  },
+  "mregh-short": {
+    "meaning": "短",
+    "blurb": "拉丁文把它做成 brevis，希臘語做成 brakhús；日耳曼人則把時光苦短變成了歡樂。"
+  },
+  "mregh-brain": {
+    "meaning": "腦、頭顱",
+    "blurb": "指頭頂那一團的古詞，英語 brain 和希臘語 brekhmós 共有。"
+  },
+  "smei-cut": {
+    "meaning": "切、砍鑿",
+    "blurb": "工匠的字根，牽著打鐵的 smith 和凱爾特語的礦石詞。"
+  },
+  "merg-edge": {
+    "meaning": "邊緣、界線",
+    "blurb": "圍住土地的那條線：生出 mark、march，經拉丁文又有 margin。"
+  },
+  "me-great": {
+    "meaning": "大",
+    "blurb": "more 與 most 背後的字根，Gaelic 的 mór（「大」）也是。"
+  },
+  "medhyo-middle": {
+    "meaning": "中間",
+    "blurb": "事物的中心：英語的 mid、middle，拉丁文 medius，希臘語 mésos。"
+  },
+  "ned-knot": {
+    "meaning": "打結、綁",
+    "blurb": "把繩子打成結的字根，生出 net，大概也生出拉丁文 nōdus。"
+  },
+  "negw-naked": {
+    "meaning": "裸露",
+    "blurb": "一個老是改裝的字根，化身為 naked、nude，還有 gymnasium 背後的希臘詞。"
+  },
+  "negwhr-kidney": {
+    "meaning": "腎",
+    "blurb": "腎臟的古名，保存在德語 Niere 和希臘語 nephrós 裡。"
+  },
+  "neh-death": {
+    "meaning": "死亡、力竭",
+    "blurb": "一個陰沉的字根，它的日耳曼後代先指走投無路，後來才只是「需要」。"
+  },
+  "ner-below": {
+    "meaning": "下方；左邊",
+    "blurb": "下面，或面向朝陽者的左手邊：north 的可能來源。"
+  },
+  "nu-now": {
+    "meaning": "現在",
+    "blurb": "當下這一刻，從梵語到英語幾乎沒變。"
+  },
+  "pap-nipple": {
+    "meaning": "腫起、乳頭",
+    "blurb": "帶著嬰兒語聲響的字根，指圓圓的小突起，從 pap 到 papule。"
+  },
+  "peh-feed": {
+    "meaning": "保護、放牧、餵養",
+    "blurb": "牧人的字根：看顧又餵養，見於 food、foster、pastor 和 pasture。"
+  },
+  "pehk-fasten": {
+    "meaning": "繫牢、接合",
+    "blurb": "接得牢牢的東西：在 fair 裡是合適，在 peace 和 pact 裡是談定的約。"
+  },
+  "pel-fold": {
+    "meaning": "摺",
+    "blurb": "摺痕與層次的字根，從 manifold 到 double、simple。"
+  },
+  "penkwe-five": {
+    "meaning": "五",
+    "blurb": "一隻手的數目，生出 five、大概還有 finger，以及希臘語 pénte 和拉丁文 quīnque。"
+  },
+  "pent-path": {
+    "meaning": "行走、通過；路徑",
+    "blurb": "渡越之路：在拉丁文是橋，在希臘語是海，在英語是走著走著就遇見。"
+  },
+  "per-forward": {
+    "meaning": "向前、在前",
+    "blurb": "指向前方的大路標字根，在 for、fore、forth、first 和拉丁文 prae 背後。"
+  },
+  "peik-hostile": {
+    "meaning": "敵對、憎恨",
+    "blurb": "仇恨的字根，給了日耳曼語的「仇敵」和「世仇」。"
+  },
+  "pek-pluck": {
+    "meaning": "拔毛、梳理",
+    "blurb": "揪羊毛、梳羊毛，到日耳曼語裡變成了粗魯的扭打。"
+  },
+  "plek-tear": {
+    "meaning": "撕、剝",
+    "blurb": "屠夫式的撕扯字根，一般認為藏在 flesh 背後。"
+  },
+  "pleh-flat": {
+    "meaning": "平坦、寬闊",
+    "blurb": "平地與平物：field、floor，經拉丁文又有 plain。"
+  },
+  "pleh-fill": {
+    "meaning": "填滿",
+    "blurb": "「滿到邊」的字根：日耳曼語這邊是 full 和 fill，經拉丁文則有 plenty、plural、complete。"
+  },
+  "pnew-breathe": {
+    "meaning": "呼吸、噴鼻、打噴嚏",
+    "blurb": "聲音就像意思的字根：英語的噴嚏與鼾聲、希臘語的氣息（pneumatic）都出於此。"
+  },
+  "peyh-swell": {
+    "meaning": "膨脹、肥滿",
+    "blurb": "講豐滿與油潤汁液的字根，日耳曼人把它變成「養肥」和「肥」。"
+  },
+  "prews-freeze": {
+    "meaning": "結凍；霜",
+    "blurb": "寒冬的字根，給了日耳曼語 freeze 與 frost，也給了拉丁文的白霜 pruīna。"
+  },
+  "preysk-fresh": {
+    "meaning": "新鮮、無鹽",
+    "blurb": "指還沒醃過、沒酸掉的食物和水，後來一路走進義大利語的 fresco。"
+  },
+  "perk-fear": {
+    "meaning": "害怕",
+    "blurb": "一個小小的畏懼字根，活在英語 fright 和德語 Furcht 裡。"
+  },
+  "puh-rot": {
+    "meaning": "腐爛、發臭",
+    "blurb": "皺起鼻子的字根：foul 和 filth，以及拉丁文的 pus、putrid。"
+  },
+  "pel-skin": {
+    "meaning": "覆蓋；皮",
+    "blurb": "講「外面那一層」的字根，從薄膜 film 到 pelt 背後的拉丁獸皮。"
+  },
+  "rewh-open": {
+    "meaning": "開闊之處",
+    "blurb": "講伸展餘地的字根，給了英語 room，大概也給了拉丁文的鄉野 rūs。"
+  },
+  "rey-shout": {
+    "meaning": "喊叫、吼",
+    "blurb": "一個吵鬧、可能擬聲的字根，至今還在英語 roar 裡咆哮。"
+  },
+  "seh1-sow": {
+    "meaning": "播種",
+    "blurb": "農人的字根，長出 seed、sow，以及拉丁系的 semen 和 season。"
+  },
+  "sei-long": {
+    "meaning": "長、持久",
+    "blurb": "表示「長」的字根，日耳曼語用它稱呼身體長長的脅側：side。"
+  },
+  "seh2-sate": {
+    "meaning": "使飽足",
+    "blurb": "吃飽的感覺：日耳曼語把它變成 sad，拉丁語則有 satis、satisfy、saturate。"
+  },
+  "seh2g-seek": {
+    "meaning": "追查、尋找",
+    "blurb": "獵人追蹤的足跡，通向 seek，也通向 sake 和 forsake 背後的官司。"
+  },
+  "seh2y-pain": {
+    "meaning": "兇猛、折磨",
+    "blurb": "表示疼痛的字根，活在 sore、sorry 和德語 sehr（「很」）裡。"
+  },
+  "selbh-self": {
+    "meaning": "自己的",
+    "blurb": "self 和德語 selbst 的源頭。"
+  },
+  "selh1-take": {
+    "meaning": "拿取",
+    "blurb": "日耳曼語把「拿」倒過來變成「交出去」，於是有了 sell 和 sale。"
+  },
+  "sem-one": {
+    "meaning": "一、合一",
+    "blurb": "表示「一」的字根，藏在 same、some、simple、single、similar 背後。"
+  },
+  "sengw-sink": {
+    "meaning": "落下、下沉",
+    "blurb": "sink 背後那股往下的動勢。"
+  },
+  "sengwh-sing": {
+    "meaning": "歌唱、吟誦",
+    "blurb": "揚聲吟唱：sing 和 song。"
+  },
+  "seug-sick": {
+    "meaning": "受苦、憂傷",
+    "blurb": "低落受苦的狀態，日耳曼語用它來說生病。"
+  },
+  "seuk-suck": {
+    "meaning": "吸吮",
+    "blurb": "把汁液吸進嘴裡，生出 suck、suckle 和拉丁系的 suction。"
+  },
+  "seib-drip": {
+    "meaning": "滴落、滲流",
+    "blurb": "會滲會流的東西：soap、seep 和拉丁文 sebum（油脂）。"
+  },
+  "skabh-scrape": {
+    "meaning": "抓、刮",
+    "blurb": "又刮又抓，從 shave 一路到拉丁文 scabies。"
+  },
+  "skel-owe": {
+    "meaning": "虧欠",
+    "blurb": "債務與本分：shall 和 should 的字根。"
+  },
+  "skeubh-push": {
+    "meaning": "推、拋",
+    "blurb": "推擠搖晃：shove、shovel、shuffle。"
+  },
+  "skei-split": {
+    "meaning": "切、劈開",
+    "blurb": "切分開來：挖空的 ship，以及 shift 背後的份額。"
+  },
+  "skreb-scratch": {
+    "meaning": "抓、刻",
+    "blurb": "抓刮之後留下了 scrape 和 scrap。"
+  },
+  "skreb-scratch-2": {
+    "meaning": "刮、刻",
+    "blurb": "尖物啃進表面的那一下，生出 scrape 和 scrap。"
+  },
+  "skup-vault": {
+    "meaning": "彎曲、拱蓋",
+    "blurb": "頭上拱起的遮蔽物成了棚子，棚子又成了商店。"
+  },
+  "slak-strike": {
+    "meaning": "打、擊",
+    "blurb": "重重一擊，給了英語 slay、slaughter、sledgehammer，還有出人意料的 sly。"
+  },
+  "smel-smoulder": {
+    "meaning": "悶燒、冒煙",
+    "blurb": "沒有火焰的火，最先察覺它的是鼻子。"
+  },
+  "sekw-say": {
+    "meaning": "說、講述",
+    "blurb": "「講」的字根，從日常的 say 到北歐長篇的 saga。"
+  },
+  "speh-prosper": {
+    "meaning": "興旺、順利",
+    "blurb": "興盛與成功，藏在 speed、spare 和拉丁文 prosperus 背後。"
+  },
+  "sper-kick": {
+    "meaning": "踢",
+    "blurb": "腳跟那一蹬，給了我們 spur 和 spurn。"
+  },
+  "spreg-sound": {
+    "meaning": "發出聲音",
+    "blurb": "劈啪的聲響，在日耳曼語裡變成了說話。"
+  },
+  "spyew-spit": {
+    "meaning": "吐、噴",
+    "blurb": "聲音就是動作本身的字根。"
+  },
+  "spergh-hurry": {
+    "meaning": "急行、跳躍",
+    "blurb": "突然迅速的動作，貫穿 spring 的所有意思。"
+  },
+  "sper-sparrow": {
+    "meaning": "麻雀",
+    "blurb": "一種很小的鳥，一個很老的名字。"
+  },
+  "srew-flow": {
+    "meaning": "流動",
+    "blurb": "流動的水，從日耳曼的 stream 到希臘語的 rheuma 和 rhythm。"
+  },
+  "stak-firm": {
+    "meaning": "堅立不動",
+    "blurb": "不退讓的堅硬，鍛進了鋼的名字裡。"
+  },
+  "stebh-support": {
+    "meaning": "支撐、踏",
+    "blurb": "把腳踏實的那一下，成了 step。"
+  },
+  "stemb-trample": {
+    "meaning": "踩踏",
+    "blurb": "沉重的踩踏，通向 stamp、stomp 和 stampede。"
+  },
+  "stengw-thrust": {
+    "meaning": "推、撞擊",
+    "blurb": "一記推撞，在日耳曼語裡變成氣味迎面撲來。"
+  },
+  "ster-stiff": {
+    "meaning": "僵硬",
+    "blurb": "僵直不動，藏在 stare、stark 和 starch 背後。"
+  },
+  "steygh-climb": {
+    "meaning": "邁上、攀登",
+    "blurb": "向上走，保存在 stair 和 stirrup 裡。"
+  },
+  "steyh-stiffen": {
+    "meaning": "變硬",
+    "blurb": "凝結變硬之物，最典型的就是石頭。"
+  },
+  "steyp-pack": {
+    "meaning": "僵挺；塞緊",
+    "blurb": "塞得緊實，生出 stiff 和 stevedore。"
+  },
+  "steyg-prick": {
+    "meaning": "刺、尖銳",
+    "blurb": "尖銳的一戳，給了我們 stick、sting、ticket 和 etiquette。"
+  },
+  "stegh-pole": {
+    "meaning": "桿、柱",
+    "blurb": "直插地上的一截木頭，就是 stake。"
+  },
+  "strengh-tight": {
+    "meaning": "緊；拉緊",
+    "blurb": "繩索上的張力，貫穿 string、strong、strict 和 strangle。"
+  },
+  "streyg-rub": {
+    "meaning": "撫、擦",
+    "blurb": "手掠過表面，或輕或重：strike、stroke 和 streak。"
+  },
+  "swem-move": {
+    "meaning": "飄忽移動、游",
+    "blurb": "在水裡、或在發暈的腦袋裡那種晃蕩不定的動。"
+  },
+  "swen-sound": {
+    "meaning": "發聲、迴響",
+    "blurb": "拉丁文 sonus（sonic、sonnet、resonate）的根，天鵝也因叫聲而從它得名。"
+  },
+  "swer-sound": {
+    "meaning": "嗡鳴；大聲說",
+    "blurb": "一個關於聲響的字根，從蜜蜂的嗡嗡聲到朗聲立下的誓言。"
+  },
+  "swergh-worry": {
+    "meaning": "看顧、擔憂",
+    "blurb": "像守著病人般的焦心守望：英語 sorrow 與德語 Sorge。"
+  },
+  "sweid-sweat": {
+    "meaning": "出汗",
+    "blurb": "整個語系裡幾乎沒怎麼變：sweat、拉丁文 sudor、梵文 sveda。"
+  },
+  "swehd-sweet": {
+    "meaning": "甜、宜人",
+    "blurb": "蜂蜜的滋味，藏在 sweet、suave、persuade 和 hedonism 裡。"
+  },
+  "syew-sew": {
+    "meaning": "縫",
+    "blurb": "針與線：sew、seam、suture 和 sutra。"
+  },
+  "so-that": {
+    "meaning": "這個、那個",
+    "blurb": "原始印歐語裡用來指東指西的詞，藏在英語幾個最小的字背後。"
+  },
+  "suhr-sour": {
+    "meaning": "酸、鹹、苦",
+    "blurb": "嗆舌的味道：sour、sorrel，以及斯拉夫語的「乳酪」。"
+  },
+  "teng-think": {
+    "meaning": "想、感受",
+    "blurb": "思念與感激同出一幹：think、thank 和 thought。"
+  },
+  "tenk-thick": {
+    "meaning": "收攏、變稠",
+    "blurb": "東西擠得密密實實，什麼都滲不過去。"
+  },
+  "terh-rub": {
+    "meaning": "摩擦、轉動",
+    "blurb": "磨、扭、鑽：throw、thread、thresh，經拉丁文還有 trite。"
+  },
+  "tewk-swell": {
+    "meaning": "膨脹、長肥",
+    "blurb": "大腿就是靠這份肉鼓鼓得名。"
+  },
+  "trewd-push": {
+    "meaning": "推、擠",
+    "blurb": "施壓與推撞：threat、thrust、intrude 和 protrude。"
+  },
+  "terh-cross": {
+    "meaning": "橫越、穿過",
+    "blurb": "一心要到另一邊去的字根。日耳曼語用它做出 through 和 thorough，拉丁文的 trāns（橫越）是它的親戚。"
+  },
+  "tewh-swell": {
+    "meaning": "腫脹",
+    "blurb": "鼓起來的東西：胖胖的大拇指、拉丁文的腫瘤 tumour，或許還有長大了的一百，也就是一千。"
+  },
+  "ten-stretch": {
+    "meaning": "拉伸",
+    "blurb": "東西一拉就變薄。同一字根貫穿 tendon、tent、tension 和 tenuous。"
+  },
+  "to-that": {
+    "meaning": "那（指示詞）",
+    "blurb": "伸手一指時發出的聲音。英語用它造出 the、that、this、there、then 和 than。"
+  },
+  "upo-up": {
+    "meaning": "由下往上；在上",
+    "blurb": "表示向上的小字，給了英語 up、open、over，以及拉丁和希臘的表親 super、hyper。"
+  },
+  "webh-weave": {
+    "meaning": "編織；來回移動",
+    "blurb": "梭子的一來一往：weave、web、weft，還有海浪般的搖擺。"
+  },
+  "wedh-pledge": {
+    "meaning": "立保證、綁定",
+    "blurb": "拿值錢東西擔保的鄭重承諾：wed、wage、engage 和 mortgage。"
+  },
+  "weg-lively": {
+    "meaning": "活潑、清醒",
+    "blurb": "睜大眼睛的活力：英語的 wake、watch，拉丁文來的 vigil、vigour。"
+  },
+  "weh-twist": {
+    "meaning": "扭、編",
+    "blurb": "把一股股線互相纏繞的字根，日耳曼金匠把它扭成了 wire。"
+  },
+  "weh-cry": {
+    "meaning": "呼喊",
+    "blurb": "一個大呼小叫、訴苦抱怨的字根，到了英語安靜下來，成為 weep。"
+  },
+  "welh-wish": {
+    "meaning": "希望、選擇",
+    "blurb": "盼望事情如己所願：will、well、wealth、welcome，還有拉丁系的 volition 和 voluntary。"
+  },
+  "wen-strive": {
+    "meaning": "奮力爭取、渴望",
+    "blurb": "渴望以及為它付出的力氣：win、wish，或許還有 wound，以及拉丁的 Venus。"
+  },
+  "weng-bend": {
+    "meaning": "彎曲",
+    "blurb": "一個彎折的動作，在日耳曼語裡成了眼皮一閃的 wink。"
+  },
+  "wer-watch": {
+    "meaning": "看守、留意",
+    "blurb": "ward、warn、wary、aware 背後那個提高警覺的字根；繞經法蘭克語還有 guard。"
+  },
+  "wergh-squeeze": {
+    "meaning": "綁、擠壓",
+    "blurb": "緊緊一握，給了英語 wring，又經由「勒喉」給了 worry。"
+  },
+  "wes-clothe": {
+    "meaning": "穿衣、套上",
+    "blurb": "穿衣服的字根：在英語裡給了 wear，經拉丁文 vestis 又給了 vest、invest 和 travesty。"
+  },
+  "weyg-bend": {
+    "meaning": "彎曲、退讓",
+    "blurb": "又彎又轉的字根，替英語留下撐不住的 weak 和一輪又一輪的 week。"
+  },
+  "weyp-turn": {
+    "meaning": "轉動、擺盪",
+    "blurb": "來回擺動的字根，藏在 wipe 和德語 wippen（上下晃動）背後。"
+  },
+  "weik-sacred": {
+    "meaning": "分別出來、奉為神聖",
+    "blurb": "表示儀式性區隔的字根，與 witch 有關，或許也牽到拉丁文 victima（挑出來獻祭的牲畜）。"
+  },
+  "wreyt-twist": {
+    "meaning": "扭",
+    "blurb": "擰絞的字根，給了英語 wrest、wrestle、wrist 和 wreath。"
+  },
+  "wrehds-root": {
+    "meaning": "根",
+    "blurb": "表示「根」的古老詞彙，在日耳曼語長成 root 和 wort，經拉丁文又冒出 radish 和 radical。"
+  },
+  "wrmis-worm": {
+    "meaning": "蟲",
+    "blurb": "遠古的爬行者，是英語 worm 和拉丁文 vermis（vermin、vermilion 的源頭）的祖先。"
+  },
+  "way-woe": {
+    "meaning": "哎呀！（痛苦的喊聲）",
+    "blurb": "與其說是字，不如說是一聲呻吟，迴盪在 woe、拉丁文 vae 和意第緒語 vey 裡。"
+  },
+  "gwher-warm": {
+    "meaning": "發熱、變暖",
+    "blurb": "爐灶的字根，藏在希臘語 thermós 和拉丁文 fornāx 裡，有一說英語 warm 也出自它。"
+  },
+  "yu-you": {
+    "meaning": "你們",
+    "blurb": "遠古用來稱呼不只一人的說法，如今成了英語裡稱呼任何人的字。"
+  },
+  "oino-one": {
+    "meaning": "一",
+    "blurb": "數字「一」，在英語長成 one、an、any、only，經拉丁文又成了 unit 和 unique。"
+  },
+  "ud-out": {
+    "meaning": "向上、向外、離開",
+    "blurb": "一個指方向的小詞，成了英語的 out、utter 和 utmost。"
+  },
+  "gab-heed": {
+    "meaning": "照看",
+    "blurb": "盯著看的字根，子孫不多，最出名的就是忙碌的英語動詞 keep。"
+  },
+  "gar-call": {
+    "meaning": "呼喊",
+    "blurb": "吵鬧的字根，在日耳曼語裡從哀嚎變成 care，在拉丁文 garrīre 裡變成嘰喳閒聊。"
+  },
+  "gelt-womb": {
+    "meaning": "子宮",
+    "blurb": "表示子宮的詞，英語把它變成了 child。"
+  },
+  "geyb-split": {
+    "meaning": "劈開",
+    "blurb": "劈裂與發芽的字根，給英語留下了 chip。"
+  },
+  "genu-knee": {
+    "meaning": "膝",
+    "blurb": "保存得最好的身體詞彙之一：knee、拉丁文 genū、希臘語 góny。"
+  },
+  "grhnom-grain": {
+    "meaning": "穀粒",
+    "blurb": "農人的種子詞，在英語成了 corn 和 kernel，經拉丁文又成了 grain。"
+  },
+  "gwel-glow": {
+    "meaning": "燃燒、發亮",
+    "blurb": "炭火的紅光，保存在 coal 以及它的凱爾特語、梵語表親裡。"
+  },
+  "gyewh-chew": {
+    "meaning": "嚼",
+    "blurb": "磨牙的字根，生出 chew，大概也生出 cheek。"
+  },
+  "genu-jaw": {
+    "meaning": "顎、下巴",
+    "blurb": "指下半張臉的古字：chin、希臘文 génus、梵語 hánu。"
+  },
+  "gews-taste": {
+    "meaning": "品嚐、嘗試",
+    "blurb": "先嚐再拿：一邊是 choose、choice，一邊是 gusto、disgust。"
+  },
+  "gembh-bite": {
+    "meaning": "咬；牙",
+    "blurb": "「咬」的字根，衍生的 *ǵómbʰos（牙）變成 comb 和 cam。"
+  },
+  "gheh-go": {
+    "meaning": "離開、走",
+    "blurb": "go 和 ago 背後那個出走的字根。"
+  },
+  "ghehb-gape": {
+    "meaning": "張口、打呵欠",
+    "blurb": "一張大嘴：yawn、gap、gum，還有希臘的 chaos 和拉丁的 hiatus。"
+  },
+  "ghengh-step": {
+    "meaning": "邁步、行走",
+    "blurb": "gang 與 gangway 裡大步走的字根。"
+  },
+  "ghewd-pour": {
+    "meaning": "傾倒、灌注",
+    "blurb": "在英語裡灌成腸子 gut，在拉丁文 fundere 裡流進 confuse、refund。"
+  },
+  "ghans-goose": {
+    "meaning": "鵝",
+    "blurb": "也許是鵝叫變成的字：goose、gander、拉丁文 anser、梵語 haṃsá。"
+  },
+  "ghreh-glow": {
+    "meaning": "發亮、顯現",
+    "blurb": "一般認為是 gray 背後那道微光的字根。"
+  },
+  "gheys-rage": {
+    "meaning": "憤怒、激動",
+    "blurb": "一陣情緒的顫動，變成 ghost、德語 Geist 和 aghast 裡的驚嚇。"
+  },
+  "ke-this": {
+    "meaning": "這個、這裡",
+    "blurb": "it、he、here 背後那根指人指物的手指。"
+  },
+  "kehd-hate": {
+    "meaning": "強烈情緒",
+    "blurb": "在英語是恨，在希臘文是牽掛與哀悼。"
+  },
+  "kelb-help": {
+    "meaning": "幫助",
+    "blurb": "英語 help、德語 helfen、立陶宛語 šelpti 的熱心字根。"
+  },
+  "kenk-hang": {
+    "meaning": "懸掛、搖擺",
+    "blurb": "懸著也猶豫著：hang、hinge，可能還有拉丁文 cunctari（拖延）。"
+  },
+  "kent-catch": {
+    "meaning": "捕捉、抓住",
+    "blurb": "大概是 hunt 與 hint 背後那隻手。"
+  },
+  "kewh-swell": {
+    "meaning": "膨脹、強壯",
+    "blurb": "脹大成權力：希臘文 kúrios（主），再成為 church。"
+  },
+  "klew-hear": {
+    "meaning": "聽",
+    "blurb": "聽得見的一切：listen、loud，還有 Louis 這類名字裡的名聲。"
+  },
+  "kley-lean": {
+    "meaning": "傾斜、倚靠",
+    "blurb": "歪著的東西：lean、ladder、clinic、climate。"
+  },
+  "krapo-roof": {
+    "meaning": "屋頂、遮蓋",
+    "blurb": "指頭頂那層遮蓋的古字：英語 roof、荷蘭語的船艙和斯拉夫語的天花板都與它有關。"
+  },
+  "kwei-whistle": {
+    "meaning": "嘶嘶作響、吹哨",
+    "blurb": "由聲音變成的字根：whine、whisper、whistle 都讓氣流嘶嘶通過。"
+  },
+  "kweit-bright": {
+    "meaning": "明亮、閃耀",
+    "blurb": "white、wheat 和梵語 śvetá 裡的那道光。"
+  },
+  "kom-with": {
+    "meaning": "在旁、一起",
+    "blurb": "表示相伴的小詞，是拉丁文 cum 的源頭，經日耳曼語疊音又生出 gain 和 again。"
+  },
+  "henk-bend": {
+    "meaning": "彎曲",
+    "blurb": "anchor、angle、ankle 裡的那個彎。"
+  },
+  "kemp-bend": {
+    "meaning": "彎曲",
+    "blurb": "一般認為是拉丁文 campus 的源頭，因此也通向 camp、champion 和 champagne。"
+  },
+  "kes-cut": {
+    "meaning": "切割",
+    "blurb": "切開、圍起來：拉丁文 castrum 由此而來，於是有了 castle 和英國地名裡的 Chester。"
+  },
+  "keup-hollow": {
+    "meaning": "凹洞",
+    "blurb": "酒桶、杯子、圓頂 cupola 裡的那個空心，蜂巢大概也是。"
+  },
+  "gwel-throw": {
+    "meaning": "投擲",
+    "blurb": "希臘語 bállein 背後的臂力，把 devil、parable、symbol、problem、ballistic 一一拋進英語。"
+  },
+  "dhegwh-burn": {
+    "meaning": "燃燒、溫熱",
+    "blurb": "拉丁文 febris（熱病）和 fovēre（保溫）裡的熱度，後者生出 foment。"
+  },
+  "leis-track": {
+    "meaning": "足跡、犁溝",
+    "blurb": "沿著犁溝走，有了 learn、lore 和 list；跳出犁溝，就成了 delirium（譫妄）。"
+  },
+  "dlongh-long": {
+    "meaning": "長",
+    "blurb": "日耳曼語的 long、length 和 Lent，經拉丁文的 longitude 和 prolong。"
+  },
+  "pehg-fix": {
+    "meaning": "固定、釘牢",
+    "blurb": "打進去、黏得牢的東西：pole、pale、pact、page 和 propagate。"
+  },
+  "pend-pull": {
+    "meaning": "拉、伸、紡",
+    "blurb": "拉緊的線與下墜的重物：spin、spider、pendant、pound 和 expense。"
+  },
+  "sehk-sacred": {
+    "meaning": "使神聖、立約",
+    "blurb": "拉丁文 sacer 與 sancīre 的源頭：sacred、saint、sanction、sacrifice、consecrate。"
+  },
+  "segh-hold": {
+    "meaning": "抓住、握持",
+    "blurb": "希臘文 skholḗ 給了 school 和 scholar；échein 給了 epoch 和 hectic。"
+  },
+  "ser-guard": {
+    "meaning": "看守、保護",
+    "blurb": "可能是拉丁文 servus 與 servāre 的源頭：serve、service、servant、preserve、observe。"
+  },
+  "strebh-twist": {
+    "meaning": "扭轉",
+    "blurb": "希臘文 stréphein 一支：strophe、catastrophe、apostrophe，經拉丁文又給了 strap。"
+  },
+  "telh-bear": {
+    "meaning": "承擔、舉起",
+    "blurb": "希臘文的 Atlas 與 talent；拉丁文的 tolerate 與 extol。"
+  },
+  "steg-cover": {
+    "meaning": "覆蓋",
+    "blurb": "日耳曼語的 thatch 和 deck；拉丁文 tegere 給了 tile、toga、protect、detect。"
+  },
+  "bheidh-trust": {
+    "meaning": "信賴",
+    "blurb": "bide、abide、abode；拉丁文 fidēs 給了 faith、confide、fidelity、fiancé。"
+  },
+  "eng-bend": {
+    "meaning": "關節；彎曲",
+    "blurb": "指在關節處打彎的東西：英語的 ankle、梵語的「手指」，拉丁文 angulus 通常也算在附近。"
+  },
+  "tenh-thunder": {
+    "meaning": "打雷",
+    "blurb": "天上那陣轟鳴：英語 thunder、德語 Donner、拉丁文 tonāre，也就有了 astonish、stun 和 detonate。"
+  },
+  "wal-strong": {
+    "meaning": "強壯、統治",
+    "blurb": "能把事情辦成的力量。經拉丁文 valēre 給了 value、valid、valiant、available，人名 Walter 裡掌權的部分可能也是它。"
+  },
+  "bhoso-bare": {
+    "meaning": "赤裸",
+    "blurb": "表示毫無遮蓋的老字，英語 bare、德語 bar 和俄語的「赤腳」都從它來。"
+  },
+  "bhewd-strike": {
+    "meaning": "打擊、推撞",
+    "blurb": "拳打腳推的字根，beat 和古老的大木槌 beetle 都出自它。"
+  },
+  "gwhedh-ask": {
+    "meaning": "請求、祈禱",
+    "blurb": "懇求的字根：給了英語 bid，以及原指禱告的 bead，大概還有 beg。"
+  },
+  "ni-down": {
+    "meaning": "往下",
+    "blurb": "一個表示向下的小詞，至今活在 beneath、nether 和 Netherlands 裡。"
+  },
+  "bhed-good-2": {
+    "meaning": "改善",
+    "blurb": "修修補補的字根，替 good 提供了 better 和 best。"
+  },
+  "bhleyg-shine": {
+    "meaning": "發光",
+    "blurb": "blink 和 blank 背後的一道閃光，繞經法語 blanc 又蓋成了 blanket。"
+  },
+  "bhlendh-cloud": {
+    "meaning": "使混濁、攪混",
+    "blurb": "混水的字根：攪出了 blend，也讓眼睛濁成 blind。"
+  },
+  "bhews-swell": {
+    "meaning": "鼓起、膨脹",
+    "blurb": "鼓腮吹氣的聲音，在英語裡脹成吹牛，在德語裡脹成邪惡。"
+  },
+  "bheh2g-beech": {
+    "meaning": "山毛櫸",
+    "blurb": "beech、buckwheat、拉丁文 fagus 背後的那棵樹，很可能也是 book 的來處。"
+  },
+  "bho-both": {
+    "meaning": "兩者",
+    "blurb": "指「成對的兩個」的古詞：英語 both、德語 beide，以及 ambidextrous 的 ambi-。"
+  },
+  "ud-out-2": {
+    "meaning": "向上、向外",
+    "blurb": "指方向的小詞，成了英語的 out，也躲在 but 和 about 裡。"
+  },
+  "gret-tie": {
+    "meaning": "綁、編結",
+    "blurb": "編織匠的字根，指打結與編辮，在日耳曼語裡編出了柳條筐，再編出搖籃。"
+  },
+  "swe-self": {
+    "meaning": "自己",
+    "blurb": "指「自己的」代詞，在拉丁文裡長成「讓事情變成自己的習慣」：custom 和 costume。"
+  },
+  "dheubh-deep": {
+    "meaning": "深；下沉",
+    "blurb": "往下鑽：deep、dip、dive 都出自它，俯衝的 dove 或許也是。"
+  },
+  "dhew-smoke": {
+    "meaning": "煙、霧氣、氣息",
+    "blurb": "成團升起的東西：在英語裡留下 dust，又經由腦袋起霧給了 dizzy。"
+  },
+  "dhergh-dry": {
+    "meaning": "使堅固、變硬",
+    "blurb": "爛泥曬太陽的下場：日耳曼分支把「變硬」變成了 dry 和 drought。"
+  },
+  "dhrews-fall": {
+    "meaning": "落下、崩落",
+    "blurb": "撐不住往下掉：點頭打盹成了 drowsy，滴落的血污曾造就 dreary。"
+  },
+  "dhreng-drink": {
+    "meaning": "吸入口中",
+    "blurb": "日耳曼人的「咕嚕一口」：drink、drunk 和 drench。"
+  },
+  "el-elbow": {
+    "meaning": "彎曲；手肘",
+    "blurb": "手臂的那一彎：elbow、量布的 ell，還有解剖學的 ulna。"
+  },
+  "em-level": {
+    "meaning": "相等、平坦",
+    "blurb": "一個表示「平而齊」的古詞，主要活在日耳曼語裡：even、德語 eben、荷蘭語 even。"
+  },
+  "past-firm": {
+    "meaning": "堅固",
+    "blurb": "抓緊不放：fast、fasten、steadfast，還有守戒的禁食 fast。"
+  },
+  "per-try": {
+    "meaning": "嘗試、冒險",
+    "blurb": "出去闖一闖才知道：fear、peril、experience、expert 和 pirate。"
+  },
+  "spoi-foam": {
+    "meaning": "泡沫",
+    "blurb": "水面上的浮沫，保存在 foam、spume 和 pumice 裡。"
+  },
+  "gwerh-praise": {
+    "meaning": "讚美、歡迎",
+    "blurb": "道謝與喝采的字根，經拉丁文進入英語：grace、grateful、gratis、congratulate、agree。"
+  },
+  "ghrem-floor": {
+    "meaning": "地板、底部",
+    "blurb": "指事物底下那一層的字根。到了日耳曼語，它成了我們腳下的地面和大海的底。"
+  },
+  "kob-fortune": {
+    "meaning": "好運；合適、成功",
+    "blurb": "一個走運的字根。經由古諾斯語 happ，它給了英語 hap、happy、happen 和 perhaps。"
+  },
+  "koro-army": {
+    "meaning": "戰隊、軍隊",
+    "blurb": "戰士的隊伍。它的日耳曼形式 *harjaz 藏在 harbor、harbinger，以及 Harold 這類古老人名裡。"
+  },
+  "kewh-hew": {
+    "meaning": "擊打、劈砍",
+    "blurb": "刀刃或錘子的一擊：hew（劈砍），以及被它放倒的 hay（乾草）。"
+  },
+  "kenk-joint": {
+    "meaning": "關節、腿骨",
+    "blurb": "腿後方的那個折角，給了英語 hock（飛節）和 heel。"
+  },
+  "kerdh-row": {
+    "meaning": "行列、獸群",
+    "blurb": "排成一線的東西，例如一頭跟著一頭走的牛：herd 的源頭。"
+  },
+  "en-in": {
+    "meaning": "在裡面",
+    "blurb": "表示「裡面」的小詞：英語 in、inn，拉丁文 in，希臘文 en。"
+  },
+  "yewh-broth": {
+    "meaning": "肉湯",
+    "blurb": "juice 和菜單上法文 jus 背後的那口湯鍋。"
+  },
+  "klek-cackle": {
+    "meaning": "咯咯叫、笑",
+    "blurb": "聽起來就像它的意思，留在 laugh、laughter，以及日耳曼語與斯拉夫語裡模仿鳥叫人聲的詞中。"
+  },
+  "slewp-droop": {
+    "meaning": "軟軟下垂",
+    "blurb": "一個鬆垮下垂的字根，較弱的那隻手似乎就由它得名：left。"
+  },
+  "lewgh-lie": {
+    "meaning": "說謊",
+    "blurb": "「撒謊」的 lie 和 liar 的源頭，德語 lügen 與斯拉夫語裡都有它的親戚。"
+  },
+  "slemb-droop": {
+    "meaning": "鬆軟下垂",
+    "blurb": "軟垂晃盪之物，從跛掉的腿到梵語 lamb（下垂）都是。"
+  },
+  "lewh-louse": {
+    "meaning": "蝨子",
+    "blurb": "老旅伴的老名字：louse、lice、lousy，威爾斯語 llau 是它的表親。"
+  },
+  "smeld-melt": {
+    "meaning": "融化、變軟",
+    "blurb": "東西化軟了：melt、malt，大概還有 smelt。"
+  },
+  "smer-remember": {
+    "meaning": "記掛、思念",
+    "blurb": "心思一再回頭：mourn，經拉丁文 memor 又有 memory、commemorate。"
+  },
+  "ne-not": {
+    "meaning": "不",
+    "blurb": "印歐語裡小小的「不」。在英語中它和別的字黏合，造出 never、none、nor、neither 和 not。"
+  },
+  "sner-twist": {
+    "meaning": "扭轉、束緊",
+    "blurb": "表示扭緊的字根，narrow 由此而來，snare（圈套）大概也是。"
+  },
+  "sneh-spin": {
+    "meaning": "紡線、縫紉",
+    "blurb": "針線活的字根：needle、snood，還有像繩子一樣盤繞的 adder（蝰蛇）。"
+  },
+  "kous-hear": {
+    "meaning": "聽",
+    "blurb": "日耳曼語 hear 與 hearken 的源頭；許多學者認為希臘文 akoúō 也同源，並由此生出 acoustic。"
+  },
+  "sekw-see": {
+    "meaning": "看、注意到",
+    "blurb": "see 和 sight 的字根，或許原本和「跟隨」是同一個：用眼睛跟著看。"
+  },
+  "kwei-pay": {
+    "meaning": "償付、贖罪",
+    "blurb": "為過錯付出的代價，至今活在 pain、penalty、punish 和 subpoena 裡。"
+  },
+  "peth-spread": {
+    "meaning": "張開、伸展",
+    "blurb": "手腳大張的姿勢，是拉丁文 passus（步）和英語 fathom（兩臂之長）的共同源頭。"
+  },
+  "peh-drink": {
+    "meaning": "喝",
+    "blurb": "各式各樣的杯中物：potion、poison、potable，還有希臘人的 symposium。"
+  },
+  "poti-master": {
+    "meaning": "主人、一家之主",
+    "blurb": "那位一家之主，至今活在 power、possible、potent 和 despot 裡。"
+  },
+  "kret-quick": {
+    "meaning": "快速的",
+    "blurb": "表示速度的字根，在英語裡主要靠 rather 活下來，它原本就是「更早、更快」。"
+  },
+  "rehi-wealth": {
+    "meaning": "財富、貨物",
+    "blurb": "拉丁文 rēs（事物）由它長出，連帶有了 real、reality 和 republic。"
+  },
+  "sker-bend": {
+    "meaning": "轉、彎",
+    "blurb": "彎曲的東西：拱起的背脊成了 ridge，繞成圈的是 ring。"
+  },
+  "hrewd-tear": {
+    "meaning": "扯裂",
+    "blurb": "散成碎片，到了日耳曼語裡就成了腐爛這回事。"
+  },
+  "sker-leap": {
+    "meaning": "跳、擺動",
+    "blurb": "受驚時猛然一躍，到了日耳曼語和北歐語裡變成嚇唬人。"
+  },
+  "skeh-dark": {
+    "meaning": "黑暗、陰影",
+    "blurb": "表示黑暗的古老字根，在日耳曼語裡成了 shade 和 shadow，在希臘語裡成了 skótos。"
+  },
+  "skelh-dry": {
+    "meaning": "烤乾、乾涸",
+    "blurb": "「乾掉」的字根：在英語留下淺水與淺灘，在希臘語留下「乾透的」骷髏。"
+  },
+  "skeh-gleam": {
+    "meaning": "照耀、閃爍",
+    "blurb": "閃閃發光的字根，藏在 shine、shimmer，以及曾經明亮的 sheer 背後。"
+  },
+  "skeud-shoot": {
+    "meaning": "射、拋",
+    "blurb": "猛然向前的動作：生出 shoot 與 shot，又經由「突出的角」生出 sheet。"
+  },
+  "skeu-heed": {
+    "meaning": "注意、留神",
+    "blurb": "留神觀看的字根：給了英語 show，又經拉丁文給了 caution 和 caveat。"
+  },
+  "sleib-slide": {
+    "meaning": "黏滑；滑動",
+    "blurb": "slip、slippery、slipper 背後那股滑溜的觸感。"
+  },
+  "smal-small": {
+    "meaning": "小、少",
+    "blurb": "一個小小的字根，在日耳曼語裡拉得細細的：先是窄而纖細，到英語就是「小」。"
+  },
+  "smerd-sting": {
+    "meaning": "咬、刺",
+    "blurb": "這一刺成了英語 smart、德語 Schmerz，在拉丁文 mordēre（咬）裡大概也聽得到回音。"
+  },
+  "smeug-smoke": {
+    "meaning": "冒煙",
+    "blurb": "爐灶上的煙霧，見於 smoke 和德語 Schmauch。"
+  },
+  "sneg-crawl": {
+    "meaning": "爬行、匍匐",
+    "blurb": "肚皮貼地的移動方式，替蛇和蝸牛取了名字。"
+  },
+  "sneigwh-snow": {
+    "meaning": "下雪",
+    "blurb": "英語 snow、拉丁文 nix、俄語 sneg 背後的同一場古老落雪。"
+  },
+  "sug-suck": {
+    "meaning": "吸吮",
+    "blurb": "帶著聲響的小字根，生出 suck、soak 和拉丁文 sūgere（吸）。"
+  },
+  "spen-stretch": {
+    "meaning": "拉伸、紡線",
+    "blurb": "把纖維抽拉成線的字根：spin、spider 出自它，它的延伸形還生出 span 和拉丁系的 pendulum。"
+  },
+  "spel-split": {
+    "meaning": "劈開、撕裂",
+    "blurb": "劈裂與毀壞的字根，在英語裡最後變成打翻一杯水。"
+  },
+  "sper-strew": {
+    "meaning": "撒、播種",
+    "blurb": "播種者的一揚手：英語的 spread，希臘語來的 spore、sperm、diaspora。"
+  },
+  "steu-push": {
+    "meaning": "推、撞",
+    "blurb": "粗魯的推撞字根，藏在陡峭的 steep、堵洞的 stop、口吃的 stutter 和 stepchild 的 step 裡。"
+  },
+  "stel-still": {
+    "meaning": "沉默、靜止",
+    "blurb": "安靜的字根，讓日耳曼語有了「一動不動」這個詞。"
+  },
+  "streg-taut": {
+    "meaning": "僵硬、緊繃",
+    "blurb": "拉到發硬為止：stretch，以及它的舊分詞 straight。"
+  },
+  "weyp-turn-2": {
+    "meaning": "扭轉、擺盪",
+    "blurb": "英語的 swift 和 swivel：那種咻地一轉的快動作。"
+  },
+  "tegu-thick": {
+    "meaning": "厚",
+    "blurb": "thick 與 thicket，威爾斯語 tew、德語 dick 是表親。"
+  },
+  "tenk-time": {
+    "meaning": "合宜；約定的時間",
+    "blurb": "約定的時間變成集會，集會上的事務最後變成了平凡的 thing。"
+  },
+  "ndher-under": {
+    "meaning": "在下面",
+    "blurb": "表示「下方」的古老詞：日耳曼語的 under，以及藏在 inferior、inferno 裡的拉丁文 infra。"
+  },
+  "weih-force": {
+    "meaning": "追逐、迫害",
+    "blurb": "窮追猛趕的字根，與拉丁文 vīs（力量）相連，因而牽出 violate 和 violent。"
+  },
+  "wesper-evening": {
+    "meaning": "黃昏",
+    "blurb": "日落的時辰與方位：west、拉丁文 vesper、希臘語 hésperos。"
+  },
+  "skwalo-fish": {
+    "meaning": "大魚",
+    "blurb": "大型水中生物的古名，生出 whale 和拉丁文的鯊魚 squalus。"
+  },
+  "wi-apart": {
+    "meaning": "分開",
+    "blurb": "表示兩邊分立的小詞，先變成「對抗」，又出人意料地變成 with。"
+  },
+  "widhu-tree": {
+    "meaning": "樹",
+    "blurb": "北歐一帶指木材與森林的詞，生出英語 wood 和威爾斯語 gwŷdd。"
+  },
+  "ghel-call": {
+    "meaning": "呼喊、叫",
+    "blurb": "這一聲喊在 yell 裡迴響，在 nightingale（夜裡的歌手）裡唱歌。"
+  },
+  "dhghyes-yesterday": {
+    "meaning": "昨天",
+    "blurb": "yesterday 和 yesteryear；德語 gestern、拉丁文 heri、梵語 hyás 都用同一個老字回望昨日。"
+  },
+  "sew-sip": {
+    "meaning": "吸食液體",
+    "blurb": "呼嚕呼嚕喝湯的字根，sup、sop、soup、supper 都從這裡來。"
+  },
+  "hed-hate": {
+    "meaning": "憎恨",
+    "blurb": "它生出拉丁文 odium，以及英語的 odious、annoy、ennui。"
+  },
+  "sleg-slack": {
+    "meaning": "鬆弛",
+    "blurb": "lax、relax、release 和 slack 背後那截鬆開的繩頭。"
+  },
+  "hrews-crackle": {
+    "meaning": "劈啪作響、炙烤",
+    "blurb": "火上滋滋作響的字根，傳到英語成了 roast。"
+  },
+  "bew-swell": {
+    "meaning": "吹脹、鼓起",
+    "blurb": "鼓鼓的東西：袋子、小囊、poke 和 pocket。"
+  },
+  "bhengh-thick": {
+    "meaning": "厚實、稠密",
+    "blurb": "圓實緊密的東西：團塊、疙瘩，很可能還有 bun。"
+  },
+  "bhers-point": {
+    "meaning": "尖端、硬毛",
+    "blurb": "bristle 和 brush 背後那個扎手的字根。"
+  },
+  "derg-fence": {
+    "meaning": "圍起的地塊、外緣",
+    "blurb": "從圍邊到帶邊的盾牌，再從盾牌變成靶子 target。"
+  },
+  "gher-rumble": {
+    "meaning": "隆隆作響、咕噥",
+    "blurb": "模仿喉音的字根，growl 和德語 grollen 裡都聽得見。"
+  },
+  "kelh-call": {
+    "meaning": "呼喊、召喚",
+    "blurb": "遠古草原上的一聲呼喊，回音留在 claim、council、calendar、class 裡，也留在後來變成 haul 的日耳曼語「去取來」之中。"
+  },
+  "kei-move": {
+    "meaning": "使運動",
+    "blurb": "這一下推動給了希臘語「移動」的動詞，於是有了 kinetic 和 cinema；cite、excite 背後的拉丁文 citāre 是它的表親。"
+  },
+  "mews-moss": {
+    "meaning": "苔、黴",
+    "blurb": "那層潮濕的綠絨，給了英語 moss 和 mire，又經由法語帶來 mousse，很可能還有 mushroom。"
+  },
+  "molko-pouch": {
+    "meaning": "皮囊",
+    "blurb": "一只獸皮袋子，名字或許是跟著商人四處流傳的，經法語進入英語，成了裝信的 mail。"
+  },
+  "mug-low": {
+    "meaning": "哞叫、嘟囔",
+    "blurb": "雙唇幾乎閉著發出的聲音，聽得見於拉丁文 mūgīre（牛叫），也聽得見於後來變成 mock 的日耳曼嘀咕聲。"
+  },
+  "sel-dwelling": {
+    "meaning": "住所、聚落",
+    "blurb": "安身之處：俄語村名裡的 selo、日耳曼人的廳堂，再經義大利和法國成了 salon 與 saloon。"
+  },
+  "selh-comfort": {
+    "meaning": "撫慰、施恩",
+    "blurb": "令人寬心的字根，藏在拉丁文 sōlārī 背後，於是有了 solace 和 console；silly 的古義「有福的」據說也沾了這份喜氣。"
+  },
+  "sleyd-rend": {
+    "meaning": "撕裂",
+    "blurb": "一個撕扯的字根，活在 slit 裡，繞道法蘭克語和法語之後，又落在你盤中的 slice 上。"
+  },
+  "werb-turn": {
+    "meaning": "轉、彎",
+    "blurb": "一個打轉的字根，經由日耳曼語的「包裹」，捲進了 develop 和 envelop。"
+  },
+  "wreg-track": {
+    "meaning": "追蹤、狩獵",
+    "blurb": "追逐的字根：它把船骸趕上沙灘，也讓風暴至今還能 wreak havoc。"
+  },
+  "ghred-weep": {
+    "meaning": "發聲、呼喊",
+    "blurb": "一聲呼喊變成日耳曼人的哭泣，在蘇格蘭語 greet 裡還聽得到，在 regret 裡則悶得很小聲。"
+  },
+  "keyp-mock": {
+    "meaning": "嘲弄、激怒",
+    "blurb": "愛吵架的字根：日耳曼語把它變成衝突，法語再把衝突變成匆忙。"
+  },
+  "tkei-settle": {
+    "meaning": "定居、棲息",
+    "blurb": "安頓下來的字根，給了日耳曼語「家」這個字，拐個彎又生出了 haunt。"
+  },
+  "men-tower": {
+    "meaning": "突出、聳立",
+    "blurb": "一切向上或向外突起之物的字根：拉丁文 mōns 給了 mountain、mount 和 amount，親戚們還帶來 prominent 和 eminent。"
+  },
+  "wekw-speak": {
+    "meaning": "說話",
+    "blurb": "聲音的字根：經由拉丁文 vōx 和 vocāre 傳下 voice、vocal、vocation 和 advocate，經由希臘文 épos 傳下 epic。"
+  },
+  "heks-axle": {
+    "meaning": "軸",
+    "blurb": "車輪繞著轉的那根東西：它傳下古英語 eax 和拉丁文 axis，又經由拉丁文 āla（以肩為軸擺動的翅膀）給了我們 aisle。"
+  },
+  "helh-wander": {
+    "meaning": "漫遊",
+    "blurb": "四處遊蕩的字根，到拉丁文成了散步的 ambulāre，帶出 amble 和 ambulance。"
+  },
+  "hemh-grasp": {
+    "meaning": "抓住",
+    "blurb": "伸手一抓的字根，拉丁文的「愛」和「寬大」可能都由它而來，從 amateur 到 ample。"
+  },
+  "henh-breathe": {
+    "meaning": "呼吸",
+    "blurb": "生命的氣息：拉丁文 anima、animus，以及希臘文的風 ánemos。"
+  },
+  "hep-join": {
+    "meaning": "接合、裝配",
+    "blurb": "把東西扣在一起的字根，藏在 apt、adapt、attitude，很可能還有 couple 裡。"
+  },
+  "pewg-prick": {
+    "meaning": "刺",
+    "blurb": "一戳之下，拉丁文得了小點 pūnctum，英語得了 point、puncture 和 appointment。"
+  },
+  "herk-guard": {
+    "meaning": "擋住、守護",
+    "blurb": "圈起來、擋在外的字根，藏在拉丁文 arcēre、exercise 和 arcane 裡。"
+  },
+  "tetk-build": {
+    "meaning": "製作、營造",
+    "blurb": "木匠的字根：希臘文 téktōn、梵文 tákṣan，從 architect 到 tectonic。"
+  },
+  "herg-white": {
+    "meaning": "白、閃亮",
+    "blurb": "一抹銀光，照出拉丁文 argentum、希臘文 árguros，看來還有清楚分明的 argument。"
+  },
+  "tem-cut": {
+    "meaning": "切",
+    "blurb": "希臘文把這把刀磨成 témnō，切出了 atom、anatomy 和 tome。"
+  },
+  "hew-perceive": {
+    "meaning": "感知",
+    "blurb": "用感官察覺事物：拉丁文的聽 audīre，以及帶來 aesthetic 的希臘字。"
+  },
+  "senh-achieve": {
+    "meaning": "完成、取得",
+    "blurb": "表示把事情辦成的動詞。希臘語在前面加上 auto-（自己），指親手辦事的人，authentic 就從他而來。"
+  },
+  "hewi-bird": {
+    "meaning": "鳥",
+    "blurb": "印歐語裡古老的「鳥」，保存在拉丁文 avis 中，很晚才隨 aviary 和 aviation 飛進英語。"
+  },
+  "hewh-elder": {
+    "meaning": "祖父；舅舅",
+    "blurb": "稱呼家族裡年長男性的詞，指祖父輩和母親的兄弟。拉丁文 avus 和它的暱稱形 avunculus 都由此長出。"
+  },
+  "bhug-goat": {
+    "meaning": "公山羊",
+    "blurb": "公山羊的古名。它給了英語 buck，又繞道法蘭克語和法語，生出了 butcher。"
+  },
+  "kad-fall": {
+    "meaning": "落下",
+    "blurb": "拉丁文 cadere 由此長出，羅馬人把事情的發生看成「落下」。於是有了 accident、case、chance，還有 cadence 和 cascade。"
+  },
+  "kehw-burn": {
+    "meaning": "燃燒",
+    "blurb": "希臘文 kaiein（燃燒）由它而來，給了英語 caustic，多半也經由炎熱的正午給了 calm。"
+  },
+  "klehi-hot": {
+    "meaning": "發熱",
+    "blurb": "拉丁文 caleō（我很熱）把它帶進 calorie、cauldron 和 nonchalant。"
+  },
+  "kerh-burn": {
+    "meaning": "燃燒",
+    "blurb": "一爐悶燒的火：拉丁文 carbō（木炭）給了 carbon，英語的 hearth（爐床）或許也在同一爐火邊取暖。"
+  },
+  "keh-desire": {
+    "meaning": "渴望",
+    "blurb": "嚮往與珍愛：拉丁文 cārus 給了 charity、cherish 和 caress，梵語有 kāma（愛欲），日耳曼語則有 whore。"
+  },
+  "kat-braid": {
+    "meaning": "編織、扭絞",
+    "blurb": "環環相扣、交織一起的東西：拉丁文 catēna 給了 chain、catenary 和 concatenate。"
+  },
+  "ked-yield": {
+    "meaning": "走；讓步",
+    "blurb": "拉丁文 cēdō（「走、讓路」）的源頭：換個字首，就能走過頭（exceed）、往前走（proceed）、走上來接班（succeed），或是一步也不肯讓（necessary）。"
+  },
+  "kei-settle": {
+    "meaning": "躺下、安居",
+    "blurb": "與「家、家戶」相連的字根：在拉丁文裡生出 cīvis（同住一地的公民），再有 city、civil、civic。"
+  },
+  "kent-prick": {
+    "meaning": "刺、螫",
+    "blurb": "尖尖的一戳。希臘文把它變成 kentron（刺棒、圓規尖腳），在圓的正中央留下針孔。"
+  },
+  "krey-sift": {
+    "meaning": "篩、分開",
+    "blurb": "篩子的字根。拉丁文把它搖成了決定與審判：certain、concern、crime、discern、secret 全都過過這把篩。"
+  },
+  "ghew-pour": {
+    "meaning": "傾倒、澆注",
+    "blurb": "希臘文 khéō（我傾倒）的源頭，大概也是熔鑄技藝的來歷，後來成了鍊金術和化學。"
+  },
+  "gher-gut": {
+    "meaning": "腸子、內臟",
+    "blurb": "能搓成線的內臟：希臘文 khordē、拉丁文 hernia 和英語的 yarn 都由此而來。"
+  },
+  "pleh2k-strike": {
+    "meaning": "擊打",
+    "blurb": "表示敲打的字根。在拉丁文裡它用來指哀悼捶胸，衍生出 complain、plaintiff；而一記重擊或傷口 plāga 則給了我們 plague。"
+  },
+  "spend-offer": {
+    "meaning": "奠酒獻祭",
+    "blurb": "向神明灑酒是立誓的儀式，所以這個字根在拉丁文裡變成「許諾」：sponsor、spouse、respond、correspond。"
+  },
+  "hret-roll": {
+    "meaning": "奔跑、滾動",
+    "blurb": "拉丁文「輪子」rota 的字根，至今還在 rotate、roll、round 和 control 裡轉個不停。"
+  },
+  "weik-conquer": {
+    "meaning": "戰勝",
+    "blurb": "好鬥的字根，經拉丁文 vincere 進入英語：victor、victory、convince、convict、invincible。"
+  },
+  "krep-body": {
+    "meaning": "身體",
+    "blurb": "指稱身體的古老字根。它生出拉丁文 corpus，在古英語裡則是肚腹 hrif，至今藏在 midriff 中。"
+  },
+  "gwewd-wool": {
+    "meaning": "羊毛衣物",
+    "blurb": "指毛茸茸衣物的字根，經日耳曼語走進法國衣櫥，出來時成了 coat。"
+  },
+  "koks-joint": {
+    "meaning": "關節、肢體",
+    "blurb": "指關節或肢體的字根，在拉丁文裡成了髖部 coxa，墊在下面的軟墊也由此得名。"
+  },
+  "ghrey-smear": {
+    "meaning": "抹、塗",
+    "blurb": "塗抹的動作，在希臘語裡成了施膏，生出 chrism、Christ，繞個彎還有 cream。"
+  },
+  "kweys-heed": {
+    "meaning": "留心",
+    "blurb": "把心思放上去，成了拉丁文 cūra（照料、掛慮），是 cure、curious、secure 和 sinecure 的種子。"
+  },
+  "sgwhel-stumble": {
+    "meaning": "絆跌",
+    "blurb": "一步踩空，到拉丁文成了絆倒別人的 fallere，fail、false、fault 都從這裡跌出來。"
+  },
+  "lewdh-people": {
+    "meaning": "生長；人民",
+    "blurb": "在自己人中間長大的就是自由人：拉丁文 līber（自由）和德語 Leute（人們）都在這一家。"
+  },
+  "dek-take": {
+    "meaning": "拿、接受",
+    "blurb": "人家樂意接受的就是合宜的：decent、dignity、doctor 背後的字根。"
+  },
+  "gwhen-strike": {
+    "meaning": "打擊、殺",
+    "blurb": "一記狠擊，至今留在 defend、offend 和 fence 裡。"
+  },
+  "dens-thick": {
+    "meaning": "濃密",
+    "blurb": "又擠又稠，生出拉丁文 dēnsus 和它在英語裡的一家子。"
+  },
+  "hey-allot": {
+    "meaning": "給；領受",
+    "blurb": "分給人、領自己那一份，希臘文由此做出 díaita，一套過日子的方法。"
+  },
+  "hwer-cover": {
+    "meaning": "覆蓋、關閉",
+    "blurb": "一個蓋子或一扇門：拉丁文用它表示蓋上與打開，於是有了 cover、discover、overt 和 aperture。"
+  },
+  "derk-see": {
+    "meaning": "看",
+    "blurb": "銳利而專注的目光。希臘語由它造出瞪著人的巨蛇 drákōn，後來有了 dragon、dragoon 和 rankle。"
+  },
+  "hegwh-drink": {
+    "meaning": "喝",
+    "blurb": "古老的「喝」字根，生出拉丁文 ēbrius（醉的），清醒的 sober 和爛醉的 inebriated 都靠它。"
+  },
+  "helh-drive": {
+    "meaning": "驅趕",
+    "blurb": "希臘語 elaunō（驅趕、錘打延展）的字根，一路拉長成了 elastic。"
+  },
+  "hem-take": {
+    "meaning": "拿",
+    "blurb": "拉丁文 emō 先是「拿」，後來是「買」；它的複合詞遍布英語：example、exempt、consume、presume、resume、prompt。"
+  },
+  "hers-roam": {
+    "meaning": "流動、遊蕩",
+    "blurb": "坐不住的字根：經拉丁文 errō（漫遊）生出 error、erratic 和 errant。"
+  },
+  "heghs-out": {
+    "meaning": "出、向外",
+    "blurb": "拉丁文 ex 和希臘語 ek 背後那個表示「出」的小詞，extra、extreme、strange 都靠它。"
+  },
+  "bheh2-shine": {
+    "meaning": "發光、發亮",
+    "blurb": "光與暖的字根；拉丁文 favēre 那份暖暖的善意可能就出自它，英語的 favor、favorable 由此而來。"
+  },
+  "dhehi-suckle": {
+    "meaning": "哺乳、吸吮",
+    "blurb": "嬰兒吃奶的字根。拉丁文用它造出女人、兒子、子嗣等詞，英語留下了 female、feminine、filial 和 fetus。"
+  },
+  "dhehs-god": {
+    "meaning": "神、神聖之物",
+    "blurb": "表示神聖的古詞。拉丁文把它變成 fēstus（聖日），feast、festival、fête、fiesta 都由此而來。"
+  },
+  "ghwer-wild": {
+    "meaning": "野獸",
+    "blurb": "暗處的那頭獸。在拉丁文成為 ferus，衍生 fierce、feral、ferocious；在希臘文是 thēr，繞了一大圈給出 treacle。"
+  },
+  "gwhi-thread": {
+    "meaning": "筋腱、線",
+    "blurb": "古人拿獸筋當繩線用。拉丁文 fīlum（線）把它傳給 file、filament 和 profile。"
+  },
+  "bhedh-dig": {
+    "meaning": "挖掘、刺穿",
+    "blurb": "一個拿鏟挖溝的字根：拉丁文 fodere（「挖」）由它長出，英語的 fossil 和 fosse 都是它留下的。"
+  },
+  "bhreg-smell": {
+    "meaning": "嗅、散發氣味",
+    "blurb": "一個屬於鼻子的字根：經拉丁文 frāgrāre 薰香了 fragrant 和 fragrance，又取道法語給了我們 flair。"
+  },
+  "bhrekw-cram": {
+    "meaning": "塞擠",
+    "blurb": "一個把東西塞緊的字根，一般推想它藏在拉丁文 frequēns（「擁擠的」）背後，或許也在 farcīre（「填塞」）裡。"
+  },
+  "bhreyh-cut": {
+    "meaning": "切割",
+    "blurb": "表示切割的字根，到了拉丁文磨成了弄碎與摩擦，留下 friction、friable 和 dentifrice。"
+  },
+  "bhrug-enjoy": {
+    "meaning": "使用、享用",
+    "blurb": "把東西好好享用的字根：拉丁系的 fruit、frugal，和英語本土的 brook。"
+  },
+  "bhewg-flee": {
+    "meaning": "逃跑",
+    "blurb": "逃跑的字根，保存在拉丁文 fugere 裡：refuge、refugee、fugitive、fugue。"
+  },
+  "bhewg-enjoy": {
+    "meaning": "享用、有用",
+    "blurb": "原指受益、有用，拉丁文轉成履行職務：function、perfunctory、defunct。"
+  },
+  "gehw-rejoice": {
+    "meaning": "歡喜",
+    "blurb": "表示歡喜的古老字根，在拉丁文裡成了 gaudium，生出 joy、enjoy、rejoice 和 gaudy。"
+  },
+  "ghredh-walk": {
+    "meaning": "行走",
+    "blurb": "一步跨出去，成了拉丁文的 gradus 和 gradī：台階、年級與度數，向前的 progress、衝著人去的 aggression，還有走進鍋裡的 ingredient。"
+  },
+  "ghers-bristle": {
+    "meaning": "毛髮豎立",
+    "blurb": "汗毛倒豎的字根：它生出拉丁文 horrēre，帶來 horror、horrid 和 abhor。"
+  },
+  "ye-throw": {
+    "meaning": "投擲",
+    "blurb": "拉丁文 iacere（「扔」）由它而來，在英語裡撒下 jet、object、subject、project 和 injection。"
+  },
+  "heym-copy": {
+    "meaning": "模仿",
+    "blurb": "摹本的字根：拉丁文 imāgō 與 imitārī 帶來 image、imagine 和 imitate。"
+  },
+  "bhleu-flow": {
+    "meaning": "鼓脹、滿溢",
+    "blurb": "一個水勢滿到溢出來的字根。經由拉丁文 fluere，流出了 fluid、fluent、flux、像河水般灌入的 influence，以及曾被怪到星星頭上的 influenza。"
+  },
+  "hyew-law": {
+    "meaning": "正當、有約束力的法",
+    "blurb": "拉丁文 iūs（「法」）的字根。它給了英語 just、justice、jury、judge、perjury，前面加個「不」就成了 injury。"
+  },
+  "glakt-milk": {
+    "meaning": "奶",
+    "blurb": "一個古老而爭議頗多的「奶」字，流進拉丁文 lac 與希臘文 gala，於是有了 lettuce、lactose 和 galaxy。"
+  },
+  "lehp-shine": {
+    "meaning": "發光",
+    "blurb": "一閃的亮光，讓希臘人有了「火把」，也讓英語有了 lamp 和 lantern。"
+  },
+  "lewh-wash": {
+    "meaning": "洗",
+    "blurb": "水流過皮膚與布料：拉丁文 lavāre，以及英語的 laundry、lavatory 和 lather。"
+  },
+  "leyg-bind": {
+    "meaning": "綁、繫",
+    "blurb": "ally、league、oblige、rely、liable 背後的那個繩結，ligament 和 alloy 也綁在上頭。"
+  },
+  "wleykw-wet": {
+    "meaning": "流動、潤濕",
+    "blurb": "濕漉漉的字根，讓拉丁文有了「液體」與「清澈」之詞：liquid、liquor、liqueur。"
+  },
+  "tlokw-speak": {
+    "meaning": "說話",
+    "blurb": "拉丁文 loquī 的源頭，在 eloquent、colloquial、soliloquy 裡都聽得見。"
+  },
+  "leh2w-gain": {
+    "meaning": "獲取、贏得",
+    "blurb": "拉丁文 lucrum（利潤）的老根，lucre、lucrative 和德語的工資 Lohn 都靠它進帳。"
+  },
+  "leyd-play": {
+    "meaning": "玩耍",
+    "blurb": "一般認為是拉丁文 lūdere 背後的字根：illusion、prelude、ludicrous 和 Ludo 都在玩。"
+  },
+  "perh-provide": {
+    "meaning": "供給、產出",
+    "blurb": "它生出拉丁文 parāre（準備），藏在 prepare、apparatus 和 parade 裡。"
+  },
+  "men-stay": {
+    "meaning": "停留",
+    "blurb": "賴著不走的字根：mansion、manor、remain、permanent。"
+  },
+  "meh-timely": {
+    "meaning": "美好、合時",
+    "blurb": "指「來得正是時候」的字根。它熟成為拉丁文 mātūrus，又在晨曦女神 Matuta 身上破曉，後面跟著 matins 和 matinée。"
+  },
+  "mend-fault": {
+    "meaning": "身體缺陷、毛病",
+    "blurb": "指瑕疵的字根。拉丁文 mendum 是抄寫筆誤，把它除掉就有了 amend、emend 和 mend；乞丐 mendīcus 則留住了那個缺陷。"
+  },
+  "mems-flesh": {
+    "meaning": "肉",
+    "blurb": "一個指肉的古詞。哥德語原樣保留為 mimz，拉丁文則把它塑成 membrum（「肢體」），生出 member、membrane 和 dismember。"
+  },
+  "mesg-dip": {
+    "meaning": "浸、沉",
+    "blurb": "指沒入水中的字根。在拉丁文成了 mergere，帶來 merge、emerge、submerge 和 immerse；梵語則用它說潛水。"
+  },
+  "smer-allot": {
+    "meaning": "分配、派給一份",
+    "blurb": "講「份額」的字根。希臘文 méros 是一部分，拉丁文 merēre 是掙到自己那一份，給了英語 merit 和 meritorious。"
+  },
+  "mer-gleam": {
+    "meaning": "閃爍、發光",
+    "blurb": "指光影閃動的字根，在希臘文 marmaírō（「閃耀」）裡聽得見。拉丁文 merus（清亮、不摻雜）一路傳到英語，成了 mere。"
+  },
+  "hmeygw-change": {
+    "meaning": "改變",
+    "blurb": "表示改變、換地方的字根。拉丁文拿它造出 migrate，希臘文造出 ameibein，後人又用來命名變來變去的 amoeba。"
+  },
+  "mey-small": {
+    "meaning": "小",
+    "blurb": "「小」的字根：拉丁文的 minor、minus、minuere，由此長出 minute、menu，還有意想不到的 minister。"
+  },
+  "smey-laugh": {
+    "meaning": "笑、歡喜",
+    "blurb": "一抹笑意睜大成了驚奇。日耳曼語留住了 smile，拉丁文則變出 mīrus（「奇妙」），藏在 miracle 和 mirror 背後。"
+  },
+  "meyth-exchange": {
+    "meaning": "交換",
+    "blurb": "交換變成給出，給出變成放手，拉丁文 mittere 最後成了「送」，推動著 mission、message 和 permit。"
+  },
+  "mew-mum": {
+    "meaning": "閉嘴、悶哼",
+    "blurb": "閉著嘴發出的聲音，生出拉丁文 mūtus（啞的）和希臘文 myein（閉合），後者是 mystery 的起點。"
+  },
+  "nepot-nephew": {
+    "meaning": "孫子、姪甥",
+    "blurb": "稱呼晚輩親屬的古詞，藏在 nephew、niece 和 nepotism 裡。"
+  },
+  "nek-perish": {
+    "meaning": "消亡、消失",
+    "blurb": "死亡與傷害的字根，經拉丁文 nocēre（傷害）進入 innocent、noxious 和 nuisance。"
+  },
+  "ney-shine": {
+    "meaning": "發光",
+    "blurb": "一道光澤，拉丁文把它變成 nitidus（閃亮的），再變出 neat 和 net profit 的 net。"
+  },
+  "sneh-flow": {
+    "meaning": "流淌、漂游",
+    "blurb": "表示流動與漂浮的古老字根。一個意為「出奶」的近親，被認為藏在拉丁文 nūtrīre 背後，也就藏在 nurse、nourish、nutrition 背後。"
+  },
+  "nem-allot": {
+    "meaning": "分配；拿取",
+    "blurb": "分派與領取自己那一份：拉丁文 numerus、希臘文 nemein 和 nomos、德語 nehmen，還有英語的 number、nimble、numb。"
+  },
+  "hed-smell": {
+    "meaning": "發出氣味",
+    "blurb": "拉丁文 odor、olēre 和希臘文 ozein 的字根，飄進了 odor、olfactory、redolent 和 ozone。"
+  },
+  "hep-grab": {
+    "meaning": "抓取、得到",
+    "blurb": "原是伸手一抓，到拉丁文裡講究起來，變成挑選：opt、option 和 adopt。"
+  },
+  "hoh-mouth": {
+    "meaning": "嘴",
+    "blurb": "拉丁文 ōs（嘴）張開成了門與看門人：oral，以及經由 ōstium（門口）而來的 usher。"
+  },
+  "pehn-cloth": {
+    "meaning": "織物",
+    "blurb": "一塊碎布，後來成了嵌板與窗玻璃（pane），在日耳曼語裡則是旗子般的風向標 vane。"
+  },
+  "pel-gray": {
+    "meaning": "灰白",
+    "blurb": "灰燼與失血臉龐的顏色：pale、pallid 和 pallor。"
+  },
+  "perh-grant": {
+    "meaning": "賜予、產出",
+    "blurb": "表示供給與產出的字根。到了拉丁文長成 parāre（備妥）、parere（生育），很可能還有 pars（一份），讓英語裝滿了 parent、part、party 和 preparation。"
+  },
+  "peh1-hurt": {
+    "meaning": "傷害",
+    "blurb": "表示痛苦的字根，拉丁文 patī（受苦）大概由此而來，帶出 passion、patience、compassion 一大家子；日耳曼語這邊則有 fiend，本來只是「仇敵」。"
+  },
+  "kwendh-suffer": {
+    "meaning": "受苦、忍受",
+    "blurb": "一般認為是希臘文 páskhō 和 páthos 的源頭，至今活在 pathetic、sympathy、empathy 和 pathology 裡。"
+  },
+  "peh2w-strike": {
+    "meaning": "敲打",
+    "blurb": "表示擊打的字根。拉丁文 pavīre（把地面夯平）給了英語 pave 和 pavement。"
+  },
+  "pel-drive": {
+    "meaning": "打、驅趕、推",
+    "blurb": "充滿敲打與推擠的字根。經拉丁文 pellere，它推動了 compel、expel、propel，也還在你的脈搏裡敲著。"
+  },
+  "pewh-purify": {
+    "meaning": "潔淨、淨化",
+    "blurb": "一個關於洗淨的字根。拉丁文用它造出表示純淨的詞，據一種說法，也造出了 pius（對神明恭敬盡責）。"
+  },
+  "peik-paint": {
+    "meaning": "做記號、上色",
+    "blurb": "留下顯眼的記號，不論是刻、是繡還是塗；拉丁文的圖畫與顏料都從這裡長出來。"
+  },
+  "pleh-strike": {
+    "meaning": "擊打",
+    "blurb": "重重一擊的字根：拉丁文的傷口、希臘文的打擊、送葬者捶打的胸口，都出自它。"
+  },
+  "kwei-pile": {
+    "meaning": "堆疊、收集",
+    "blurb": "把東西一層層疊好，在希臘語裡成了「製造」，所以詩人原本就是個製作者。"
+  },
+  "tpel-fort": {
+    "meaning": "堡壘、要塞",
+    "blurb": "山頭上築牆的據點長成希臘城邦 pólis，politics、policy 和 police 都從這座城裡走出來。"
+  },
+  "lew-dirt": {
+    "meaning": "污泥、穢物",
+    "blurb": "一個指爛泥的古老詞根，被拉丁文抹成了 polluō（「玷污」）。"
+  },
+  "prek-ask": {
+    "meaning": "詢問、請求",
+    "blurb": "一個表示「開口要」的字根。到了拉丁文成為哀求和禱告（pray、prayer、precarious）；到了日耳曼語支則是單純發問，如德語 fragen、荷蘭語 vragen。"
+  },
+  "per-strike": {
+    "meaning": "擊打、壓迫",
+    "blurb": "一個表示敲打推擠的字根。經由拉丁文 premere（「壓」），給了英語 press、print、express、impress、depress 和 oppress。"
+  },
+  "steup-strike": {
+    "meaning": "推、擊",
+    "blurb": "一個結結實實敲一下的字根。到了希臘語，敲打留下印痕，印痕變成模子，模子再給了英語 type、typical 和 prototype。"
+  },
+  "pel-dust": {
+    "meaning": "塵、麵粉",
+    "blurb": "管最細顆粒的字根：拉丁文用它造出 pulvis（塵土）和 pollen（細麵粉），英語因而有 powder、pollen 和 pulverize。"
+  },
+  "kweht-shake": {
+    "meaning": "搖晃",
+    "blurb": "表示晃動、震盪的字根。經拉丁文 quatere 一路搖進了 concussion、percussion、discuss、rescue 和 quash。"
+  },
+  "kwes-sigh": {
+    "meaning": "噴氣、嘆息",
+    "blurb": "帶著氣音的字根。一般認為英語的 wheeze（喘鳴）出自它；經拉丁文 querī（抱怨），又有了 quarrel 和 querulous。"
+  },
+  "hrep-snatch": {
+    "meaning": "抓取、搶奪",
+    "blurb": "出手就抓的字根。經拉丁文 rapere，捲走了 rapid、rapture、rapacious、raptor 和 ravenous。"
+  },
+  "hreh-thin": {
+    "meaning": "鬆散、稀薄",
+    "blurb": "指鬆脆、散開之物的字根，一般認為是拉丁文 rārus 的源頭，也就有了 rare 和 rarity。"
+  },
+  "rep-creep": {
+    "meaning": "爬行",
+    "blurb": "貼著肚皮緩緩移動：拉丁文 rēpere 和它的爬蟲類 reptile。"
+  },
+  "werh-speak": {
+    "meaning": "說話",
+    "blurb": "鄭重開口：希臘的 rhetor，大概還有 word 和 verb 一家。"
+  },
+  "hrewh-roar": {
+    "meaning": "喊叫、咆哮",
+    "blurb": "聽聲取名的一個音，至今還在 rumor 裡嗡嗡作響。"
+  },
+  "sel-jump": {
+    "meaning": "彈跳",
+    "blurb": "這一跳落在拉丁文 salīre 上，於是有了 insult、assault、salient、somersault 和 sauté。"
+  },
+  "tek-rule": {
+    "meaning": "取得支配權",
+    "blurb": "波斯文「國王」šāh 的字根，一盤棋把它帶成了 check、chess、cheque 和 exchequer。"
+  },
+  "skreybh-scratch": {
+    "meaning": "刮劃",
+    "blurb": "這一道刮痕成了拉丁文 scrībere（書寫），讓英語滿是 scribe、script、description 和 prescription。"
+  },
+  "ser-bind": {
+    "meaning": "綁、串連",
+    "blurb": "把東西串成一串的字根：拉丁文 serere 給了 series、insert，把連結解開就成了 desert。"
+  },
+  "seyl-still": {
+    "meaning": "靜止、安靜",
+    "blurb": "形容無風平靜的字根，經拉丁文 silēre 給了 silence 和 silent。"
+  },
+  "srebh-sip": {
+    "meaning": "啜飲、吸入",
+    "blurb": "一個聲音像動作本身的字根。它的拉丁分支 sorbēre（「吸下」）給了英語 absorb。"
+  },
+  "speh-stretch": {
+    "meaning": "拉伸、牽引",
+    "blurb": "把東西拉長的字根。拉丁文 spatium（一段土地或時間）後來長成 space 和 spacious。"
+  },
+  "spey-point": {
+    "meaning": "尖端",
+    "blurb": "指細長尖銳之物。拉丁文先拿它叫荊刺，再叫脊梁，英語的 spine 由此而來。"
+  },
+  "sper-twist": {
+    "meaning": "扭轉",
+    "blurb": "表示盤繞纏捲的字根，希臘語的「盤圈」由此生出，後來給了我們 spiral。"
+  },
+  "speys-breathe": {
+    "meaning": "吹、呼吸",
+    "blurb": "大概是模仿呼氣聲而來。經拉丁文 spīrāre，吹進了 spirit、inspire、aspire 和 conspire。"
+  },
+  "splend-shine": {
+    "meaning": "發光、顯明",
+    "blurb": "表示明亮光芒的字根，拉丁文化為 splendēre，英語得到 splendid 和 splendor。"
+  },
+  "stomn-mouth": {
+    "meaning": "嘴",
+    "blurb": "表示嘴或口鼻部的古老詞。希臘語把它變成 stóma，stomach 以及 stoma（造口、氣孔）等醫學和生物學詞彙都由此而來。"
+  },
+  "slehgw-take": {
+    "meaning": "抓、拿",
+    "blurb": "表示一把抓住的字根。希臘語把它變成 λαμβάνω（「我拿」），藏在 syllable、epilepsy 和 dilemma 裡；英語的 latch（門閂）可能也是它的後代。"
+  },
+  "tehg-touch": {
+    "meaning": "觸碰、抓取",
+    "blurb": "拉丁文 tangere 背後的字根。它貫穿 tangent、contact 和 intact，又經由 taxāre（「摸弄估量」）走進 tax、task 和 taste。"
+  },
+  "teks-weave": {
+    "meaning": "編織、製作",
+    "blurb": "表示交織成形的字根。拉丁文 texō（「我編織」）給了 text 和 textile，織機上的經線 tēla 則藏在 subtle 裡。"
+  },
+  "tres-tremble": {
+    "meaning": "顫抖",
+    "blurb": "恐懼時的那一陣哆嗦。拉丁文把它變成 terrēre（「使人發抖」），生出 terror、terrible、terrific 和 deter。"
+  },
+  "terkw-twist": {
+    "meaning": "轉、扭",
+    "blurb": "經由拉丁文 torqueō，這個字根一路扭進了 torch、torment、torture、torque 和 distort。"
+  },
+  "trem-shake": {
+    "meaning": "顫抖",
+    "blurb": "一陣哆嗦經由拉丁文 tremō 傳進 tremble、tremor、tremolo 和 tremendous。"
+  },
+  "trep-turn": {
+    "meaning": "轉",
+    "blurb": "希臘語把這個「轉」做成 tropḗ，成了 trophy、tropic 和 trope 的源頭。"
+  },
+  "heyt-fetch": {
+    "meaning": "帶走、取來",
+    "blurb": "據說拉丁文的日常動詞 ūtī（「使用」）就從這個字根長出來，英語的 use、usual、utensil、utility 和 abuse 都是它的後代。"
+  },
+  "wehdh-go": {
+    "meaning": "行走、前進",
+    "blurb": "一個大步向前的字根：日耳曼語從它得到 wade（涉水），拉丁文得到 vādere，至今仍在 invade、evade 和 pervade 裡邁步。"
+  },
+  "weh-true": {
+    "meaning": "真實、可信",
+    "blurb": "表示可以信賴之真實的字根。拉丁文 vērus 給了英語 very、verify、verdict 和 verity；德語 wahr 至今就是「真的」。"
+  },
+  "wel-roll": {
+    "meaning": "轉、滾",
+    "blurb": "一個打滾的字根：拉丁文 volvere 生出 revolve、involve、volume 和 revolution，英語 wallow 是表親。"
+  },
+  "gwerh-swallow": {
+    "meaning": "吞嚥、吞食",
+    "blurb": "拉丁文 vorāre 背後那個大口吞嚥的字根：devour、voracious、carnivore、herbivore。"
+  },
+  "wegwh-vow": {
+    "meaning": "許願、鄭重承諾",
+    "blurb": "拉丁文 vovēre（「許願」）由此而來，給了英語 vow、vote、votive、devote 和 devout。"
+  },
+  "heyos-bronze": {
+    "meaning": "銅、青銅"
+  },
+  "het-go": {
+    "meaning": "行走"
+  },
+  "bak-staff": {
+    "meaning": "棍、杖",
+    "blurb": "指木釘或棍棒的古老詞根，在拉丁文是手杖 baculum，在希臘文是拐杖 baktēría，最後讓科學界有了桿狀的 bacteria。"
+  },
+  "khem-curve": {
+    "meaning": "彎曲",
+    "blurb": "指拱起之物的字根。經伊朗語和希臘語傳到拉丁文成為 camera（拱頂房間），於是有了 chamber 和 camera。"
+  },
+  "kel-drive": {
+    "meaning": "驅趕",
+    "blurb": "牧人催趕牲口的字，替拉丁文生出了「迅速」一詞。"
+  },
+  "kens-announce": {
+    "meaning": "宣告、申明",
+    "blurb": "鄭重地大聲說出來：梵文的頌讚和羅馬人申報身分財產都聽得見它。"
+  },
+  "skop-strike": {
+    "meaning": "敲擊、劈砍",
+    "blurb": "斧頭落下的那一聲，在希臘文裡把句子劈成一小塊一小塊。"
+  },
+  "keh-sharpen": {
+    "meaning": "磨尖",
+    "blurb": "磨刀石字根：拉丁文的磨刀石 cōs、頭腦銳利的 catus 由它而來，希臘文那個尖尖的 kônos 大概也是，於是有了 cone 和 conifer。"
+  },
+  "kerh-mix": {
+    "meaning": "混合",
+    "blurb": "希臘調酒缽的字根：在 krater 裡攪和酒與水，也在 idiosyncrasy 裡調出一個人的怪脾氣。"
+  },
+  "gwelbh-womb": {
+    "meaning": "子宮",
+    "blurb": "子宮字根：在希臘語裡替會胎生的海豚命名，也稱呼同母所生的兄弟，Philadelphia 即由此來。"
+  },
+  "bhleyg-strike": {
+    "meaning": "擊打",
+    "blurb": "conflict、afflict、inflict 裡至今聽得見的那一記重擊。"
+  },
+  "hews-draw": {
+    "meaning": "汲水、舀取",
+    "blurb": "舀水的古老動作。拉丁文汲乾一口井，就有了 exhaust。"
+  },
+  "yeh-go": {
+    "meaning": "行走、前往",
+    "blurb": "走過去的古老字根。拉丁人把通道叫 iānus，守門的神與門房都由此得名。"
+  },
+  "stel-put": {
+    "meaning": "放置、安放",
+    "blurb": "把東西放在它的位置上：拉丁文 locus 可能由此而來，local、location、allocate 也跟著落地。"
+  },
+  "yek-speak": {
+    "meaning": "說、發聲",
+    "blurb": "表示「說話」的古老動詞，到拉丁文 iocus 時變得愛鬧著玩，成了 joke 的源頭。"
+  },
+  "herbh-bereft": {
+    "meaning": "易手、轉歸他人",
+    "blurb": "人與物換了主人的字根：失親的孩子、留下的遺產，在斯拉夫語裡還有苦役工，robot 一詞便由此而來。"
+  },
+  "ken-begin": {
+    "meaning": "興起、開始",
+    "blurb": "表示「剛冒出來」的字根。它在拉丁文 recēns 裡留下新鮮，在希臘文 kainos 裡留下「新」，地質年代名稱裡的 -cene 就出自後者。"
+  },
+  "hreyg-bind": {
+    "meaning": "綑綁",
+    "blurb": "綁到動彈不得：拉丁文把「綑綁」變成了「僵硬」，於是有了 rigid 和 rigor。"
+  },
+  "hrey-count": {
+    "meaning": "數算、仔細遵行",
+    "blurb": "一步步仔細清點：一邊長出拉丁人的儀式，另一邊長出希臘人的算術。"
+  },
+  "drem-run": {
+    "meaning": "奔跑",
+    "blurb": "一個奔跑的字根，希臘語存作 drómos（賽跑、跑道）：它繞著 hippodrome 轉，馱著 dromedary，也讓症狀一齊奔成 syndrome。"
+  },
+  "tehg-order": {
+    "meaning": "整頓、排列",
+    "blurb": "一個讓事物各就各位的字根。希臘人用 tássō 排兵列陣，後來生出 tactics、syntax 和 taxonomy。"
+  },
+  "wemh-vomit": {
+    "meaning": "噴吐、嘔吐",
+    "blurb": "拉丁文 vomere 與希臘文 emeō 的源頭：給了 vomit，據說也給了催吐的 emetic。"
+  },
+  "welh-wound": {
+    "meaning": "擊打、傷害",
+    "blurb": "一般認為是拉丁文 vulnus（傷口）的源頭，vulnerable 和 invulnerable 由此而來。"
+  },
+  "yehs-gird": {
+    "meaning": "束腰",
+    "blurb": "繫腰帶的字根：希臘文 zōnē 給了 zone，zōstēr 則成了纏腰疱疹 zoster 的名字。"
+  },
+  "dreh-tread": {
+    "meaning": "踩踏、奔走",
+    "blurb": "腳踏實地的字根：日耳曼語的 tread，以及踩出來、後來變成買賣的 trade。"
+  },
+  "bhreus-break": {
+    "meaning": "打破",
+    "blurb": "嘎吱作響的字根：日耳曼人的「壓碎」和凱爾特人的「砸破」，在英語的 bruise 裡又碰了頭。"
+  },
+  "bhergh-high": {
+    "meaning": "高；山丘",
+    "blurb": "指高處的字根：日耳曼語的 berg 和 barrow，從冰之山到亡者頭上的土丘。"
+  },
+  "ey-this": {
+    "meaning": "這一個、他",
+    "blurb": "一個小小的指示詞，變成拉丁文 is 和 idem，因而藏在 identity 和 identical 背後。"
+  },
+  "las-weak": {
+    "meaning": "虛弱、鬆弛",
+    "blurb": "表示癱軟的字根，出現在日耳曼語形容無力、懶散的詞裡，lazy 就是其中之一。"
+  },
+  "lent-supple": {
+    "meaning": "柔軟、柔韌",
+    "blurb": "嫩木的柔韌：給了拉丁文 lentus（緩慢）、英語的 lithe 和 linden，還有 relent。"
+  },
+  "smewg-creep": {
+    "meaning": "爬行、鑽過",
+    "blurb": "扭身鑽進窄處的動作，藏在 smuggle 和套頭穿的 smock 裡。"
+  },
+  "ghalgh-rod": {
+    "meaning": "長桿、木柱",
+    "blurb": "一根細長的棍子：到了日耳曼語裡，既是 gauge 背後的量桿，也是絞刑架 gallows 的橫木。"
+  },
+  "helut-bitter": {
+    "meaning": "苦味；麥酒",
+    "blurb": "一種讓人皺臉的味道：釀出了英語的 ale，也結晶成拉丁文 alūmen（明礬），鋁的名字就從這裡來。"
+  },
+  "kapro-goat": {
+    "meaning": "公羊、雄獸",
+    "blurb": "一頭活蹦亂跳的公獸：在拉丁文是山羊 caper，在希臘語是野豬 kápros。拉丁那隻羊至今還在 caper、Capricorn 和 cab 裡蹦跳。"
+  },
+  "drem-sleep": {
+    "meaning": "睡",
+    "blurb": "拉丁文 dormīre 背後那個昏昏欲睡的字根，給英語留下了 dormitory、dormant 和 dormer。"
+  },
+  "srig-cold": {
+    "meaning": "寒冷、霜凍",
+    "blurb": "一個讓人打哆嗦的字根：希臘文 rhîgos（寒顫）和拉丁文 frīgus 都出自它，frigid 與 refrigerator 裡的寒氣也是。"
+  },
+  "wrey-tear": {
+    "meaning": "撕、扯",
+    "blurb": "刮和撕的動作後來變成了書寫：write 由此而來，德語的 reißen（撕裂）也是。"
+  },
+  "skerbh-shrivel": {
+    "meaning": "扭轉、皺縮",
+    "blurb": "一個蜷曲起皺的字根，蝦子 shrimp 就因為看起來縮成一團而得名。"
+  },
+  "spley-split": {
+    "meaning": "劈開、接合",
+    "blurb": "一個把東西分成股的字根，藏在 split 裡，也藏在水手把繩股重新接起的 splice 裡。"
   }
 }

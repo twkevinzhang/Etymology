@@ -779,5 +779,186 @@
     "story": "Coined by the English anatomist Richard Owen in 1842 for the giant fossil reptiles then being dug up in England: deinos (terrible, fearfully great) + sauros (lizard). Dinosaurs aren't lizards at all, and their closest living relatives are birds.",
     "usage": [[1842, 1], [1900, 15], [1950, 35], [1993, 100], [2020, 85]],
     "tags": ["animals", "science"]
+  },
+  {
+    "id": "church", "word": "church", "pos": "noun", "gloss": "a building for Christian worship; a Christian community", "origin": "grc-koi", "first": 900, "root": "kewh-swell",
+    "path": [
+      {"lang": "ine-pro", "form": "*ḱewh₁-", "meaning": "to swell, to be strong", "year": -4000},
+      {"lang": "grc", "form": "κύριος (kúrios)", "meaning": "lord, master", "year": -400},
+      {"lang": "grc-koi", "form": "κυριακόν (kuriakón)", "meaning": "the Lord’s (house)", "year": 300},
+      {"lang": "gmw-pro", "form": "*kirikā", "year": 400},
+      {"lang": "ang", "form": "ċiriċe", "year": 900},
+      {"lang": "enm", "form": "chirche", "year": 1200},
+      {"lang": "en", "form": "church", "year": 1500}
+    ],
+    "story": "A church is “the Lord’s house”: Greek Christians called it kuriakón, from kúrios, a master swollen with power. Germanic tribes picked up the word early, perhaps while still pagans eyeing, and raiding, these buildings. Scots kept the hard form kirk, while worshippers still chant Kyrie eleison, “Lord, have mercy”. French and Italian went another way, with église and chiesa, from the word for an assembly.",
+    "usage": [[900, 60], [1300, 80], [1600, 95], [1850, 100], [1950, 75], [2020, 55]],
+    "tags": ["religion", "places"], "related": ["lord", "swell"]
+  },
+  {
+    "id": "ceramic", "word": "ceramic", "pos": "adjective", "gloss": "made of clay or similar material hardened by heat", "origin": "grc", "first": 1850,
+    "path": [
+      {"lang": "grc", "form": "κέραμος (kéramos)", "meaning": "potter's clay; an earthenware jar", "year": -700},
+      {"lang": "grc", "form": "κεραμικός (keramikós)", "meaning": "of pottery", "year": -400},
+      {"lang": "en", "form": "ceramic", "year": 1850}
+    ],
+    "story": "Kéramos was potter’s clay, and Athens had a whole district of people with it under their nails: the Kerameikos, where painted vases were turned out beside the city’s most famous cemetery. Some Greeks said it was named after a hero, Keramos, son of Dionysus, god of wine jars. Victorians revived the adjective around 1850, and it now covers knives, hip joints and the heat tiles of spacecraft.",
+    "usage": [[1850, 8], [1880, 25], [1920, 45], [1960, 80], [1990, 100], [2020, 90]],
+    "tags": ["art", "technology"]
+  },
+  {
+    "id": "technology", "word": "technology", "pos": "noun", "gloss": "the use of scientific knowledge to make tools, machines and systems", "origin": "grc", "first": 1612, "root": "tetk-build",
+    "path": [
+      {"lang": "ine-pro", "form": "*tetḱ-", "meaning": "to fashion, to build", "year": -4000},
+      {"lang": "grc", "form": "τέχνη (tékhnē)", "meaning": "art, craft, skill", "year": -700},
+      {"lang": "grc", "form": "τεχνολογία (tekhnología)", "meaning": "a systematic treatment of an art, especially grammar", "year": -50},
+      {"lang": "en", "form": "technology", "year": 1612}
+    ],
+    "story": "To a Greek, tekhnología was no gadget but a lecture: the rules of an art such as grammar, laid out in order. English scholars used it that way in the 1600s. In 1829 the Harvard teacher Jacob Bigelow put it on the cover of his Elements of Technology, about practical inventions, and in 1861 Massachusetts chartered an Institute of Technology. Now it means the phone in your hand. Tékhnē, skilled making, also sits inside architect.",
+    "usage": [[1612, 2], [1800, 6], [1870, 15], [1940, 45], [1980, 85], [2020, 100]],
+    "tags": ["technology", "science"], "related": ["technological"]
+  },
+  {
+    "id": "energetic", "word": "energetic", "pos": "adjective", "gloss": "full of energy; lively and active", "origin": "grc", "first": 1651, "root": "werg-work",
+    "path": [
+      {"lang": "ine-pro", "form": "*werǵ-", "meaning": "to do, to work", "year": -4000},
+      {"lang": "grc", "form": "érgon", "meaning": "work, deed", "year": -750},
+      {"lang": "grc", "form": "energós", "meaning": "at work, active", "year": -500},
+      {"lang": "grc", "form": "energētikós", "meaning": "able to act, effective", "year": -300},
+      {"lang": "en", "form": "energetic", "year": 1651}
+    ],
+    "story": "Greek energós was someone “in work”, busy at the job rather than resting. Aristotle built energeia on it to separate the builder actually building from one who merely could. English energetic began in that bookish vein, meaning effective or operative, before bouncing into gyms and nurseries to describe puppies and toddlers. Its cousin is plain English work, from the same ancient root.",
+    "usage": [[1651, 10], [1750, 30], [1850, 85], [1900, 100], [1960, 75], [2020, 70]],
+    "tags": ["science", "philosophy", "work"], "related": ["energy", "work"]
+  },
+  {
+    "id": "archaeology", "word": "archaeology", "pos": "noun", "gloss": "the study of the human past through the things people left behind", "origin": "grc", "first": 1607,
+    "path": [
+      {"lang": "grc", "form": "ἀρχή", "meaning": "beginning", "year": -700},
+      {"lang": "grc", "form": "ἀρχαῖος", "meaning": "from the beginning, ancient", "year": -500},
+      {"lang": "grc", "form": "ἀρχαιολογία", "meaning": "talk of ancient things", "year": -390},
+      {"lang": "en", "form": "archaeology", "meaning": "ancient history", "year": 1607}
+    ],
+    "story": "Archaeology started as talk, not digging. In a dialogue of Plato’s, the show-off Hippias says the Spartans love to hear archaiologia: who descended from which hero and how cities were founded. English used it for ancient history until the 1800s, when trowels took over from tale-tellers. Its first half, arkhē, “beginning” and also “rule”, turns up again in archive and monarch.",
+    "usage": [[1607, 5], [1750, 10], [1850, 50], [1920, 80], [1970, 90], [2020, 100]],
+    "tags": ["science", "meaning-shift"], "related": ["archive", "monarch"]
+  },
+  {
+    "id": "autonomy", "word": "autonomy", "pos": "noun", "gloss": "the right or power to govern yourself", "origin": "grc", "first": 1623, "root": "nem-allot",
+    "path": [
+      {"lang": "ine-pro", "form": "*nem-", "meaning": "to allot; to take", "year": -4000},
+      {"lang": "grc", "form": "νέμω", "meaning": "to deal out", "year": -700},
+      {"lang": "grc", "form": "νόμος", "meaning": "custom, law", "year": -600},
+      {"lang": "grc", "form": "αὐτονομία", "meaning": "living under one’s own laws", "year": -450},
+      {"lang": "en", "form": "autonomy", "year": 1623}
+    ],
+    "story": "Join autós, “self”, to nómos, “law”, from a verb for dealing out shares. Greek cities prized autonomía, keeping their own laws while bigger powers loomed. Sophocles gave the idea a face: the chorus tells Antigone, who buried her brother against the king’s decree, that autonomos, by her own law, she walks alive to Hades. Engineers now argue over how much autonomy a car should have.",
+    "usage": [[1623, 5], [1750, 12], [1850, 30], [1950, 55], [1990, 80], [2020, 100]],
+    "tags": ["power", "law", "philosophy"], "related": ["astronomy", "economics"]
+  },
+  {
+    "id": "characteristic", "word": "characteristic", "pos": "noun", "gloss": "a quality that is typical of someone or something", "origin": "grc", "first": 1664,
+    "path": [
+      {"lang": "grc", "form": "χαράσσω", "meaning": "to scratch, to engrave", "year": -700},
+      {"lang": "grc", "form": "χαρακτήρ", "meaning": "a stamp, a distinctive mark", "year": -500},
+      {"lang": "grc", "form": "χαρακτηρίζω", "meaning": "to mark out", "year": -300},
+      {"lang": "grc", "form": "χαρακτηριστικός", "meaning": "serving to mark out", "year": -100},
+      {"lang": "en", "form": "characteristic", "year": 1664}
+    ],
+    "story": "Behind it is a sharp tool biting into metal: a kharaktḗr was the die that stamped a coin, and then the mark it left, telling you where the money came from. Theophrastus turned the stamp on people, sketching the Flatterer, the Boor and the Chatterbox in his Characters. A characteristic is whatever marks you out like that, and every character you type is still a little engraved mark.",
+    "usage": [[1664, 8], [1750, 40], [1850, 75], [1950, 85], [2020, 100]],
+    "tags": ["philosophy", "meaning-shift"], "related": ["character"]
+  },
+  {
+    "id": "clone", "word": "clone", "pos": "noun", "gloss": "a living thing that is genetically identical to its single parent", "origin": "grc", "first": 1903,
+    "path": [
+      {"lang": "grc", "form": "κλών", "meaning": "a twig, a young shoot", "year": -500},
+      {"lang": "en", "form": "clon", "meaning": "plants grown from cuttings of one parent", "year": 1903},
+      {"lang": "en", "form": "clone", "year": 1920}
+    ],
+    "story": "A clone is a twig. In 1903 the American plant scientist Herbert Webber needed a name for all the plants grown from cuttings of one parent, and took Greek klōn, a young shoot you could snap off and stick in the soil. An e was added to keep the o long. In 1996 came Dolly the sheep, grown from an udder cell and named after Dolly Parton.",
+    "usage": [[1903, 3], [1950, 8], [1970, 30], [1980, 60], [1998, 100], [2020, 80]],
+    "tags": ["science", "nature"], "related": ["twig"]
+  },
+  {
+    "id": "drastic", "word": "drastic", "pos": "adjective", "gloss": "severe and sudden, with a very strong effect", "origin": "grc", "first": 1691,
+    "path": [
+      {"lang": "grc", "form": "δράω", "meaning": "to do", "year": -700},
+      {"lang": "grc", "form": "δρᾶσις", "meaning": "action, strength", "year": -400},
+      {"lang": "grc", "form": "δραστικός", "meaning": "active, effective", "year": -350},
+      {"lang": "en", "form": "drastic", "meaning": "acting violently on the bowels", "year": 1691}
+    ],
+    "story": "Greek drastikós simply meant good at doing things. English met it first in the sickroom, where a drastic medicine was a purge that did its work with terrifying energy and sent the patient running. From the bowels it moved on to budgets and haircuts: drastic measures, drastic cuts, something done that cannot be gently undone. Its theatrical cousin is drama, literally a deed.",
+    "usage": [[1691, 8], [1750, 12], [1850, 30], [1920, 70], [1970, 80], [2020, 100]],
+    "tags": ["medicine", "meaning-shift"]
+  },
+  {
+    "id": "enthusiastic", "word": "enthusiastic", "pos": "adjective", "gloss": "full of eager interest and excitement", "origin": "grc", "first": 1603, "root": "dhehs-god",
+    "path": [
+      {"lang": "ine-pro", "form": "*dʰéh₁s", "meaning": "a god, a sacred thing", "year": -4000},
+      {"lang": "grc", "form": "θεός (theós)", "meaning": "god", "year": -750},
+      {"lang": "grc", "form": "ἔνθεος (éntheos)", "meaning": "with a god inside", "year": -500},
+      {"lang": "grc", "form": "ἐνθουσιαστικός (enthousiastikós)", "meaning": "inspired, possessed by a god", "year": -380},
+      {"lang": "en", "form": "enthusiastic", "year": 1603}
+    ],
+    "story": "An enthusiast was literally someone with a god inside. In Plato’s Ion, Socrates says a poet cannot compose until he is inspired and out of his senses. In the 1700s polite Englishmen hurled the word at Methodists who wept and shouted at open-air sermons; being enthusiastic was bad manners. Today it gets you hired, though the god of theology and atheist is still in there.",
+    "usage": [[1603, 10], [1700, 22], [1800, 35], [1900, 60], [1970, 85], [2020, 100]],
+    "tags": ["religion", "meaning-shift", "feelings"]
+  },
+  {
+    "id": "gigantic", "word": "gigantic", "pos": "adjective", "gloss": "extremely large", "origin": "grc", "first": 1612,
+    "path": [
+      {"lang": "grc", "form": "γίγας (gígas)", "meaning": "giant", "year": -700},
+      {"lang": "grc", "form": "γιγαντικός (gigantikós)", "meaning": "like a giant", "year": -300},
+      {"lang": "en", "form": "gigantic", "year": 1612}
+    ],
+    "story": "The Gígantes were Earth’s enormous sons, who pelted heaven with rocks and lost. English tried gigantine and gigantean before gigantic stepped over them; an early sighting is in Michael Drayton’s Poly-Olbion of 1612, a huge poem tramping county by county across the land. In 1960 scientists went back to the same giants for giga-, so your phone now counts its memory in them.",
+    "usage": [[1612, 15], [1700, 30], [1800, 55], [1900, 85], [1960, 90], [2020, 100]],
+    "tags": ["mythology"], "related": ["giant"]
+  },
+  {
+    "id": "hormone", "word": "hormone", "pos": "noun", "gloss": "a chemical made in the body that travels in the blood and controls how organs work", "origin": "grc", "first": 1905,
+    "path": [
+      {"lang": "grc", "form": "ὁρμή (hormḗ)", "meaning": "a rush, an onset, an impulse", "year": -700},
+      {"lang": "grc", "form": "ὁρμῶν (hormôn)", "meaning": "setting in motion, urging on", "year": -400},
+      {"lang": "en", "form": "hormone", "year": 1905}
+    ],
+    "story": "Greek hormḗ was the rush of a warrior at the enemy. In 1905 the physiologist Ernest Starling, lecturing in London, needed a name for chemical messengers that stir distant organs into action; the story goes that a classicist in Cambridge offered hormôn, “urging on”, around the dinner table. The warlike charge is still easy to spot in any teenager said to be all hormones.",
+    "usage": [[1905, 3], [1920, 25], [1940, 50], [1970, 75], [2000, 100], [2020, 95]],
+    "tags": ["science", "body", "medicine"]
+  },
+  {
+    "id": "myth", "word": "myth", "pos": "noun", "gloss": "a traditional story about gods or heroes; also a widely held but false belief", "origin": "grc", "first": 1830,
+    "path": [
+      {"lang": "grc", "form": "μῦθος (mûthos)", "meaning": "speech, something said; a tale", "year": -750},
+      {"lang": "la-new", "form": "mythus", "meaning": "a traditional tale", "year": 1750},
+      {"lang": "en", "form": "myth", "year": 1830}
+    ],
+    "story": "To Homer a mûthos was just something said aloud, with no hint of falsehood: in the Odyssey young Telemachus sends his mother upstairs, declaring that speech is men’s business. Later thinkers set mûthos, the tale, against lógos, the reasoned account, and the tale lost. English did without the word until 1830, making do with fable. Now a myth is often something a headline busts.",
+    "usage": [[1830, 3], [1870, 30], [1920, 45], [1960, 70], [1990, 90], [2020, 100]],
+    "tags": ["mythology", "meaning-shift"], "related": ["fable", "speech"]
+  },
+  {
+    "id": "psychic", "word": "psychic", "pos": "adjective", "gloss": "relating to powers of the mind that science cannot explain, such as reading thoughts", "origin": "grc", "first": 1871,
+    "path": [
+      {"lang": "grc", "form": "ψύχω (psū́khō)", "meaning": "to breathe, to blow", "year": -800},
+      {"lang": "grc", "form": "ψυχή (psukhḗ)", "meaning": "breath, soul", "year": -750},
+      {"lang": "grc", "form": "ψυχικός (psukhikós)", "meaning": "of the soul or mind", "year": -350},
+      {"lang": "en", "form": "psychic", "year": 1871}
+    ],
+    "story": "It starts with a puff of breath, which Greeks took for the soul. Saint Paul gave psukhikós a put-down: the merely “natural” person, deaf to the spirit. Victorians flipped it upward. In 1871 the chemist William Crookes watched the medium D. D. Home make an accordion play, apparently untouched, and wrote of a “psychic force”. Psychology shares the breath but keeps a soberer laboratory.",
+    "usage": [[1871, 15], [1890, 50], [1920, 75], [1950, 55], [1990, 90], [2020, 100]],
+    "tags": ["mind", "religion", "science", "meaning-shift"], "related": ["soul", "spirit", "mind"]
+  },
+  {
+    "id": "trauma", "word": "trauma", "pos": "noun", "gloss": "a deeply distressing experience and its lasting effect; in medicine, a serious physical injury", "origin": "grc", "first": 1693, "root": "terh-rub",
+    "path": [
+      {"lang": "ine-pro", "form": "*terh₁-", "meaning": "to rub, to pierce", "year": -4000},
+      {"lang": "grc", "form": "τραῦμα (traûma)", "meaning": "a wound", "year": -500},
+      {"lang": "en", "form": "trauma", "year": 1693}
+    ],
+    "story": "A Greek traûma was a hole in the body, the sort a surgeon could probe with a finger after a spear thrust. English doctors borrowed it in the 1690s for exactly that. Two centuries later psychologists such as William James and Sigmund Freud began speaking of wounds to the mind, which bleed where nobody can see. Hospital trauma centres still treat the first kind.",
+    "usage": [[1693, 3], [1800, 8], [1900, 18], [1950, 35], [1990, 70], [2020, 100]],
+    "tags": ["medicine", "mind", "body", "meaning-shift"], "related": ["wound"]
   }
 ]

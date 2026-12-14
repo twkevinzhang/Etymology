@@ -832,5 +832,230 @@
         "note": "由 Richard Owen 創造"
       }
     }
+  },
+  "church": {
+    "gloss": "教堂；教會",
+    "story": "church 就是「主的家」：講希臘語的基督徒叫它 kuriakón，出自 kúrios（主人），原本是力量鼓脹的強者。日耳曼人很早就學會這個字，也許當時他們還是異教徒，正打量甚至劫掠這些屋子。蘇格蘭保留硬音的 kirk，信徒仍唱著 Kyrie eleison（上主憐憫）。法語 église、義大利語 chiesa 則走另一條路，原意是「集會」。",
+    "stages": {
+      "ine-pro|*ḱewh₁-": {
+        "meaning": "膨脹、強壯"
+      },
+      "grc|κύριος (kúrios)": {
+        "meaning": "主人、主"
+      },
+      "grc-koi|κυριακόν (kuriakón)": {
+        "meaning": "主的（家）"
+      }
+    }
+  },
+  "ceramic": {
+    "gloss": "陶瓷的",
+    "story": "kéramos 是陶土。雅典有一整區的人指甲縫裡塞滿了它：Kerameikos 陶匠區，彩繪陶瓶在這裡出窯，旁邊就是城裡最有名的墓地。有些希臘人說，地名來自英雄 Keramos，也就是酒神 Dionysus 的兒子。維多利亞時代的人在 1850 年前後重新啟用這個形容詞，如今從菜刀、人工關節到太空梭隔熱瓦都歸它管。",
+    "stages": {
+      "grc|κέραμος (kéramos)": {
+        "meaning": "陶土；陶罐"
+      },
+      "grc|κεραμικός (keramikós)": {
+        "meaning": "製陶的"
+      }
+    }
+  },
+  "technology": {
+    "gloss": "科技、技術",
+    "story": "在希臘人耳裡，tekhnología 不是新玩意，而是一堂課：把文法之類的學問按部就班講清楚。1829 年，哈佛教師 Jacob Bigelow 把它印上《Elements of Technology》封面，大談實用發明；1861 年麻州又特許設立一所理工學院。如今它就是你手上的手機。其中的 tékhnē（巧手製作）也藏在 architect 裡。",
+    "stages": {
+      "ine-pro|*tetḱ-": {
+        "meaning": "製作、建造"
+      },
+      "grc|τέχνη (tékhnē)": {
+        "meaning": "技藝、手藝"
+      },
+      "grc|τεχνολογία (tekhnología)": {
+        "meaning": "對技藝（尤其文法）的系統論述"
+      }
+    }
+  },
+  "energetic": {
+    "gloss": "精力充沛的、活躍的",
+    "story": "希臘文 energós 是「正在幹活」的人，忙在工作上而不是歇著。Aristotle 由此造出 energeia，用來區分正在蓋房子的工匠和只是「會蓋」的工匠。英語的 energetic 起初也帶著這股書卷氣，意思是「有效力的」，後來一蹦蹦進健身房和育嬰室，專門形容小狗和幼兒。土生英語 work 正是它同根的表親。",
+    "stages": {
+      "ine-pro|*werǵ-": {
+        "meaning": "做、勞動"
+      },
+      "grc|érgon": {
+        "meaning": "工作、行為"
+      },
+      "grc|energós": {
+        "meaning": "在工作的、活動的"
+      },
+      "grc|energētikós": {
+        "meaning": "能起作用的、有效的"
+      }
+    }
+  },
+  "archaeology": {
+    "gloss": "考古學",
+    "story": "考古學起初靠嘴不靠挖。在 Plato 的一篇對話裡，愛炫耀的 Hippias 說，斯巴達人最愛聽 archaiologia：誰是哪位英雄的後代、城邦如何建立。英語長期用它指古代史，直到十九世紀手鏟取代了說故事的人。字首的 arkhē 兼有「開端」與「統治」之意，在 archive 和 monarch 裡又露了臉。",
+    "stages": {
+      "grc|ἀρχή": {
+        "meaning": "開端"
+      },
+      "grc|ἀρχαῖος": {
+        "meaning": "太初的、古老的"
+      },
+      "grc|ἀρχαιολογία": {
+        "meaning": "述說古事"
+      },
+      "en|archaeology": {
+        "meaning": "古代史"
+      }
+    }
+  },
+  "autonomy": {
+    "gloss": "自治；自主權",
+    "story": "把 autós（「自己」）接上 nómos（「法」，原指各人分得的那一份），就是 autonomía。希臘城邦在強權環伺下，最珍視能守自己的法。悲劇詩人 Sophocles 給了它一張臉：歌隊對違抗王令安葬兄長的 Antigone 說，她依自己的法（autonomos），活著走向冥府。如今工程師爭論的是汽車該有多少自主。",
+    "stages": {
+      "ine-pro|*nem-": {
+        "meaning": "分配；取得"
+      },
+      "grc|νέμω": {
+        "meaning": "分派"
+      },
+      "grc|νόμος": {
+        "meaning": "習俗、法律"
+      },
+      "grc|αὐτονομία": {
+        "meaning": "依自己的法生活"
+      }
+    }
+  },
+  "characteristic": {
+    "gloss": "特徵、特性",
+    "story": "它背後是利器刻進金屬的畫面：kharaktḗr 是壓鑄錢幣的印模，也指壓出的記號，一看就知道錢從哪裡來。哲人 Theophrastus 把這枚印蓋到人身上，在《Characters》裡速寫馬屁精、粗人和話匣子。characteristic 就是讓你被一眼認出的那道印記；你打的每個 character，仍是一個小小的刻痕。",
+    "stages": {
+      "grc|χαράσσω": {
+        "meaning": "刮、刻"
+      },
+      "grc|χαρακτήρ": {
+        "meaning": "印記、特有的標記"
+      },
+      "grc|χαρακτηρίζω": {
+        "meaning": "標示特徵"
+      },
+      "grc|χαρακτηριστικός": {
+        "meaning": "用以標示的"
+      }
+    }
+  },
+  "clone": {
+    "gloss": "複製體；無性繁殖出的相同個體",
+    "story": "clone 原是一根小樹枝。1903 年，美國植物學家 Herbert Webber 需要一個詞，統稱由同一母株扦插長出的植物，便借了希臘文 klōn：可以折下來插進土裡的嫩枝。後來加上 e，好讓 o 維持長音。1996 年 Dolly 羊誕生，取自乳腺細胞，因而以歌手 Dolly Parton 為名。",
+    "stages": {
+      "grc|κλών": {
+        "meaning": "嫩枝"
+      },
+      "en|clon": {
+        "meaning": "同一母株扦插出的植株群"
+      }
+    }
+  },
+  "drastic": {
+    "gloss": "激烈的、猛烈而徹底的",
+    "story": "希臘文 drastikós 不過是「很能做事」。英語最早在病房裡遇見它：drastic 藥物是瀉藥，藥效猛得嚇人，讓病人拔腿就跑。後來它從腸胃搬到預算和髮型：drastic measures、大砍預算，做下去就很難輕輕收回。它在劇場的表親是 drama，字面意思就是「一樁作為」。",
+    "stages": {
+      "grc|δράω": {
+        "meaning": "做"
+      },
+      "grc|δρᾶσις": {
+        "meaning": "行動、效力"
+      },
+      "grc|δραστικός": {
+        "meaning": "活躍的、有效的"
+      },
+      "en|drastic": {
+        "meaning": "猛烈催瀉的"
+      }
+    }
+  },
+  "enthusiastic": {
+    "gloss": "熱心的、熱情高漲的",
+    "story": "熱情的人原本是「體內住著神」的人：en 加上 theós。柏拉圖《Ion》裡，蘇格拉底說詩人要被神附身、失了常態，才寫得出詩。十八世紀的體面英國人拿這字嘲笑露天聚會上又哭又喊的 Methodist 信徒，太熱情是失禮的事。如今它是求職加分詞，而 theology、atheist 裡的那位神還藏在其中。",
+    "stages": {
+      "ine-pro|*dʰéh₁s": {
+        "meaning": "神、神聖之物"
+      },
+      "grc|θεός (theós)": {
+        "meaning": "神"
+      },
+      "grc|ἔνθεος (éntheos)": {
+        "meaning": "體內有神的"
+      },
+      "grc|ἐνθουσιαστικός (enthousiastikós)": {
+        "meaning": "受神靈感召、被神附身的"
+      }
+    }
+  },
+  "gigantic": {
+    "gloss": "巨大的、龐大的",
+    "story": "Gígantes 是大地的巨人兒子們，拿巨石砸天界，結果打輸了。英語先試過 gigantine、gigantean，最後由 gigantic 一腳跨過；早期身影見於 Michael Drayton 1612 年的《Poly-Olbion》，一首逐郡踏遍全國的長詩。1960 年科學家又向巨人借了 giga-，手機至今用它數記憶體。",
+    "stages": {
+      "grc|γίγας (gígas)": {
+        "meaning": "巨人"
+      },
+      "grc|γιγαντικός (gigantikós)": {
+        "meaning": "像巨人的"
+      }
+    }
+  },
+  "hormone": {
+    "gloss": "荷爾蒙、激素",
+    "story": "希臘文 hormḗ 是戰士撲向敵人的那股衝勁。1905 年生理學家 Ernest Starling 在倫敦演講，需要替那些催動遠方器官的化學信差取名；據說是劍橋一位古典學者在飯桌上獻出了 hormôn，「催促著的」。那股衝鋒陷陣的勁頭，在被說「荷爾蒙作祟」的青少年身上一眼就看得出來。",
+    "stages": {
+      "grc|ὁρμή (hormḗ)": {
+        "meaning": "猛衝、突擊、衝動"
+      },
+      "grc|ὁρμῶν (hormôn)": {
+        "meaning": "催動著、驅策著"
+      }
+    }
+  },
+  "myth": {
+    "gloss": "神話；流傳甚廣的錯誤觀念",
+    "story": "在荷馬筆下，mûthos 只是「開口說的話」，毫無虛假之意：《Odyssey》裡少年 Telemachus 請母親上樓去，宣稱發言是男人的事。後來的思想家拿 mûthos（故事）對上 lógos（說理），故事就輸了。英語直到 1830 年才收下這個字，之前一直用 fable 湊合。如今 myth 常是新聞標題要「破解」的東西。",
+    "stages": {
+      "grc|μῦθος (mûthos)": {
+        "meaning": "話語；故事"
+      },
+      "la-new|mythus": {
+        "meaning": "傳說故事"
+      }
+    }
+  },
+  "psychic": {
+    "gloss": "超自然心靈能力的；通靈的",
+    "story": "起點是一口氣，希臘人認為那就是靈魂。聖保羅卻拿 psukhikós 貶人：只是「屬血氣的」俗人。維多利亞時代的人又把它捧上天。1871 年化學家 William Crookes 目睹靈媒 D. D. Home 讓手風琴彷彿無人觸碰也能奏樂，寫下「psychic force」。psychology 分到同一口氣，實驗室卻冷靜得多。",
+    "stages": {
+      "grc|ψύχω (psū́khō)": {
+        "meaning": "呼吸、吹氣"
+      },
+      "grc|ψυχή (psukhḗ)": {
+        "meaning": "氣息、靈魂"
+      },
+      "grc|ψυχικός (psukhikós)": {
+        "meaning": "靈魂的、心靈的"
+      }
+    }
+  },
+  "trauma": {
+    "gloss": "心理創傷；（醫學上的）嚴重外傷",
+    "story": "希臘人的 traûma 是身上實實在在的破洞，長矛刺完後醫生能伸指頭探查的那種。1690 年代英語醫書借來用的正是這個意思。兩百年後，William James、Freud 這些人開始談心上的傷口，流血的地方誰也看不見。醫院的 trauma center 至今仍在處理第一種。",
+    "stages": {
+      "ine-pro|*terh₁-": {
+        "meaning": "摩擦、鑽刺"
+      },
+      "grc|τραῦμα (traûma)": {
+        "meaning": "傷口"
+      }
+    }
   }
 }
