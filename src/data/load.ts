@@ -15,6 +15,16 @@ export function loadDataset(): Dataset {
   return index.default;
 }
 
+/** Size of the JSON the footer offers for download. */
+export const downloadBytes: number = index.downloadBytes;
+
+/** Every story, keyed by word id, for the data download. */
+export async function loadAllStories(): Promise<Record<string, string>> {
+  const { default: shards } = await files.stories();
+  const parts = await Promise.all(shards.map((load) => load()));
+  return Object.assign({}, ...parts.map((p) => p.default));
+}
+
 /** The story of a word whose index entry has none. */
 export async function loadStory(id: string): Promise<string> {
   const { default: shards } = await files.stories();

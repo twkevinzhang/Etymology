@@ -211,8 +211,8 @@ export default function Trends() {
                   <p className="tr-note">
                     <span className="tr-note__mark" aria-hidden="true">*</span>
                     {tr(
-                      'Estimated shape of each word’s popularity, relative to its own peak (100). Curves are hand-curated estimates, not measured frequencies: compare shapes and timing, not heights.',
-                      '各詞熱門程度的估計走勢，以該詞自身的高峰為 100。曲線是人工整理的估計值，並非實測詞頻：請比較走勢與時間點，不要比高低。',
+                      'Estimated shape of each word’s popularity, relative to its own peak (100). Curves are estimates, not measured frequencies: compare shapes and timing, not heights.',
+                      '各詞熱門程度的估計走勢，以該詞自身的高峰為 100。曲線是估計值，並非實測詞頻：請比較走勢與時間點，不要比高低。',
                     )}
                   </p>
                   <div className="tr-scale" role="radiogroup" aria-label={tr('Time scale', '時間尺度')}>

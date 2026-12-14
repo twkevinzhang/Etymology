@@ -3,7 +3,7 @@
  * stories) and STORY_SHARDS small story files fetched when a word page is opened. Lost words keep
  * their story in the index because the Lost section shows them all at once.
  *
- *   virtual:etymon/index-{en,zh}       Dataset
+ *   virtual:etymon/index-{en,zh}       Dataset, plus downloadBytes: the size of the data download
  *   virtual:etymon/stories-{en,zh}     loaders for the shards, in shard order
  *   virtual:etymon/shard-{en,zh}-{n}   { [wordId]: story }
  */
@@ -16,7 +16,7 @@ import { readDataset, readOverlay } from './read-data.ts';
 
 type Locale = 'en' | 'zh';
 
-export function splitDataset(locale: Locale): { index: Dataset; shards: Record<string, string>[] } {
+export function splitDataset(locale: Locale): { index: Dataset; shards: Record<string, string>[]; downloadBytes: number } {
   const ds = locale === 'zh' ? localize(readDataset(), readOverlay()) : readDataset();
   const shards = Array.from({ length: STORY_SHARDS }, (): Record<string, string> => ({}));
   const words = ds.words.map((w) => {
@@ -24,7 +24,10 @@ export function splitDataset(locale: Locale): { index: Dataset; shards: Record<s
     shards[storyShard(w.id)][w.id] = w.story;
     return { ...w, story: '' };
   });
-  return { index: { ...ds, words }, shards };
+  // The footer shows this next to the download button without fetching every story to measure it.
+  const { languages, roots, eras, events, influx } = ds;
+  const downloadBytes = Buffer.byteLength(JSON.stringify({ languages, roots, words: ds.words, eras, events, influx }, null, 2));
+  return { index: { ...ds, words }, shards, downloadBytes };
 }
 
 const PREFIX = 'virtual:etymon/';
@@ -50,7 +53,8 @@ export function etymonData(): Plugin {
         return `export default [${loaders.join(',')}];`;
       }
       const split = (cache[locale] ??= splitDataset(locale));
-      return asModule(kind === 'index' ? split.index : split.shards[Number(n)]);
+      if (kind === 'shard') return asModule(split.shards[Number(n)]);
+      return `${asModule(split.index)}\nexport const downloadBytes = ${split.downloadBytes};`;
     },
     configureServer(server) {
       server.watcher.on('all', (_event, file) => {

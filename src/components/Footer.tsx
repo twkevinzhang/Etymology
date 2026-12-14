@@ -2,9 +2,10 @@
  * The closing page: a last big line, an invitation to search, credits and sources, a download
  * of the whole dataset as JSON, and the repository link.
  */
-import { Fragment, useEffect, useMemo, useState } from 'react';
+import { Fragment, useMemo, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { data } from '../data';
+import { downloadBytes, loadAllStories } from '../data/load';
 import { isZh, tr } from '../i18n';
 import { href } from '../lib/router';
 import { STREAMS } from '../lib/streams';
@@ -13,16 +14,14 @@ import { isApple } from '../search/recent';
 import { ArrowUpIcon, DownloadIcon, GitHubIcon, SearchIcon } from '../search/icons';
 import './footer.css';
 
-const REPO = 'https://github.com/avan36/etymology';
+const REPO = 'https://github.com/twkevinzhang/Etymology';
 
-function datasetJson(): string {
-  const { languages, roots, words, eras, events, influx } = data;
-  return JSON.stringify({ languages, roots, words, eras, events, influx }, null, 2);
-}
-
-function download() {
-  const blob = new Blob([datasetJson()], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
+async function download() {
+  const stories = await loadAllStories();
+  const { languages, roots, eras, events, influx } = data;
+  const words = data.words.map((w) => (w.story ? w : { ...w, story: stories[w.id] ?? '' }));
+  const json = JSON.stringify({ languages, roots, words, eras, events, influx }, null, 2);
+  const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
   const a = document.createElement('a');
   a.href = url;
   a.download = 'etymon-data.json';
@@ -38,8 +37,7 @@ const WRITTEN = tr('still being written.', '仍在書寫中。');
 
 export default function Footer() {
   const reduce = useReducedMotion();
-  const [size, setSize] = useState<string>('');
-  const [saved, setSaved] = useState(false);
+  const [state, setState] = useState<'idle' | 'busy' | 'saved' | 'failed'>('idle');
   const year = new Date().getFullYear();
   const apple = typeof navigator !== 'undefined' && isApple();
   // Mirrored so the drifting background repeats without a seam.
@@ -48,21 +46,17 @@ export default function Footer() {
     return `linear-gradient(90deg, ${[...cs, ...cs.slice(0, -1).reverse()].join(', ')})`;
   }, []);
 
-  // Work out the download size when the browser is idle.
-  useEffect(() => {
-    const run = () => setSize(fmtSize(new Blob([datasetJson()]).size));
-    if ('requestIdleCallback' in window) {
-      const id = window.requestIdleCallback(run, { timeout: 4000 });
-      return () => window.cancelIdleCallback(id);
-    }
-    const t = setTimeout(run, 1500);
-    return () => clearTimeout(t);
-  }, []);
-
+  // A failed story file usually means a new deploy replaced it, so the retry is a reload.
   const onDownload = () => {
-    download();
-    setSaved(true);
-    window.setTimeout(() => setSaved(false), 2400);
+    if (state === 'failed') return location.reload();
+    setState('busy');
+    download().then(
+      () => {
+        setState('saved');
+        window.setTimeout(() => setState('idle'), 2400);
+      },
+      () => setState('failed'),
+    );
   };
 
   return (
@@ -119,11 +113,9 @@ export default function Footer() {
           <section className="foot__col" aria-labelledby="foot-sources">
             <h3 id="foot-sources">{tr('Sources', '資料來源')}</h3>
             <p>
-              {tr('Etymologies are hand-curated from the standard references:', '字源內容依權威工具書人工編纂：')}{tr(' ', '')}
-              <a href="https://www.etymonline.com/" target="_blank" rel="noreferrer">Etymonline</a>{tr(', ', '、')}
-              <a href="https://en.wiktionary.org/" target="_blank" rel="noreferrer">Wiktionary</a>{tr(' and the ', ' 與 ')}
-              <a href="https://www.oed.com/" target="_blank" rel="noreferrer">Oxford English Dictionary</a>
-              {tr(', which we used for reference and cross-checking.', '，用於參考與交叉查證。')}
+              {tr('Etymologies are compiled with reference to public sources such as ', '字源整理參考 ')}
+              <a href="https://en.wiktionary.org/" target="_blank" rel="noreferrer">Wiktionary</a>
+              {tr(', and partly written with AI assistance.', ' 等公開資料，部分由 AI 協助編寫。')}
             </p>
           </section>
           <section className="foot__col" aria-labelledby="foot-notes">
@@ -146,10 +138,12 @@ export default function Footer() {
                 : `${data.words.length.toLocaleString('en-US')} words, ${data.languages.length} languages and ${data.roots.length} roots, as plain, open JSON.`}
             </p>
             <div className="foot__btns">
-              <button type="button" className="foot__btn foot__btn--solid" onClick={onDownload}>
+              <button type="button" className="foot__btn foot__btn--solid" onClick={onDownload} disabled={state === 'busy'} aria-busy={state === 'busy'}>
                 <DownloadIcon size={17} />
-                <span>{saved ? tr('Saved', '已儲存') : tr('Download the data', '下載資料')}</span>
-                {size && !saved && <span className="foot__btn-meta">JSON · {size}</span>}
+                <span>{state === 'saved' ? tr('Saved', '已儲存') : tr('Download the data', '下載資料')}</span>
+                {state !== 'saved' && (
+                  <span className="foot__btn-meta">{state === 'busy' ? '…' : state === 'failed' ? '↻' : `JSON · ${fmtSize(downloadBytes)}`}</span>
+                )}
               </button>
               <a className="foot__btn" href={REPO} target="_blank" rel="noreferrer">
                 <GitHubIcon size={16} />

@@ -67,7 +67,7 @@ export default function Hero() {
         <motion.p className="hero-tag" variants={v}>
           {isZh ? <>每個字，都是一部<em>時光機。</em></> : <>Every word is a <em>time machine.</em></>}
         </motion.p>
-        <motion.p className="hero-sub" variants={v}>{tr('Trace any word back thousands of years, in English or 50 other languages.', '英語和另外 50 種語言，任何一個字都能上溯數千年。')}</motion.p>
+        <motion.p className="hero-sub" variants={v}>{tr('Trace any word back thousands of years, in English or over 100 other languages.', '英語和另外 100 多種語言，任何一個字都能上溯數千年。')}</motion.p>
 
         <motion.div className="hero-morph" variants={v}>
           {entries.length > 0 && <MorphWord entries={entries} onStage={onStage} />}
