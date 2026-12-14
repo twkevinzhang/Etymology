@@ -271,6 +271,29 @@ export interface Spot {
   phase: number;
   /** Priority for labelling (higher = labelled first). */
   rank: number;
+  /** Whether the glint is drawn. Hidden words still light up under the pointer. */
+  shown: boolean;
+}
+
+/** Glints closer together than this merge into a white rash. */
+export const GLINT_GAP = 18;
+
+/** Show the highest-ranked words, keeping every pair of shown dots at least `gap` apart. */
+export function thin(spots: Pick<Spot, 'u' | 'v' | 'rank' | 'shown'>[], gap: number): void {
+  const cells = new Map<string, { u: number; v: number }[]>();
+  for (const s of [...spots].sort((a, b) => b.rank - a.rank)) {
+    const i = Math.floor(s.u / gap);
+    const j = Math.floor(s.v / gap);
+    let free = true;
+    for (let di = -1; free && di <= 1; di++)
+      for (let dj = -1; free && dj <= 1; dj++)
+        free = !cells.get(`${i + di},${j + dj}`)?.some((o) => (o.u - s.u) ** 2 + (o.v - s.v) ** 2 < gap * gap);
+    s.shown = free;
+    if (!free) continue;
+    const cell = cells.get(`${i},${j}`);
+    if (cell) cell.push(s);
+    else cells.set(`${i},${j}`, [s]);
+  }
 }
 
 /** Small deterministic hash → [0, 1). */
@@ -301,8 +324,9 @@ export function placeWords(g: Geometry, words: Word[], streamOf: (w: Word) => St
     const f = th > 14 ? 0.22 + 0.56 * r : 0.5;
     const v = lo + th * f;
     const rank = (w.featured ? 1000 : 0) + (12 - Math.min(12, w.word.length)) + hash01(w.id, 3) * 5;
-    out.push({ word: w, k, stream, year, u, v, f, phase: hash01(w.id, 11) * Math.PI * 2, rank });
+    out.push({ word: w, k, stream, year, u, v, f, phase: hash01(w.id, 11) * Math.PI * 2, rank, shown: false });
   }
+  thin(out, GLINT_GAP);
   return out;
 }
 

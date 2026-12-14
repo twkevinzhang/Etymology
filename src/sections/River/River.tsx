@@ -198,7 +198,7 @@ export default function River() {
       blockers.push({ x: f.c1 + 16, y: 0, w: f.w, h: f.h });
     }
     const max = f.orient === 'h' ? Math.round(f.w / 48) : Math.round(f.h / 64);
-    return layoutLabels(f, spots, (t) => measure(t, WORD_FONT), blockers, max, 18);
+    return layoutLabels(f, spots.filter((s) => s.shown), (t) => measure(t, WORD_FONT), blockers, max, 18);
   }, [geo, spots, names, fontTick]); // eslint-disable-line react-hooks/exhaustive-deps
   const ticks = useMemo(() => (frame ? makeTicks(frame, frame.orient === 'h' ? 70 : 64).filter((t) => frame.u1 - t.u > (frame.orient === 'h' ? 46 : 30)) : []), [frame]);
   const bands = useMemo(() => (frame ? eraBands(frame, data.eras) : []), [frame]);

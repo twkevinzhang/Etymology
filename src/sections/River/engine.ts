@@ -1,7 +1,7 @@
 import { area, line, curveBasis } from 'd3-shape';
 import { STREAM } from '../../lib/streams';
 import { cssVar, type Theme } from '../../lib/theme';
-import { ORDER, bandAt, streamAt, uToYear, yearToU, type Geometry, type Spot } from './geometry';
+import { ORDER, bandAt, streamAt, uToYear, yearToU, type Geometry, type Spot, GLINT_GAP } from './geometry';
 
 /**
  * The imperative heart of the River: paints the streams (watercolour on paper, light on ink),
@@ -864,6 +864,7 @@ export class RiverEngine {
       const v = s.v + bob[1];
       const e = 0.25 + 0.75 * this.emph[s.k];
       const isH = hov === s;
+      if (!s.shown && !isH) continue;
       const tw = animate ? 0.75 + 0.25 * Math.sin(t * 2.1 + s.phase * 3) : 1;
       const spr = this.sprites[s.k];
       const R = (isH ? 22 : 10) * (dark ? 1 : 0.9);
@@ -932,6 +933,8 @@ export class RiverEngine {
       const du = s.u - u;
       const dv = s.v - v;
       const d2 = du * du + dv * dv;
+      // A visible dot owns the space around it; hidden words are picked between dots.
+      if (s.shown && d2 < (GLINT_GAP / 2) ** 2 && d2 < radius * radius) return s;
       if (d2 < bd) { bd = d2; best = s; }
     }
     return best;
