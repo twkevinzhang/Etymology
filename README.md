@@ -62,6 +62,17 @@ and are labelled as estimates on the site. "Today" frequencies come live from
 [Datamuse](https://www.datamuse.com/api/), which uses Google Books Ngram counts. The river's
 widths are smoothed approximations of published surveys of OED first attestations.
 
+**Wiktionary dump.** Checking words against Wiktionary offline uses
+`data-raw/wiktextract/raw-wiktextract-data.jsonl` (about 26 GB, not in git). Download it from
+[kaikki.org](https://kaikki.org/dictionary/rawdata.html) (3 GB compressed; kaikki overwrites it
+with newer extracts):
+
+```bash
+mkdir -p data-raw/wiktextract
+curl -fL -C - -o data-raw/wiktextract/raw-wiktextract-data.jsonl.gz https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz
+gunzip data-raw/wiktextract/raw-wiktextract-data.jsonl.gz
+```
+
 ## Stack
 
 Vite, React 19, TypeScript, framer-motion and d3 (shape, scale, hierarchy, geo), with Canvas and
