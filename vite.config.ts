@@ -6,5 +6,9 @@ import { etymonData } from './scripts/data-plugin.ts';
 export default defineConfig({
   base: './',
   plugins: [react(), etymonData()],
-  build: { chunkSizeWarningLimit: 2000 },
+  build: {
+    chunkSizeWarningLimit: 2000,
+    // Small font files would otherwise be packed into the CSS, which every visitor waits for.
+    assetsInlineLimit: (file) => (file.endsWith('.woff2') ? false : undefined),
+  },
 });

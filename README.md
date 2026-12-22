@@ -58,6 +58,10 @@ code, except headings and small labels, which stay English on the Chinese site w
 beside them ([`src/ui/Bilingual.tsx`](src/ui/Bilingual.tsx)).
 `npm run validate` fails if any English text has no Chinese. Live Wiktionary text stays English.
 
+**Chinese fonts.** [`src/fonts/`](src/fonts) holds the two Chinese typefaces cut down to the
+characters the site uses. `npm run validate` warns when new text needs one they lack; `npm run fonts`
+adds it (it needs the network, the build does not).
+
 **About the numbers.** Etymologies follow standard references (the OED, Etymonline and
 Wiktionary). The popularity curves are hand-estimated shapes, relative to each word's own peak,
 and are labelled as estimates on the site. "Today" frequencies come live from

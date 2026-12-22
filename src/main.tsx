@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { isZh, tr } from './i18n';
 import { pauseOffscreenAnimations } from './lib/offscreen';
+import './fonts/fonts.css';
 import './styles/tokens.css';
 import './styles/base.css';
 
