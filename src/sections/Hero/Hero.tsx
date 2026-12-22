@@ -9,6 +9,7 @@ import { data } from '../../data';
 import type { StreamId } from '../../data';
 import { isZh, tr } from '../../i18n';
 import { go, href } from '../../lib/router';
+import { scrollToSection } from '../../lib/scroll';
 import { STREAM } from '../../lib/streams';
 import { earliestYear, moods, randomWord, usedLanguages } from '../../search/engine';
 import type { Mood } from '../../search/engine';
@@ -29,7 +30,7 @@ const rise: Variants = {
 function toRiver(e: React.MouseEvent) {
   if (window.location.hash === href.section('river')) {
     e.preventDefault();
-    document.getElementById('river')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    scrollToSection('river');
   }
 }
 

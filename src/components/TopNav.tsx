@@ -6,6 +6,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { href } from '../lib/router';
+import { scrollToSection } from '../lib/scroll';
 import { isZh, setLocale, tr } from '../i18n';
 import { setTheme, useTheme } from '../lib/theme';
 import { openSearch, useSearchOpen } from '../search/bus';
@@ -95,7 +96,7 @@ function scrollToId(e: React.MouseEvent, id: string, h: string) {
   // Re-clicking the link of the current hash wouldn't fire hashchange: scroll ourselves.
   if (window.location.hash === h) {
     e.preventDefault();
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    scrollToSection(id);
   }
 }
 

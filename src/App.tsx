@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { useRoute } from './lib/router';
+import { prepareSections, scrollToSection } from './lib/scroll';
 import TopNav from './components/TopNav';
 import Footer from './components/Footer';
 import Hero from './sections/Hero/Hero';
@@ -22,10 +23,10 @@ export default function App() {
   // Section links (#/river, #/root/…, #/lang/…) scroll their section into view.
   const target = route.kind === 'section' ? route.id : SECTION_FOR[route.kind];
   useEffect(() => {
-    if (!target) return;
-    const el = document.getElementById(target);
-    if (el) requestAnimationFrame(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    if (target) requestAnimationFrame(() => scrollToSection(target));
   }, [target, route.kind === 'root' || route.kind === 'lang' ? route.id : '']);
+
+  useEffect(() => { void prepareSections(); }, []);
 
   return (
     <>

@@ -7,6 +7,7 @@ import { href } from '../../lib/router';
 import { prefersReducedMotion } from '../../lib/theme';
 import { endYear, eraAt, firstUsageYear, hasUsage, peakYear, timeScale } from './curves';
 import { Label, Title, zhTip } from '../../ui/Bilingual';
+import Births from './Births';
 
 const RES = 1000;
 const MAX_CHIPS = 7;
@@ -87,7 +88,7 @@ export default function TimeMachine() {
     const pts = dens.map((v, i) => [(i / N) * 1000, 58 - Math.pow(v / max, 0.8) * 50] as const);
     const line = pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`).join('');
     const area = `${line}L1000,60L0,60Z`;
-    const births = data.words.map((w) => ({ id: w.id, x: s(Math.max(start, w.first)) * 1000, c: wordColor(w) }));
+    const births = data.words.map((w) => ({ x: s(Math.max(start, w.first)), c: wordColor(w) }));
     const deaths = data.words.filter((w) => w.died !== undefined).map((w) => ({ id: w.id, x: s(w.died!) * 1000 }));
     return { line, area, births, deaths };
   }, [s, start]);
@@ -180,13 +181,11 @@ export default function TimeMachine() {
           <path d={track.area} fill="url(#tm-pop)" />
           <path d={track.line} className="tm__ridge" />
           <path d={track.line} className="tm__ridge tm__ridge--past" clipPath="url(#tm-past-clip)" />
-          {track.births.map((b) => (
-            <line key={b.id} x1={b.x} x2={b.x} y1={60} y2={66} style={{ stroke: b.c }} className="tm__birth" />
-          ))}
           {track.deaths.map((d) => (
             <line key={d.id} x1={d.x} x2={d.x} y1={66} y2={72} className="tm__death" />
           ))}
         </svg>
+        <Births ticks={track.births} />
         <div className="tm__rail" aria-hidden="true">
           <div className="tm__fill" style={{ transform: `scaleX(${p})` }} />
         </div>

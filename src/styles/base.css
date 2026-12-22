@@ -43,6 +43,9 @@ img { max-width: 100%; display: block; }
 @keyframes boot-pulse { to { opacity: 0.25; } }
 @media (prefers-reduced-motion: reduce) { .boot > span { animation: none; } }
 
+/* Set by lib/offscreen.ts on elements whose looping animation is out of view. */
+[data-offscreen], [data-offscreen]::before, [data-offscreen]::after { animation-play-state: paused !important; }
+
 /* ── layout ─────────────────────────────────────────────────────── */
 .page { width: min(var(--page-w), 100% - 2 * var(--gutter)); margin-inline: auto; }
 
@@ -50,6 +53,9 @@ img { max-width: 100%; display: block; }
   position: relative;
   padding-block: clamp(80px, 12vw, 160px);
 }
+/* The heavy sections are laid out only near the screen; lib/scroll.ts lays them out for a jump. */
+:is(#roots, #languages, #trends, #lost) { content-visibility: auto; contain-intrinsic-block-size: auto 3000px; }
+.is-jumping :is(#roots, #languages, #trends, #lost) { content-visibility: visible; }
 .section__head { max-width: 760px; margin-bottom: clamp(32px, 5vw, 56px); }
 .section__eyebrow {
   display: inline-flex;
