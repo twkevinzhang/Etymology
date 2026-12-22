@@ -53,6 +53,12 @@ export function langName(id: string): string {
   return langMap.get(id)?.name ?? id;
 }
 
+/** The English name, whichever language the site is in. */
+export function langNameEn(id: string): string {
+  const l = langMap.get(id);
+  return l?.nameEn ?? l?.name ?? id;
+}
+
 export function langStream(id: string): StreamId {
   return langMap.get(id)?.stream ?? 'world';
 }

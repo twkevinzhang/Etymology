@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { data, wordStream } from '../../data';
-import { isZh, tr } from '../../i18n';
+import { tr } from '../../i18n';
 import type { StreamId, Word } from '../../data';
 import UsageChart from './UsageChart';
 import type { Series } from './UsageChart';
@@ -10,6 +10,7 @@ import Movers from './Movers';
 import TimeMachine from './TimeMachine';
 import { buildPresets } from './presets';
 import { endYear, firstUsageYear, hasUsage } from './curves';
+import { Label, Title } from '../../ui/Bilingual';
 import './trends.css';
 
 const MAX_WORDS = 8;
@@ -115,9 +116,9 @@ export default function Trends() {
       <section id="trends" className="section trends" aria-labelledby="trends-title">
         <div className="page">
           <motion.header className="section__head" {...rise}>
-            <p className="section__eyebrow">{tr('Chapter 4 · Popularity', '第 4 章 · 熱門程度')}</p>
+            <p className="section__eyebrow"><Label zh="第 4 章 · 熱門程度">Chapter 4 · Popularity</Label></p>
             <h2 id="trends-title" className="section__title">
-              {isZh ? <>詞彙<em>興起</em>，詞彙沒落</> : <>Words <em>rise</em>. Words fall.</>}
+              <Title zh="詞彙興起，詞彙沒落">Words <em>rise</em>. Words fall.</Title>
             </h2>
             <p className="section__lede">
               {tr(

@@ -1041,3 +1041,8 @@ a.ws-star__a:hover {
   .ws-stage.is-last .ws-stage__dot::after { display: none; }
   .ws-scroll { scroll-behavior: auto; }
 }
+
+/* ── Chinese: smaller and looser, so the word itself stays the largest thing on the page ── */
+.ws-sec__title { --bi-zh: clamp(17px, 1.6vw, 21px); }
+:lang(zh-Hant) .ws-gloss__text { font-size: clamp(20px, 2.1vw, 26px); line-height: 1.45; letter-spacing: 0.02em; }
+:lang(zh-Hant) .ws-story__text { max-width: 34em; font-family: var(--font-ui); font-weight: 400; font-size: clamp(17px, 1.7vw, 22px); line-height: 1.75; letter-spacing: 0; }

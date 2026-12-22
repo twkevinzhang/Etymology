@@ -221,7 +221,7 @@ export default function RootTree({ root, tree, width, play, reduced, onToggle }:
             return (
               <div key={p.key} className={`rt-leaf${on(p.key) ? '' : ' is-dim'}${hover === p.key ? ' is-hover' : ''}`} style={{ left: p.x + 11, top: p.y, maxWidth: width - p.x - 12 }} onMouseEnter={() => setHover(p.key)} onFocus={() => setHover(p.key)} onBlur={() => setHover(null)}>
                 <motion.span className="rt-leaf__in" initial={{ opacity: 0, x: -8 }} animate={play ? { opacity: 1, x: 0 } : { opacity: 0, x: -8 }} transition={{ delay, duration: reduced ? 0 : 0.5, ease: [0.16, 1, 0.3, 1] }}>
-                  <WordLink word={w.id} className="rt-leaf__w" />
+                  <WordLink word={w.id} className="rt-leaf__w" tip={false} />
                   {typeof w.first === 'number' && <span className="rt-leaf__y mono">{formatYear(w.first)}</span>}
                 </motion.span>
               </div>

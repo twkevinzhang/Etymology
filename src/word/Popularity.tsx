@@ -5,6 +5,7 @@ import { scaleLinear } from 'd3-scale';
 import { formatYear } from '../data';
 import type { SheetWord } from './model';
 import { isZh, tr } from '../i18n';
+import { Label, Title } from '../ui/Bilingual';
 
 // ── Datamuse: occurrences per million words (Google Books Ngram) ───────────────
 
@@ -227,12 +228,12 @@ function Today({ f }: { f: number }) {
   return (
     <div className="ws-today" ref={ref}>
       <p className="ws-today__eyebrow">
-        <span className="ws-live-dot" /> {tr('Today', '今日')}
+        <span className="ws-live-dot" /> <Label zh="今日">Today</Label>
       </p>
       <p className="ws-today__num">
         <span className="ws-today__approx">≈</span>
         {fmtF(f)}
-        <span className="ws-today__unit">{tr('per million words', '次／每百萬詞')}</span>
+        <span className="ws-today__unit"><Label zh="次／每百萬詞">per million words</Label></span>
       </p>
       <p className="ws-today__desc">
         {isZh ? (
@@ -262,25 +263,25 @@ export function Popularity({ sw }: { sw: SheetWord }) {
   if (!hasUsage && !f) return null;
 
   const title = (() => {
-    if (!hasUsage) return isZh ? <><em>現在</em>有多常用？</> : <>How common is it <em>today</em>?</>;
+    if (!hasUsage) return <Title zh="現在有多常用？">How common is it <em>today</em>?</Title>;
     const u = sw.usage!;
     const peak = u.reduce((a, b) => (b[1] > a[1] ? b : a));
     const lastV = u[u.length - 1][1];
     if (sw.status !== 'living') {
       const gone = formatYear(sw.died ?? u[u.length - 1][0]);
-      return isZh ? <>到 <em>{gone}</em> 年已式微</> : <>Faded by <em>{gone}</em></>;
+      return <Title zh={`到 ${gone} 年已式微`}>Faded by <em>{gone}</em></Title>;
     }
-    if (lastV >= 92) return isZh ? <>至今仍近<em>高峰</em></> : <>Still near its <em>peak</em></>;
-    if (peak[0] < 1800 && lastV < 50) return isZh ? <>漫長而緩慢的<em>衰退</em></> : <>A long, slow <em>decline</em></>;
+    if (lastV >= 92) return <Title zh="至今仍近高峰">Still near its <em>peak</em></Title>;
+    if (peak[0] < 1800 && lastV < 50) return <Title zh="漫長而緩慢的衰退">A long, slow <em>decline</em></Title>;
     const span = u[u.length - 1][0] - u[0][0];
     const top = formatYear(span > 150 ? Math.round(peak[0] / 10) * 10 : peak[0]);
-    return isZh ? <><em>{top}</em> 年前後最風行</> : <>Most popular around <em>{top}</em></>;
+    return <Title zh={`${top} 年前後最風行`}>Most popular around <em>{top}</em></Title>;
   })();
 
   return (
     <section className="ws-sec ws-pop-sec">
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">{tr('Popularity', '熱門程度')}</p>
+        <p className="ws-sec__eyebrow"><Label zh="熱門程度">Popularity</Label></p>
         <h2 className="ws-sec__title">{title}</h2>
       </div>
       <div className={`ws-pop${hasUsage ? '' : ' is-solo'}${f ? '' : ' no-today'}`}>

@@ -5,6 +5,7 @@ import { isZh, tr } from '../../i18n';
 import { STREAM } from '../../lib/streams';
 import { countRows, shareRows } from './model';
 import { useWidth } from './hooks';
+import { Title } from '../../ui/Bilingual';
 
 type Mode = 'share' | 'count';
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -69,7 +70,7 @@ export default function Pour({ reduced }: { reduced: boolean }) {
     <div className="lg-pour" ref={view}>
       <div className="lg-pour__bar">
         <div>
-          <h3 className="lg-h3">{tr('Where the words came from', '詞彙從哪裡來')}</h3>
+          <h3 className="lg-h3"><Title zh="詞彙從哪裡來">Where the words came from</Title></h3>
           <p className="lg-cap">{m === 'share' ? tr('Share of the dictionary that ultimately comes from each source.', '詞典詞彙追本溯源，各個來源所占的比例。') : tr(`The ${total} words in Etymon, by the language English took each one from.`, `Etymon 收錄的 ${total} 個詞，依英語直接取自哪種語言劃分。`)}</p>
         </div>
         {hasShare && (

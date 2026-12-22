@@ -9,6 +9,7 @@ import Pour from './Pour';
 import LangTree, { buildForest, type LNode } from './LangTree';
 import LangDetail from './LangDetail';
 import { replaceHash, useReduced, useWidth } from './hooks';
+import { Label, Title } from '../../ui/Bilingual';
 import './languages.css';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -48,17 +49,9 @@ export default function Languages() {
     <section id="languages" className="section lg" aria-labelledby="languages-title">
       <div className="page">
         <motion.header className="section__head" initial="hide" whileInView="show" viewport={{ once: true, amount: 0.5 }} variants={{ show: { transition: { staggerChildren: reduced ? 0 : 0.09 } } }}>
-          <motion.div className="section__eyebrow" variants={rise}>{tr('Chapter 3 · The ancestors', '第 3 章 · 祖先')}</motion.div>
+          <motion.div className="section__eyebrow" variants={rise}><Label zh="第 3 章 · 祖先">Chapter 3 · The ancestors</Label></motion.div>
           <motion.h2 id="languages-title" className="section__title" variants={rise}>
-            {isZh ? (
-              <>
-                英語是個<em>借詞大戶</em>
-              </>
-            ) : (
-              <>
-                English is a <em>borrower</em>
-              </>
-            )}
+            <Title zh="英語是個借詞大戶">English is a <em>borrower</em></Title>
           </motion.h2>
           <motion.p className="section__lede" variants={rise}>
             {tr(
@@ -72,7 +65,7 @@ export default function Languages() {
 
         <div className="lg-family">
           <motion.div className="lg-family__head" initial={reduced ? false : { opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.6 }} transition={{ duration: 0.7, ease: EASE }}>
-            <h3 className="lg-h3">{tr('The family tree', '語言家譜')}</h3>
+            <h3 className="lg-h3"><Title zh="語言家譜">The family tree</Title></h3>
             <p className="lg-cap">
               {tr(
                 'By birth, English is Germanic. Through Proto-Indo-European it is a cousin of Latin, Greek, Persian and Sanskrit — the very languages it later borrowed from. Hover or tap a language to trace its line to English.',

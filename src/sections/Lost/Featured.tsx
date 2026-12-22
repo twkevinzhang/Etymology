@@ -9,6 +9,7 @@ import { WordLink } from '../../ui/WordLink';
 import { deathEra, lifespan, oldForm, rand, statusLabel, yearsLived } from './lostUtil';
 import Lifespan from './Lifespan';
 import type { BurstFn } from './Embers';
+import { Label, prose } from '../../ui/Bilingual';
 
 const CYCLE = 8000;
 
@@ -86,7 +87,7 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
     >
       <p className="lost-feature__label mono">
         <span className="lost-feature__pulse" aria-hidden="true" />
-        {revived === w.id ? tr('Revived', '復活了') : tr('Word of the moment', '此刻一詞')}
+        {revived === w.id ? <Label zh="復活了">Revived</Label> : <Label zh="此刻一詞">Word of the moment</Label>}
       </p>
 
       <h3 ref={wordRef} className={`lost-feature__word ${size}`} aria-live="polite" aria-atomic="true">
@@ -128,7 +129,7 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
                 {old.lang} <span className="old">{old.form}</span>
               </span>
             )}
-            {w.pos && <span className="lost-feature__pos">{posLabel(w.pos)}</span>}
+            {w.pos && <span className="lost-feature__pos"><Label zh={posLabel(w.pos)}>{w.pos}</Label></span>}
           </p>
           <p className="lost-feature__gloss">{w.gloss}</p>
           <div className="lost-feature__life">
@@ -139,10 +140,10 @@ export default function Featured({ words, burstRef }: { words: Word[]; burstRef:
               {era ? tr(` · died in ${era.name}`, ` · 消亡於${era.name}時期`) : ''}
             </span>
           </div>
-          <p className="lost-feature__story">{w.story}</p>
+          <p className="lost-feature__story">{prose(w.story)}</p>
           {by && (
             <p className="lost-feature__by">
-              {tr('Replaced by', '取代者：')}{isZh ? '' : ' '}{byWord ? <WordLink word={byWord.id} /> : <em>{by}</em>}
+              <Label zh="取代者">Replaced by</Label>{' '}{byWord ? <WordLink word={byWord.id} /> : <em>{by}</em>}
             </p>
           )}
         </motion.div>

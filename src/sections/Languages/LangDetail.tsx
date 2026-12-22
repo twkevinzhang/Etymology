@@ -8,6 +8,7 @@ import { STREAM } from '../../lib/streams';
 import { WordLink } from '../../ui/WordLink';
 import MiniMap from './MiniMap';
 import { byCentury, passedThrough, period, relationText } from './model';
+import { Label, Title, prose } from '../../ui/Bilingual';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 const CAP = 72;
@@ -42,15 +43,17 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
   };
   let i = 0;
 
+  const nameEn = lang.nameEn ?? lang.name;
+
   return (
     <>
       <div className="lg-d__top">
         <div className="lg-d__id">
           <div className="lg-d__stream mono" style={{ '--c': s.color } as React.CSSProperties}>
             <span className="dot" />
-            {s.label}
+            <Label zh={s.label}>{s.labelEn}</Label>
           </div>
-          <h3 className="lg-d__name">{lang.name}</h3>
+          <h3 className="lg-d__name"><Title zh={lang.name}>{nameEn}</Title></h3>
           {per && <div className="lg-d__per mono">{per}</div>}
         </div>
         {typeof lang.share === 'number' && (
@@ -60,7 +63,7 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
               {lang.share}
               <small>%</small>
             </span>
-            <span className="lg-d__share-l">{tr('of the dictionary', '占詞典詞彙')}</span>
+            <span className="lg-d__share-l"><Label zh="占詞典詞彙">of the dictionary</Label></span>
           </div>
         )}
       </div>
@@ -71,12 +74,12 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
         </div>
       )}
 
-      {lang.blurb && <p className="lg-d__blurb">{lang.blurb}</p>}
+      {lang.blurb && <p className="lg-d__blurb">{prose(lang.blurb)}</p>}
       <p className="lg-d__rel">{relationText(lang.id)}</p>
 
       {chain.length > 1 && (
         <div className="lg-d__block">
-          <div className="lg-d__label mono">{tr('Lineage', '譜系')}</div>
+          <div className="lg-d__label mono"><Label zh="譜系">Lineage</Label></div>
           <ol className="lg-chain">
             {chain.map((l, k) => (
               <li key={l.id} style={{ '--c': langColor(l.id) } as React.CSSProperties}>
@@ -104,7 +107,13 @@ function Body({ lang, onSelect, reduced }: { lang: Language; onSelect: (id: stri
 
       <div className="lg-d__block">
         <div className="lg-d__label mono">
-          {lang.id === 'en' ? tr('Made in English', '英語自造') : direct ? tr(`Words English took from ${lang.name}`, `英語取自${lang.name}的詞`) : tr(`Words that passed through ${lang.name}`, `途經${lang.name}的詞`)}
+          {lang.id === 'en' ? (
+            <Label zh="英語自造">Made in English</Label>
+          ) : direct ? (
+            <Label zh={`英語取自${lang.name}的詞`}>Words English took from {nameEn}</Label>
+          ) : (
+            <Label zh={`途經${lang.name}的詞`}>Words that passed through {nameEn}</Label>
+          )}
           <span className="lg-d__count">{wall.length}</span>
         </div>
         {wall.length === 0 ? (

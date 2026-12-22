@@ -4,6 +4,7 @@ import { isZh } from '../i18n';
 export interface StreamInfo {
   id: StreamId;
   label: string;
+  labelEn: string;
   /** Short label for tight spaces. */
   short: string;
   color: string;
@@ -15,7 +16,7 @@ export interface StreamInfo {
  * in which they joined, roughly). Colours are mid-saturation jewel tones that read on both the
  * light paper theme (drawn with `multiply`) and the dark ink theme (drawn with `screen`).
  */
-const STREAMS_EN: StreamInfo[] = [
+const STREAMS_EN: Omit<StreamInfo, 'labelEn'>[] = [
   { id: 'ancient', label: 'Proto-Indo-European & older', short: 'Ancient', color: '#8b8172', blurb: 'Reconstructed mother tongues, spoken before writing.' },
   { id: 'native', label: 'Old English (Germanic)', short: 'Germanic', color: '#e3a008', blurb: 'The inherited core: the words of daily life, brought by Angles, Saxons and Jutes.' },
   { id: 'norse', label: 'Old Norse', short: 'Norse', color: '#0ea5e9', blurb: 'Viking settlers gave English sky, egg, they and law.' },
@@ -47,6 +48,6 @@ const ZH: Record<StreamId, Pick<StreamInfo, 'label' | 'short' | 'blurb'>> = {
   english: { label: '英語自造', short: '自造', blurb: '複合、混成與發明：blog、selfie、smog、nerd。' },
 };
 
-export const STREAMS: StreamInfo[] = isZh ? STREAMS_EN.map((s) => ({ ...s, ...ZH[s.id] })) : STREAMS_EN;
+export const STREAMS: StreamInfo[] = STREAMS_EN.map((s) => ({ ...s, labelEn: s.label, ...(isZh ? ZH[s.id] : {}) }));
 
 export const STREAM: Record<StreamId, StreamInfo> = Object.fromEntries(STREAMS.map((s) => [s.id, s])) as Record<StreamId, StreamInfo>;

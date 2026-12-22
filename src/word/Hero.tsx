@@ -8,6 +8,7 @@ import type { SheetWord } from './model';
 import { langInfo } from './langs';
 import { IconReplay } from './icons';
 import { isZh, posLabel, tr } from '../i18n';
+import { Label } from '../ui/Bilingual';
 
 const NOW = new Date().getFullYear();
 const NBSP = '\u00a0';
@@ -35,11 +36,11 @@ function needsOldFont(g: string): boolean {
   return /\p{M}|[\u02B0-\u02FF\u1D00-\u1DBF\u2080-\u209F\u1E00-\u1EFF\u0250-\u02AF]/u.test(g.normalize('NFC'));
 }
 
-function verb(sw: SheetWord): string {
-  if (sw.origin === sw.lang) return tr(`Made in ${langInfo(sw.lang).name}`, `${langInfo(sw.lang).name}自造`);
+function Verb({ sw }: { sw: SheetWord }) {
   const l = langInfo(sw.origin);
-  if (sw.inherited ?? l.stream === 'native') return tr(`Inherited from ${l.name}`, `承繼自${l.name}`);
-  return tr(`Borrowed from ${l.name}`, `借自${l.name}`);
+  if (sw.origin === sw.lang) return <Label zh={`${l.name}自造`}>Made in {l.nameEn}</Label>;
+  if (sw.inherited ?? l.stream === 'native') return <Label zh={`承繼自${l.name}`}>Inherited from {l.nameEn}</Label>;
+  return <Label zh={`借自${l.name}`}>Borrowed from {l.nameEn}</Label>;
 }
 
 export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; live?: boolean }) {
@@ -86,7 +87,7 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
       <div className="ws-hero__aura" aria-hidden />
       <motion.div className="ws-hero__eyebrow" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}>
         <span className="dot" />
-        <span>{verb(sw)}</span>
+        <span><Verb sw={sw} /></span>
         {live && <span className="ws-badge ws-badge--live"><span className="ws-live-dot" />{sw.lang !== 'en' ? `${langInfo(sw.lang).name} · ` : ''}{tr('Live from Wiktionary', 'Wiktionary 即時查詢')}</span>}
       </motion.div>
 
@@ -156,7 +157,7 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
       <motion.div className="ws-hero__sub" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: reduce ? 0 : 0.55, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}>
         {(sw.pos || sw.gloss) && (
           <p className="ws-gloss">
-            {sw.pos && <span className="ws-pos">{posLabel(sw.pos)}</span>}
+            {sw.pos && <span className="ws-pos"><Label zh={posLabel(sw.pos)}>{sw.pos}</Label></span>}
             {sw.gloss && <span className="ws-gloss__text">{sw.gloss}</span>}
           </p>
         )}
@@ -190,16 +191,16 @@ export function Hero({ sw, titleId, live }: { sw: SheetWord; titleId: string; li
         <ul className="ws-meta">
           {sw.first !== undefined && (
             <li className="ws-meta__item">
-              <span className="ws-meta__k">{tr('First recorded', '首見記載')}</span>
+              <span className="ws-meta__k"><Label zh="首見記載">First recorded</Label></span>
               <span className="ws-meta__v">{formatYear(sw.first)}</span>
             </li>
           )}
           <li className="ws-meta__item ws-meta__item--lang">
-            <span className="ws-meta__k">{sw.origin === sw.lang ? tr('Coined in', '自造於') : tr('From', '來源')}</span>
+            <span className="ws-meta__k">{sw.origin === sw.lang ? <Label zh="自造於">Coined in</Label> : <Label zh="來源">From</Label>}</span>
             <LangPill id={sw.origin} />
           </li>
           <li className="ws-meta__item">
-            <span className="ws-meta__k">{tr('Status', '現況')}</span>
+            <span className="ws-meta__k"><Label zh="現況">Status</Label></span>
             <span className={`ws-status ws-status--${sw.status}`}>
               <span className="ws-status__dot" />
               {sw.status === 'living' ? tr('In use today', '今仍通用') : sw.status === 'archaic' ? tr('Archaic', '古舊') : tr('Extinct', '消亡')}

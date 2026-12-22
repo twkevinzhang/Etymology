@@ -12,6 +12,7 @@ import { STREAMS } from '../lib/streams';
 import { openSearch } from '../search/bus';
 import { isApple } from '../search/recent';
 import { ArrowUpIcon, DownloadIcon, GitHubIcon, SearchIcon } from '../search/icons';
+import { Label } from '../ui/Bilingual';
 import './footer.css';
 
 const REPO = 'https://github.com/twkevinzhang/Etymology';
@@ -33,7 +34,7 @@ async function download() {
 
 const fmtSize = (bytes: number) => (bytes > 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1e3))} KB`);
 
-const WRITTEN = tr('still being written.', '仍在書寫中。');
+const WRITTEN = 'still being written.';
 
 export default function Footer() {
   const reduce = useReducedMotion();
@@ -64,11 +65,11 @@ export default function Footer() {
       <div className="foot__stream" style={{ backgroundImage: gradient }} aria-hidden />
       <div className="page">
         <div className="foot__closing">
-          <p className="foot__eyebrow">{tr('Epilogue', '尾聲')}</p>
+          <p className="foot__eyebrow"><Label zh="尾聲">Epilogue</Label></p>
           <h2 className="foot__title" id="foot-title">
-            <span className="sr-only">{tr('English is ', '英語')}{WRITTEN}</span>
+            <span className="sr-only">{tr(`English is ${WRITTEN}`, '英語仍在書寫中。')}</span>
             <span aria-hidden>
-              {isZh ? <span className="foot__w">英語</span> : <>English is{' '}</>}
+              English is{' '}
               <motion.em
                 className="foot__typed"
                 initial="hidden"
@@ -95,6 +96,7 @@ export default function Footer() {
                 ))}
               </motion.em>
             </span>
+            {isZh && <span className="bi-zh" aria-hidden>英語仍在書寫中。</span>}
           </h2>
           <p className="foot__lede">
             {tr(
@@ -111,7 +113,7 @@ export default function Footer() {
 
         <div className="foot__grid">
           <section className="foot__col" aria-labelledby="foot-sources">
-            <h3 id="foot-sources">{tr('Sources', '資料來源')}</h3>
+            <h3 id="foot-sources"><Label zh="資料來源">Sources</Label></h3>
             <p>
               {tr('Etymologies are compiled with reference to public sources such as ', '字源整理參考 ')}
               <a href="https://en.wiktionary.org/" target="_blank" rel="noreferrer">Wiktionary</a>
@@ -119,7 +121,7 @@ export default function Footer() {
             </p>
           </section>
           <section className="foot__col" aria-labelledby="foot-notes">
-            <h3 id="foot-notes">{tr('A note on the data', '關於資料')}</h3>
+            <h3 id="foot-notes"><Label zh="關於資料">A note on the data</Label></h3>
             <p>
               {tr('Dates are approximate and reconstructed forms (marked ', '年代皆為約略值；擬構形式（標有 ')}<span className="old">*</span>
               {tr(
@@ -131,7 +133,7 @@ export default function Footer() {
             </p>
           </section>
           <section className="foot__col" aria-labelledby="foot-take">
-            <h3 id="foot-take">{tr('Take it with you', '帶著走')}</h3>
+            <h3 id="foot-take"><Label zh="帶著走">Take it with you</Label></h3>
             <p>
               {isZh
                 ? `${data.words.length.toLocaleString('en-US')} 個單字、${data.languages.length} 種語言、${data.roots.length} 個字根，全部以開放的純 JSON 提供。`

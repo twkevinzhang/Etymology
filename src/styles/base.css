@@ -150,3 +150,5 @@ table.sr-only { display: block; }
 
 /* Chinese has no italics; never slant glyphs a font cannot draw. */
 :lang(zh-Hant) { font-synthesis-style: none; }
+/* Chinese reads denser than English at the same size, so running text is set smaller and looser. */
+:lang(zh-Hant) .section__lede { font-size: clamp(15.5px, 1.3vw, 17px); line-height: 1.75; }

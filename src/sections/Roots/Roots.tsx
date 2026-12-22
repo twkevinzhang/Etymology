@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
 import type { Root, Word } from '../../data';
-import { data, formatYear, langName } from '../../data';
+import { data, formatYear, langName, langNameEn } from '../../data';
 import { isZh, tr } from '../../i18n';
 import { href, useRoute } from '../../lib/router';
 import { STREAM } from '../../lib/streams';
@@ -12,6 +12,7 @@ import RootOutline from './RootOutline';
 import { buildTree, familyStreams } from './tree';
 import { fold } from './fold';
 import { replaceHash, useReduced, useWidth } from './hooks';
+import { Label, Title, prose } from '../../ui/Bilingual';
 import './roots.css';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -55,17 +56,9 @@ export default function Roots() {
     <section id="roots" className="section rt" aria-labelledby="roots-title">
       <div className="page">
         <motion.header className="section__head" initial="hide" whileInView="show" viewport={{ once: true, amount: 0.5 }} variants={{ show: { transition: { staggerChildren: reduced ? 0 : 0.09 } } }}>
-          <motion.div className="section__eyebrow" variants={rise(reduced)}>{tr('Chapter 2 · Word families', '第 2 章 · 詞族')}</motion.div>
+          <motion.div className="section__eyebrow" variants={rise(reduced)}><Label zh="第 2 章 · 詞族">Chapter 2 · Word families</Label></motion.div>
           <motion.h2 id="roots-title" className="section__title" variants={rise(reduced)}>
-            {isZh ? (
-              <>
-                一個字根，<em>百個</em>單字
-              </>
-            ) : (
-              <>
-                One root, <em>a hundred</em> words
-              </>
-            )}
+            <Title zh="一個字根，百個單字">One root, <em>a hundred</em> words</Title>
           </motion.h2>
           <motion.p className="section__lede" variants={rise(reduced)}>
             {isZh ? (
@@ -158,21 +151,21 @@ function RootCard({ root, words, reduced }: { root: Root; words: Word[]; reduced
           exit={reduced ? undefined : { opacity: 0, y: -6, transition: { duration: 0.16 } }}
           transition={{ duration: 0.5, ease: EASE }}
         >
-          <div className="rt-card__eyebrow mono">{tr(`${langName(root.lang)} root`, `${langName(root.lang)}字根`)}</div>
+          <div className="rt-card__eyebrow mono"><Label zh={`${langName(root.lang)}字根`}>{langNameEn(root.lang)} root</Label></div>
           <h3 className="rt-card__form old">{root.form}</h3>
           <p className="rt-card__mean">{tr(`“${root.meaning}”`, `「${root.meaning}」`)}</p>
-          {root.blurb && <p className="rt-card__blurb">{root.blurb}</p>}
+          {root.blurb && <p className="rt-card__blurb">{prose(root.blurb)}</p>}
 
           <div className="rt-card__stats">
             <div className="rt-stat">
               <span className="rt-stat__n">{n}</span>
-              <span className="rt-stat__l">{tr(`English ${n === 1 ? 'descendant' : 'descendants'}`, '個英語後代')}</span>
+              <span className="rt-stat__l"><Label zh="英語後代">English {n === 1 ? 'descendant' : 'descendants'}</Label></span>
             </div>
             {oldest && (
               <div className="rt-stat">
                 <span className="rt-stat__n rt-stat__n--yr">{formatYear(oldest.first, oldest.first < 1500)}</span>
                 <span className="rt-stat__l">
-                  {tr('oldest, ', '最早：')}
+                  <Label zh="最早">oldest</Label>,{' '}
                   <WordLink word={oldest.id} />
                 </span>
               </div>
@@ -181,7 +174,7 @@ function RootCard({ root, words, reduced }: { root: Root; words: Word[]; reduced
 
           {streams.length > 0 && (
             <div className="rt-card__streams">
-              <div className="rt-card__label mono">{tr('Travelled through', '途經')}</div>
+              <div className="rt-card__label mono"><Label zh="途經">Travelled through</Label></div>
               <div className="rt-card__chips">
                 {streams.map((s) => (
                   <span key={s.id} className="rt-chip" style={{ '--c': STREAM[s.id].color } as React.CSSProperties} title={STREAM[s.id].label}>

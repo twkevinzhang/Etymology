@@ -452,5 +452,6 @@
 }
 
 /* Chinese: no tracked-out small caps, and a touch larger than the Latin micro-type. */
-:lang(zh-Hant) :is(.lost-feature__label, .lost-feature__pos, .lost-feature__life, .lost-feature__lived, .lost__collection-head p, .lost-chips__label, .lost-card__top, .lost-card__dates) { font-size: 12px; letter-spacing: 0.04em; }
+:lang(zh-Hant) :is(.lost-feature__life, .lost-feature__lived, .lost__collection-head p, .lost-card__top, .lost-card__dates) { font-size: 12px; letter-spacing: 0.04em; }
+:is(.lost-strip__title, .lost__collection-head h3) { --bi-zh: 17px; }
 :lang(zh-Hant) .lost-strip__label { font-size: 10.5px; letter-spacing: 0.04em; }

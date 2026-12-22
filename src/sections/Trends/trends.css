@@ -509,5 +509,10 @@
 }
 
 /* Chinese: no tracked-out small caps, and a touch larger than the Latin micro-type. */
+:is(.tr-movers__head h3, .tm__col h4) { --bi-zh: 16px; }
+:is(.tr-movers__head h3, .tm__col h4) .bi-zh { margin-top: 2px; }
+.tr-movers__head h3 .bi-en { line-height: 34px; }
+.tr-movers__head h3:has(.bi-zh) { align-items: flex-start; }
+.tm__col h4 .bi-en { display: inline; }
 :lang(zh-Hant) :is(.tr-axis-label, .tr-eras__label) { font-size: 10.5px; letter-spacing: 0.04em; }
-:lang(zh-Hant) :is(.tr-tip__era, .tr-tip li.is-dim b, .tr-movers__head p, .tm__eyebrow, .tm__era, .tm__window) { font-size: 12px; letter-spacing: 0.04em; }
+:lang(zh-Hant) :is(.tr-tip__era, .tr-tip li.is-dim b, .tm__era, .tm__window) { font-size: 12px; letter-spacing: 0.04em; }

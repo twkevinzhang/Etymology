@@ -18,6 +18,7 @@ import MorphWord from './MorphWord';
 import HeroSearch from './HeroSearch';
 import { heroWords } from './stages';
 import type { MorphStage } from './stages';
+import { Label, Title } from '../../ui/Bilingual';
 import './hero.css';
 
 const rise: Variants = {
@@ -65,7 +66,7 @@ export default function Hero() {
         </motion.h1>
 
         <motion.p className="hero-tag" variants={v}>
-          {isZh ? <>每個字，都是一部<em>時光機。</em></> : <>Every word is a <em>time machine.</em></>}
+          <Title zh="每個字，都是一部時光機。">Every word is a <em>time machine.</em></Title>
         </motion.p>
         <motion.p className="hero-sub" variants={v}>{tr('Trace any word back thousands of years, in English or over 100 other languages.', '英語和另外 100 多種語言，任何一個字都能上溯數千年。')}</motion.p>
 
@@ -201,9 +202,9 @@ function Stats() {
   const fmt = (n: number) => n.toLocaleString('en-US');
   return (
     <dl className="hero-stats" aria-label={isZh ? `${fmt(words)} 個字、${fmt(langs)} 種語言、${fmt(span)} 年` : `${fmt(words)} words, ${fmt(langs)} languages, ${fmt(span)} years`}>
-      <div><dt>{tr('words', '單字')}</dt><dd>{fmt(a)}</dd></div>
-      <div><dt>{tr('languages', '語言')}</dt><dd>{fmt(b)}</dd></div>
-      <div><dt>{tr('years of history', '年歷史')}</dt><dd>{fmt(c)}</dd></div>
+      <div><dt><Label zh="單字">words</Label></dt><dd>{fmt(a)}</dd></div>
+      <div><dt><Label zh="語言">languages</Label></dt><dd>{fmt(b)}</dd></div>
+      <div><dt><Label zh="年歷史">years of history</Label></dt><dd>{fmt(c)}</dd></div>
     </dl>
   );
 }

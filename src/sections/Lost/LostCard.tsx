@@ -6,6 +6,7 @@ import { href } from '../../lib/router';
 import { WordLink } from '../../ui/WordLink';
 import Lifespan from './Lifespan';
 import { deathEra, lifespan, oldForm, statusLabel, yearsLived } from './lostUtil';
+import { prose } from '../../ui/Bilingual';
 
 /** A small museum plaque for one lost word. The whole card opens the word's sheet. */
 export default function LostCard({ w, index }: { w: Word; index: number }) {
@@ -48,7 +49,7 @@ export default function LostCard({ w, index }: { w: Word; index: number }) {
           {by ? <WordLink word={by.id} className="lost-card__bylink" /> : <em>{w.replacedBy}</em>}
         </p>
       )}
-      <p className="lost-card__story">{w.story}</p>
+      <p className="lost-card__story">{prose(w.story)}</p>
     </motion.article>
   );
 }

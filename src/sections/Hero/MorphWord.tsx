@@ -10,6 +10,7 @@ import { formatYear, langColor, langName, langStream } from '../../data';
 import type { StreamId } from '../../data';
 import { href } from '../../lib/router';
 import { isZh, tr } from '../../i18n';
+import { zhTip } from '../../ui/Bilingual';
 import { PauseIcon, PlayIcon } from '../../search/icons';
 import { alignGlyphs, freshGlyphs } from './stages';
 import type { Glyph, MorphEntry, MorphStage } from './stages';
@@ -160,7 +161,8 @@ export default function MorphWord({
     >
       <div className="hm-eyebrow" aria-hidden>
         <span className="hm-eyebrow__rule" />
-        <span>{tr('Tracing', '追溯')}</span>
+        {/* Not a <Label>: this row is hidden from screen readers, so nothing in it may take focus. */}
+        <span className={isZh ? 'bi-label' : undefined} lang="en" {...zhTip('追溯')} onClick={() => {}}>Tracing</span>
         <AnimatePresence mode="popLayout" initial={false}>
           <motion.em
             key={entry.word.id}

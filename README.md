@@ -53,7 +53,9 @@ downloaded as JSON from the site's footer.
 
 **Chinese.** The site reads in Traditional Chinese by default, with an EN switch in the top bar.
 Translated data lives in [`data/zh/`](data/zh) and is laid over the English files at load time
-([`src/data/localize.ts`](src/data/localize.ts)); UI strings are `tr(en, zh)` pairs in the code.
+([`src/data/localize.ts`](src/data/localize.ts)); UI strings are `tr(en, zh)` pairs in the
+code, except headings and small labels, which stay English on the Chinese site with the Chinese
+beside them ([`src/ui/Bilingual.tsx`](src/ui/Bilingual.tsx)).
 `npm run validate` fails if any English text has no Chinese. Live Wiktionary text stays English.
 
 **About the numbers.** Etymologies follow standard references (the OED, Etymonline and

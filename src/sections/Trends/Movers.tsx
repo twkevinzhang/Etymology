@@ -5,6 +5,7 @@ import type { Word } from '../../data';
 import { tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { endYear, hasUsage, lastUsageYear, sparkPath, timeScale, trend } from './curves';
+import { Label, Title, zhTip } from '../../ui/Bilingual';
 
 const SPAN = 100;
 const N = 6;
@@ -26,13 +27,13 @@ export default function Movers() {
   if (!rising.length && !falling.length) return null;
   return (
     <div className="tr-movers">
-      {rising.length > 0 && <List title={tr('On the rise', '日漸走紅')} sub={tr(`Biggest climbs since ${end - SPAN}`, `${end - SPAN} 年以來升幅最大`)} items={rising} dir="up" end={end} />}
-      {falling.length > 0 && <List title={tr('On the wane', '日漸式微')} sub={tr(`Steepest falls since ${end - SPAN}`, `${end - SPAN} 年以來跌幅最大`)} items={falling} dir="down" end={end} />}
+      {rising.length > 0 && <List title={['On the rise', '日漸走紅']} sub={[`Biggest climbs since ${end - SPAN}`, `${end - SPAN} 年以來升幅最大`]} items={rising} dir="up" end={end} />}
+      {falling.length > 0 && <List title={['On the wane', '日漸式微']} sub={[`Steepest falls since ${end - SPAN}`, `${end - SPAN} 年以來跌幅最大`]} items={falling} dir="down" end={end} />}
     </div>
   );
 }
 
-function List({ title, sub, items, dir, end }: { title: string; sub: string; items: { w: Word; d: number }[]; dir: 'up' | 'down'; end: number }) {
+function List({ title, sub, items, dir, end }: { title: [en: string, zh: string]; sub: [en: string, zh: string]; items: { w: Word; d: number }[]; dir: 'up' | 'down'; end: number }) {
   // Every sparkline shares one window (the last 250 years) so the rows compare at a glance.
   const from = end - 250;
   const SPLIT = timeScale(from, end, 0, 1, K)(end - SPAN);
@@ -43,14 +44,14 @@ function List({ title, sub, items, dir, end }: { title: string; sub: string; ite
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-      aria-label={title}
+      aria-label={tr(...title)}
     >
       <header className="tr-movers__head">
         <h3>
           <span className="tr-movers__arrow" aria-hidden="true">{dir === 'up' ? '↗' : '↘'}</span>
-          {title}
+          <span><Title zh={title[1]}>{title[0]}</Title></span>
         </h3>
-        <p className="mono">{sub}</p>
+        <p className="mono"><Label zh={sub[1]}>{sub[0]}</Label></p>
       </header>
       <ol>
         {items.map(({ w, d }, i) => {
@@ -65,7 +66,7 @@ function List({ title, sub, items, dir, end }: { title: string; sub: string; ite
               <a href={href.word(w.id)} className="tr-mover" style={{ '--c': wordColor(w) } as React.CSSProperties}>
                 <span className="tr-mover__rank mono">{String(i + 1).padStart(2, '0')}</span>
                 <span className="tr-mover__text">
-                  <span className="tr-mover__word">{w.word}</span>
+                  <span className="tr-mover__word" {...zhTip(w.gloss)}>{w.word}</span>
                   <span className="tr-mover__meta">
                     {langName(w.origin)} · {w.first}
                   </span>

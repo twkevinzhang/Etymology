@@ -6,7 +6,8 @@ import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { SheetWord } from './model';
 import { langInfo } from './langs';
-import { isZh, tr } from '../i18n';
+import { tr } from '../i18n';
+import { Label, Title } from '../ui/Bilingual';
 
 type Land = GeoPermissibleObjects;
 let landCache: Land | null = null;
@@ -251,20 +252,12 @@ function MapInner({ stops }: { stops: Stop[] }) {
   return (
     <section className="ws-sec ws-map-sec" aria-labelledby={`${gid}-t`}>
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">{tr('The map', '地圖')}</p>
+        <p className="ws-sec__eyebrow"><Label zh="地圖">The map</Label></p>
         <h2 className="ws-sec__title" id={`${gid}-t`}>
           {km >= 200 ? (
-            isZh ? (
-              <><em>{km.toLocaleString('en-US')} 公里</em>的旅程</>
-            ) : (
-              <>
-                A <em>{km.toLocaleString('en-US')} km</em> journey
-              </>
-            )
-          ) : isZh ? (
-            <>離<em>家</em>不遠</>
+            <Title zh={`${km.toLocaleString('en-US')} 公里的旅程`}>A <em>{km.toLocaleString('en-US')} km</em> journey</Title>
           ) : (
-            <>Close to <em>home</em></>
+            <Title zh="離家不遠">Close to <em>home</em></Title>
           )}
         </h2>
         <p className="ws-sec__lede">

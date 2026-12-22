@@ -6,6 +6,7 @@ import { isZh, tr } from '../../i18n';
 import { href } from '../../lib/router';
 import { prefersReducedMotion } from '../../lib/theme';
 import { endYear, eraAt, firstUsageYear, hasUsage, peakYear, timeScale } from './curves';
+import { Label, Title, zhTip } from '../../ui/Bilingual';
 
 const RES = 1000;
 const MAX_CHIPS = 7;
@@ -14,6 +15,7 @@ const K = 0.95;
 interface Column {
   key: 'born' | 'peak' | 'died';
   title: string;
+  titleZh: string;
   hint: string;
   items: { w: Word; year: number }[];
   more: number;
@@ -60,9 +62,9 @@ export default function TimeMachine() {
       return { items: hits.slice(0, MAX_CHIPS).sort((a, b) => a.year - b.year), more: Math.max(0, hits.length - MAX_CHIPS), next };
     };
     return [
-      { key: 'born', title: tr('Born', '誕生'), hint: tr('first recorded around now', '約在此時首見記載'), ...near((w) => w.first) },
-      { key: 'peak', title: tr('In their prime', '全盛'), hint: tr('at the height of their use', '正是使用高峰'), ...near((w) => peaks.get(w.id)) },
-      { key: 'died', title: tr('Fell silent', '沉寂'), hint: tr('last heard around now', '約在此時成為絕響'), ...near((w) => w.died) },
+      { key: 'born', title: 'Born', titleZh: '誕生', hint: tr('first recorded around now', '約在此時首見記載'), ...near((w) => w.first) },
+      { key: 'peak', title: 'In their prime', titleZh: '全盛', hint: tr('at the height of their use', '正是使用高峰'), ...near((w) => peaks.get(w.id)) },
+      { key: 'died', title: 'Fell silent', titleZh: '沉寂', hint: tr('last heard around now', '約在此時成為絕響'), ...near((w) => w.died) },
     ];
   }, [year, win, peaks]);
 
@@ -126,7 +128,7 @@ export default function TimeMachine() {
       transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
     >
       <div className="tm__intro">
-        <p className="tm__eyebrow mono">{tr('Time machine', '時光機')}</p>
+        <p className="tm__eyebrow mono"><Label zh="時光機">Time machine</Label></p>
         <p className="tm__lede">{tr('Drag through thirteen centuries. Watch words arrive, hit their stride, and fall silent.', '拖曳穿越十三個世紀，看詞彙登場、走紅，然後沉寂。')}</p>
       </div>
 
@@ -227,9 +229,9 @@ export default function TimeMachine() {
 
       <div className="tm__cols">
         {cols.map((c) => (
-          <section key={c.key} className={`tm__col tm__col--${c.key}`} aria-label={c.title}>
+          <section key={c.key} className={`tm__col tm__col--${c.key}`} aria-label={tr(c.title, c.titleZh)}>
             <header>
-              <h4>{c.title}</h4>
+              <h4><Title zh={c.titleZh}>{c.title}</Title></h4>
               <span className="tm__count mono">{c.items.length + c.more}</span>
             </header>
             <p className="tm__hint">{c.hint}</p>
@@ -244,7 +246,7 @@ export default function TimeMachine() {
                     exit={{ opacity: 0, y: -12, scale: 0.86, filter: 'blur(4px)' }}
                     transition={{ type: 'spring', stiffness: 420, damping: 32 }}
                   >
-                    <a href={href.word(w.id)} className="tm__chip" style={{ '--c': wordColor(w) } as React.CSSProperties}>
+                    <a {...zhTip(w.gloss)} href={href.word(w.id)} className="tm__chip" style={{ '--c': wordColor(w) } as React.CSSProperties}>
                       <span className="dot" />
                       <span className="tm__chip-word">{w.word}</span>
                       <span className="tm__chip-year mono">{y}</span>

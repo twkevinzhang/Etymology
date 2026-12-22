@@ -9,6 +9,7 @@ import Featured from './Featured';
 import DeathStrip from './DeathStrip';
 import LostCard from './LostCard';
 import { deathEra, estimateHeight } from './lostUtil';
+import { Label, Title } from '../../ui/Bilingual';
 import './lost.css';
 
 const PAGE = 12;
@@ -108,9 +109,9 @@ export default function Lost() {
 
           <div className="page lost__content">
             <motion.header className="section__head lost__head" {...rise}>
-              <p className="section__eyebrow">{tr('Chapter 5 · The lost words', '第 5 章 · 失落詞彙')}</p>
+              <p className="section__eyebrow"><Label zh="第 5 章 · 失落詞彙">Chapter 5 · The lost words</Label></p>
               <h2 id="lost-title" className="section__title">
-                {isZh ? <>消逝了，<em>卻未被遺忘</em></> : <>Gone, but <em>not forgotten</em></>}
+                <Title zh="消逝了，卻未被遺忘">Gone, but <em>not forgotten</em></Title>
               </h2>
               <p className="section__lede">
                 {tr(
@@ -133,7 +134,7 @@ export default function Lost() {
 
                 <div className="lost__collection">
                   <motion.div className="lost__collection-head" {...rise}>
-                    <h3>{tr('The collection', '詞彙典藏')}</h3>
+                    <h3><Title zh="詞彙典藏">The collection</Title></h3>
                     <p className="mono">
                       {filtered.length === n ? tr(`${n} word${n === 1 ? '' : 's'}`, `${n} 個詞`) : tr(`${filtered.length} of ${n} words`, `${filtered.length}／${n} 個詞`)}
                     </p>
@@ -155,7 +156,7 @@ export default function Lost() {
                         </div>
                       )}
                       <div className="lost-chips" role="group" aria-label={tr('Died in', '消亡時期')}>
-                        <span className="lost-chips__label mono">{tr('Died in', '消亡於')}</span>
+                        <span className="lost-chips__label mono"><Label zh="消亡於">Died in</Label></span>
                         {counts.eras.map(({ e, n: c }) => (
                           <button key={e.id} type="button" className={`chip ${era === e.id ? 'is-on' : ''}`} aria-pressed={era === e.id} onClick={() => setEra(era === e.id ? null : e.id)}>
                             {e.name} <span className="lost-chips__n">{c}</span>
@@ -169,7 +170,7 @@ export default function Lost() {
                       </div>
                       {counts.tags.length > 1 && (
                         <div className="lost-chips" role="group" aria-label={tr('Themes', '主題')}>
-                          <span className="lost-chips__label mono">{tr('Theme', '主題')}</span>
+                          <span className="lost-chips__label mono"><Label zh="主題">Theme</Label></span>
                           {counts.tags.map(([t, c]) => (
                             <button key={t} type="button" className={`chip ${tag === t ? 'is-on' : ''}`} aria-pressed={tag === t} onClick={() => setTag(tag === t ? null : t)}>
                               {tagLabel(t).replace(/-/g, ' ')} <span className="lost-chips__n">{c}</span>

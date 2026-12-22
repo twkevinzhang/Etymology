@@ -57,6 +57,9 @@
   color-scheme: light;
 }
 
+/* Chinese has no italic: a kai face, the brush hand, is its counterpart to Fraunces. */
+:root:lang(zh-Hant) { --font-display: 'Fraunces', 'Noto Serif', 'LXGW WenKai TC', 'Kaiti TC', Georgia, serif; }
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     --paper: #0d0c0a;

@@ -7,6 +7,7 @@ import type { SheetWord } from './model';
 import { langInfo } from './langs';
 import { IconArrow } from './icons';
 import { isZh, tr } from '../i18n';
+import { Label, Title, prose, zhTip } from '../ui/Bilingual';
 
 const MAX = 24;
 
@@ -56,9 +57,9 @@ export function Family({ sw }: { sw: SheetWord }) {
   return (
     <section className="ws-sec ws-fam-sec">
       <div className="ws-sec__head">
-        <p className="ws-sec__eyebrow">{tr('The family', '字族')}</p>
+        <p className="ws-sec__eyebrow"><Label zh="字族">The family</Label></p>
         <h2 className="ws-sec__title">
-          {tr('From the root', '源自字根')} <em className="old">{root.form}</em>
+          <Title zh={`源自字根 ${root.form}`}>From the root <em className="old">{root.form}</em></Title>
         </h2>
         <p className="ws-sec__lede">
           {isZh ? (
@@ -68,7 +69,7 @@ export function Family({ sw }: { sw: SheetWord }) {
           ) : (
             <>{rl.name}. </>
           )}
-          {root.blurb}
+          {prose(root.blurb)}
         </p>
       </div>
 
@@ -121,7 +122,7 @@ export function Family({ sw }: { sw: SheetWord }) {
                           {m.label}
                         </span>
                       ) : (
-                        <a className="ws-star__a" href={href.word(m.w!.id)}>
+                        <a {...zhTip(m.w!.gloss)} className="ws-star__a" href={href.word(m.w!.id)}>
                           <span className="dot" />
                           {m.label}
                         </a>
@@ -151,11 +152,11 @@ export function Related({ sw }: { sw: SheetWord }) {
     <section className="ws-sec ws-rel-sec">
       {items.length > 0 && (
         <>
-          <p className="ws-sec__eyebrow">{tr('Keep exploring', '繼續探索')}</p>
+          <p className="ws-sec__eyebrow"><Label zh="繼續探索">Keep exploring</Label></p>
           <ul className="ws-chips">
             {items.map(({ id, w }) => (
               <li key={id}>
-                <a className="chip ws-chip" href={href.word(w?.id ?? id)} style={{ '--c': w ? wordColor(w) : 'var(--ink-4)' } as React.CSSProperties}>
+                <a {...zhTip(w?.gloss)} className="chip ws-chip" href={href.word(w?.id ?? id)} style={{ '--c': w ? wordColor(w) : 'var(--ink-4)' } as React.CSSProperties}>
                   <span className="dot" />
                   {w?.word ?? id}
                   {!w && <span className="ws-chip__live">{tr('live', '即時')}</span>}

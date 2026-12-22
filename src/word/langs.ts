@@ -13,6 +13,7 @@ import { ZH_LANG } from '../i18n/langNames';
 export interface LangInfo {
   id: string;
   name: string;
+  nameEn: string;
   stream: StreamId;
   color: string;
   region?: [number, number];
@@ -188,6 +189,7 @@ export function langInfo(code: string): LangInfo {
   const info: LangInfo = {
     id,
     name: l?.name ?? (isZh ? ZH_LANG[id] : undefined) ?? x?.name ?? id,
+    nameEn: english,
     stream: STREAM_IDS.has(stream) ? stream : 'world',
     color: STREAM[STREAM_IDS.has(stream) ? stream : 'world'].color,
     region: l?.region ?? x?.region,

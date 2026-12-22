@@ -11,6 +11,8 @@ import Trends from './sections/Trends/Trends';
 import Lost from './sections/Lost/Lost';
 import WordSheet from './word/WordSheet';
 import SearchPalette from './search/SearchPalette';
+import TipLayer from './ui/TipLayer';
+import { isZh } from './i18n';
 
 const SECTION_FOR: Record<string, string> = { root: 'roots', lang: 'languages' };
 
@@ -39,6 +41,7 @@ export default function App() {
       <Footer />
       <AnimatePresence>{route.kind === 'word' && <WordSheet key={`${route.word}/${route.lang ?? ''}`} word={route.word} lang={route.lang} />}</AnimatePresence>
       <SearchPalette />
+      {isZh && <TipLayer />}
     </>
   );
 }

@@ -13,6 +13,7 @@ import { langInfo } from './langs';
 import { SheetBody } from './SheetBody';
 import { IconArrow, IconSearch } from './icons';
 import { isZh, tr } from '../i18n';
+import { Label } from '../ui/Bilingual';
 
 const normRoot = (s: string) => s.normalize('NFC').replace(/[*\-\s()]/g, '').toLowerCase();
 
@@ -75,7 +76,7 @@ function AlsoIn({ entry }: { entry: LiveEntry }) {
   const more = entry.others.length - shown.length;
   return (
     <nav className="ws-also" aria-label={tr(`“${entry.title}” in other languages`, `其他語言中的「${entry.title}」`)}>
-      <span className="ws-also__k">{tr('Also a word in', '這些語言也有此字')}</span>
+      <span className="ws-also__k"><Label zh="這些語言也有此字">Also a word in</Label></span>
       <ul className="ws-chips ws-also__list">
         {shown.map((o) => (
           <li key={o.code}>

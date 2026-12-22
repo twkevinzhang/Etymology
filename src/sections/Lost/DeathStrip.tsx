@@ -4,6 +4,7 @@ import { data } from '../../data';
 import type { Word } from '../../data';
 import { isZh, tr } from '../../i18n';
 import { T0, T1 } from './lostUtil';
+import { Title } from '../../ui/Bilingual';
 
 interface Props {
   words: Word[];
@@ -83,7 +84,7 @@ export default function DeathStrip({ words, century, onCentury }: Props) {
   return (
     <div className="lost-strip">
       <div className="lost-strip__head">
-        <h3 className="lost-strip__title">{tr('When they fell silent', '它們何時沉寂')}</h3>
+        <h3 className="lost-strip__title"><Title zh="它們何時沉寂">When they fell silent</Title></h3>
         {total > 1 && top.ws.length > 1 && (
           <p className="lost-strip__caption">
             {isZh ? (

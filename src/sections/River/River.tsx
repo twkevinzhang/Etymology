@@ -13,6 +13,7 @@ import {
   type Box, type Frame, type Geometry, type Pin, type Spot,
 } from './geometry';
 import { RiverEngine } from './engine';
+import { Label, Title, prose } from '../../ui/Bilingual';
 import './river.css';
 
 const Y0 = 440;
@@ -40,8 +41,10 @@ function measure(text: string, font: string): number {
   measureCtx.font = font;
   return measureCtx.measureText(text).width;
 }
-const WORD_FONT = "400 13.5px Fraunces, 'Noto Serif', 'Noto Serif TC', Georgia, serif";
-const NAME_FONT = (px: number) => `italic 400 ${px}px Fraunces, 'Noto Serif', 'Noto Serif TC', Georgia, serif`;
+// Must name the same faces as --font-display: label widths are measured with these.
+const FACES = `Fraunces, 'Noto Serif', ${isZh ? "'LXGW WenKai TC'" : "'Noto Serif TC'"}, Georgia, serif`;
+const WORD_FONT = `400 13.5px ${FACES}`;
+const NAME_FONT = (px: number) => `italic 400 ${px}px ${FACES}`;
 
 // ── stream names, set along each stream like river names on a map ───────────────────
 interface StreamName { k: number; s: StreamId; text: string; x: number; y: number; angle: number; size: number; box: Box; u: number }
@@ -301,9 +304,9 @@ export default function River() {
     <section id="river" className="section river" aria-labelledby="river-title">
       <div className="page">
         <header className="section__head river-head">
-          <div className="section__eyebrow">{tr('Chapter 1 · 1,500 years in one river', '第 1 章 · 一條長河，1,500 年')}</div>
+          <div className="section__eyebrow"><Label zh="第 1 章 · 一條長河，1,500 年">Chapter 1 · 1,500 years in one river</Label></div>
           <h2 id="river-title" className="section__title">
-            {isZh ? <>每個詞，都是一條<em>支流</em></> : <>Every word is a <em>tributary</em></>}
+            <Title zh="每個詞，都是一條支流">Every word is a <em>tributary</em></Title>
           </h2>
           <p className="section__lede">
             {tr(
@@ -406,7 +409,7 @@ export default function River() {
           </div>
         )}
         <p className="river-note">
-          <span className="river-note__label">{tr('About the widths', '關於寬度')}</span>
+          <span className="river-note__label"><Label zh="關於寬度">About the widths</Label></span>
           {data.influx.note}
           {isZh
             ? `時間${isV ? '由上往下' : '由左往右'}流動，愈靠近現代，刻度愈略微拉寬，好讓擁擠的近幾個世紀有空間。`
@@ -812,13 +815,13 @@ function Detail({ stream }: { stream: StreamId | null }) {
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.2, ease: [0.2, 0.8, 0.2, 1] }}
           >
-            <div className="river-detail__eyebrow"><span className="dot" /> {tr('Stream', '支流')}</div>
-            <h3 className="river-detail__title">{STREAM[stream].label}</h3>
-            <p className="river-detail__blurb">{STREAM[stream].blurb}</p>
+            <div className="river-detail__eyebrow"><span className="dot" /> <Label zh="支流">Stream</Label></div>
+            <h3 className="river-detail__title"><Title zh={STREAM[stream].label}>{STREAM[stream].labelEn}</Title></h3>
+            <p className="river-detail__blurb">{prose(STREAM[stream].blurb)}</p>
             <dl className="river-detail__stats">
-              <div><dt>{tr('Share of the river', '占全河比例')}</dt><dd>{pct(flow.share[stream])}</dd></div>
-              <div><dt>{tr('Strongest', '最盛期')}</dt><dd>{tr(`c. ${roundYear(flow.peak[stream])}`, `約 ${roundYear(flow.peak[stream])} 年`)}</dd></div>
-              <div><dt>{tr('Words here', '收錄單字')}</dt><dd>{(data.wordsByStream.get(stream) ?? []).length}</dd></div>
+              <div><dt><Label zh="占全河比例">Share of the river</Label></dt><dd>{pct(flow.share[stream])}</dd></div>
+              <div><dt><Label zh="最盛期">Strongest</Label></dt><dd>{tr(`c. ${roundYear(flow.peak[stream])}`, `約 ${roundYear(flow.peak[stream])} 年`)}</dd></div>
+              <div><dt><Label zh="收錄單字">Words here</Label></dt><dd>{(data.wordsByStream.get(stream) ?? []).length}</dd></div>
             </dl>
             {ex.length > 0 && (
               <div className="river-detail__words">
@@ -835,11 +838,9 @@ function Detail({ stream }: { stream: StreamId | null }) {
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.2, ease: [0.2, 0.8, 0.2, 1] }}
           >
-            <div className="river-detail__eyebrow">{tr('How to read the river', '怎麼讀這條河')}</div>
+            <div className="river-detail__eyebrow"><Label zh="怎麼讀這條河">How to read the river</Label></div>
             <h3 className="river-detail__title">
-              {isZh
-                ? <>{flow.streams.length} 道支流，匯成<em>一</em>條河</>
-                : <>{flow.streams.length} streams, <em>one</em> river</>}
+              <Title zh={`${flow.streams.length} 道支流，匯成一條河`}>{flow.streams.length} streams, <em>one</em> river</Title>
             </h3>
             <ul className="river-detail__how">
               <li><span className="river-how river-how--width" aria-hidden="true" />{tr('Width shows how many new words a source was sending at the time.', '寬度代表某個來源在當時送進多少新詞。')}</li>

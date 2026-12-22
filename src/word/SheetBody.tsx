@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import type { Word } from '../data';
 import { wordColor } from '../data';
@@ -13,6 +13,7 @@ import { Popularity } from './Popularity';
 import { Family, Related } from './Family';
 import { IconArrow } from './icons';
 import { tr } from '../i18n';
+import { Label, prose } from '../ui/Bilingual';
 
 function Story({ text }: { text: string }) {
   const reduce = !!useReducedMotion();
@@ -26,7 +27,7 @@ function Story({ text }: { text: string }) {
     >
       <span className="ws-story__mark" aria-hidden>“</span>
       <blockquote className="ws-story__text">
-        {text.split(/(\*[^\s,.;:!?)"”\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+)/).map((part, i) => (i % 2 ? <span key={i} className="old ws-story__old">{part}</span> : part))}
+        {text.split(/(\*[^\s,.;:!?)"”\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+)/).map((part, i) => (i % 2 ? <span key={i} className="old ws-story__old">{part}</span> : <Fragment key={i}>{prose(part)}</Fragment>))}
       </blockquote>
     </motion.figure>
   );
@@ -69,7 +70,7 @@ function LazyStory({ id }: { id: string }) {
 function Summary({ text }: { text: string }) {
   return (
     <figure className="ws-summary">
-      <p className="ws-sec__eyebrow">{tr('Etymology', '字源')}</p>
+      <p className="ws-sec__eyebrow"><Label zh="字源">Etymology</Label></p>
       {text.split(/\n\n/).map((p, i) => (
         <p key={i} className="ws-summary__p">{p}</p>
       ))}
